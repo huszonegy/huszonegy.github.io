@@ -289,6 +289,60 @@ A naptári negyedév végén (március 31, június 30, szeptember 30, december 3
 4. **Tanulság rögzítése:** két bejegyzés ugyanazon a napon — a [`title-learnings.md`](title-learnings.md) végén a cím-tanulság, és a [`thumbnail-learnings.md`](thumbnail-learnings.md) végén a thumbnail-tanulság (sablon ott).
 5. **Kritérium-frissítés:** ha a mintázat indokolja, az `instructions.md` 1. és/vagy 5. szakaszának kritériumai is frissülnek ugyanabban a kommitban.
 
+## Oktatóvideó-sorozat — Bitcoin kezdőknek (Jack Mallers-leckék)
+
+Jack Mallers „Bitcoin 101” leckéinek (The Jack Mallers Show, „Lesson N: …”) magyar hangú változata. A videót Árpi készíti, tölti fel és állítja be premierre. Amikor megadja a linket, én ellenőrzöm a YouTube-adatokat, és felveszem a leckét az /oktatovideo/ oldalra. A szabályok az 1–2. lecke (2026.10–12.) élő állapotából és döntéseiből állnak össze.
+
+**Cím:** `N. lecke: <kérdés vagy állítás>` (pl. „2. lecke: Miért ingadozik ennyire a bitcoin árfolyama?”). A sorszám elöl áll, és a kettőspont után nagybetű következik, az eredeti „Lesson N: …” mintájára. Ez szándékos eltérés a podcast cím-szabályaitól. A Bitcoin/bitcoin írásmódra itt is a `corrections.md` szabálya érvényes (hálózat: nagy B, fizetőeszköz: kis b).
+
+**YouTube-leírás:** rövidebb a podcastosnál, és ebben a sorrendben épül fel:
+
+```
+<1–2 mondatos felütés>. Jack Mallers „Bitcoin kezdőknek” c. leckesorozatának <N-edik> része magyarul: <a lecke kérdése>.
+
+A lecke írásban ➡ https://inflacio.eu/<lecke-slug>
+A teljes sorozat ➡ https://inflacio.eu/bitcoin-kezdoknek
+
+00:00 Bevezető
+<fejezetek, fejléc nélkül>
+
+Eredeti ➡ https://youtu.be/<eredeti angol videó>
+Fordítás ➡ https://bitcoinmentor.hu
+
+SZPONZOROK:
+<a legutóbbi podcast-epizód élő SZPONZOROK blokkja, szó szerint>
+```
+
+- A cikklink felirata minden leckénél „A lecke írásban ➡”, sorszám nélkül, mert a cím már tartalmazza a sorszámot.
+- A SZPONZOROK blokk fejléccel áll, hogy ne olvadjon össze az „Eredeti/Fordítás” sorokkal (Árpi döntése, 2026.12.04.).
+- **Nem kerül bele:** csatornatag-sor, HUSZONEGY KÖZÖSSÉG, MENTORÁLÁS & BLOG, AJÁNLJUK és ÁTIRAT blokk. A leckeleírás szándékosan rövid.
+
+**YouTube-beállítások:**
+- A cím, a leírás és a hang nyelve magyar (`hu`).
+- Lejátszási lista: **Bitcoin kezdőknek**, a leckék sorszám szerinti sorrendben.
+- Kb. 8 címke, például: Bitcoin, Bitcoin kezdőknek, Bitcoin 101, Bitcoin magyarul, Jack Mallers, valamint 2–3 címke a lecke témájáról.
+
+A leírás módosítása itt is `yt_meta.py set`-tel történik: előbb próbafutás, és élesítés csak Árpi jóváhagyása után.
+
+**Ellenőrzés a link megkapásakor:**
+- `yt_meta.py get`, valamint videos.list a `snippet`, `status`, `liveStreamingDetails` részekkel: nyelv, címkék, premier időpontja, lejátszási lista.
+- A leírás linkjei 200-zal válaszolnak.
+- Az eredeti videó címe (`yt-dlp --print title`) egyezik a leckeszámmal.
+- Az inflacio.eu sorozatoldalán már szerepel az új lecke.
+- **A premier előtt a videó hosszát sem az API, sem a yt-dlp nem adja ki** („Premieres in …”). Ilyenkor Árpitól kérdezem meg.
+
+**/oktatovideo/ oldal** ([`src/data/videos.ts`](src/data/videos.ts), „Bitcoin kezdőknek” kategória):
+- **Sorrend:** a leckék sorszám szerint növekvő sorrendben állnak (1., 2., …), mert egymásra épülnek. Ez kivétel a többi kategória „legújabb elöl” rendje alól.
+- **Mezők:**
+  - `name`: a YouTube-cím.
+  - `date`: a premier napja.
+  - `length`: kerekítve, pl. „10 perc”.
+  - `members`: `["Jack Mallers"]`.
+  - `topic`: az élő leírás felütése szó szerint.
+  - `yt`: a videó linkje.
+  - `article`: az inflacio.eu-cikk, **záró perjellel**. Ez a kártyán „inflacio.eu: cikk” linkként jelenik meg.
+- **Kártyakép:** a YouTube-indexképből (`maxresdefault.jpg`) készül 260×146-ban, `public/pics/<N>-lecke-<cím-slug>.jpg` néven.
+
 ## Fájlok helye
 - **Vágás előtti input (0. lépés):** a Riverside-export a `transcripts_raw/` mappában, `huszonegys-studio_eXXX.txt` néven (a megvágott, teaser nélküli adás TXT-átirata, időbélyegekkel) — a Riverside saját fájlneve, ne nevezd át.
 - **Tervfájl (A) fázis → B) fázis):** `tmp/eXXX_terv.md` — a választott csomag (cím, teaser, kicker + motívum, a leírás első mondata), a reklámhelyek és a résztvevők. A `tmp/` nincs verziókezelve.
