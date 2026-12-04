@@ -56,6 +56,15 @@ import { link_simplified } from '../utils'
                                     audio
                                 </a>
                             </span>
+                            <span v-if="vid.article && (vid.yt || vid.fountain)">
+                                &nbsp;|&nbsp;
+                            </span>
+                            <span v-if="vid.article">
+                                inflacio.eu: 
+                                <a :href="vid.article" target="_blank" class="link">
+                                    cikk
+                                </a>
+                            </span>
                         </p>
                         <p class="small my-3">
                             {{ vid.topic }}

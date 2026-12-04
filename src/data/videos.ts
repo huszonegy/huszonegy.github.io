@@ -1,6 +1,18 @@
 // Data for Presentations
 
-export const videos = [
+type Video = {
+    name: string
+    img: string
+    date: string
+    length: string
+    members: string[]
+    topic: string
+    yt: string
+    fountain: string
+    article?: string // a lecke írott változata (pl. inflacio.eu)
+}
+
+export const videos: { type: string, details: string, parts: Video[] }[] = [
     {
         type: "Bitcoin kezdőknek",
         details: "Jack Mallers „Bitcoin 101” sorozata magyarul",
@@ -13,6 +25,7 @@ export const videos = [
                 members: ["Jack Mallers"],
                 topic: "A Bitcoin mögött nincs cég, nem fizet osztalékot, és egyetlen állam sem áll jót érte, mégis milliók tartják benne a megtakarításukat. Jack Mallers „Bitcoin kezdőknek” c. leckesorozatának első része magyarul: mitől lesz értéke bárminek.",
                 yt: "https://youtu.be/j4Pm9RXjdJo",
+                article: "https://inflacio.eu/mitol-er-a-bitcoin-barmennyit-is/",
                 fountain: ""
             },
             {
@@ -23,6 +36,7 @@ export const videos = [
                 members: ["Jack Mallers"],
                 topic: "Az aranyból több lesz, ha nő rá a kereslet. A bitcoinból nem. Jack Mallers „Bitcoin kezdőknek” c. leckesorozatának második része magyarul: miért ingadozik ennyire a bitcoin árfolyama?",
                 yt: "https://youtu.be/vpzznfppKLc",
+                article: "https://inflacio.eu/miert-ingadozik-ennyire-a-bitcoin-arfolyama/",
                 fountain: ""
             }
         ]
