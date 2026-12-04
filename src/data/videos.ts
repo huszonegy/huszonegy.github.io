@@ -6,16 +6,6 @@ export const videos = [
         details: "Jack Mallers „Bitcoin 101” sorozata magyarul",
         parts: [
             {
-                name: "2. lecke: Miért ingadozik ennyire a bitcoin árfolyama?",
-                img: "/pics/2-lecke-miert-ingadozik-ennyire-a-bitcoin-arfolyama.jpg",
-                date: "2026.12.04.",
-                length: "10 perc",
-                members: ["Jack Mallers"],
-                topic: "Az aranyból több lesz, ha nő rá a kereslet. A bitcoinból nem. Jack Mallers „Bitcoin kezdőknek” c. leckesorozatának második része magyarul: miért ingadozik ennyire a bitcoin árfolyama?",
-                yt: "https://youtu.be/vpzznfppKLc",
-                fountain: ""
-            },
-            {
                 name: "1. lecke: Mitől ér a Bitcoin bármennyit is?",
                 img: "/pics/1-lecke-mitol-er-a-bitcoin-barmennyit-is.jpg",
                 date: "2026.10.30.",
@@ -23,6 +13,16 @@ export const videos = [
                 members: ["Jack Mallers"],
                 topic: "A Bitcoin mögött nincs cég, nem fizet osztalékot, és egyetlen állam sem áll jót érte, mégis milliók tartják benne a megtakarításukat. Jack Mallers „Bitcoin kezdőknek” c. leckesorozatának első része magyarul: mitől lesz értéke bárminek.",
                 yt: "https://youtu.be/j4Pm9RXjdJo",
+                fountain: ""
+            },
+            {
+                name: "2. lecke: Miért ingadozik ennyire a bitcoin árfolyama?",
+                img: "/pics/2-lecke-miert-ingadozik-ennyire-a-bitcoin-arfolyama.jpg",
+                date: "2026.12.04.",
+                length: "10 perc",
+                members: ["Jack Mallers"],
+                topic: "Az aranyból több lesz, ha nő rá a kereslet. A bitcoinból nem. Jack Mallers „Bitcoin kezdőknek” c. leckesorozatának második része magyarul: miért ingadozik ennyire a bitcoin árfolyama?",
+                yt: "https://youtu.be/vpzznfppKLc",
                 fountain: ""
             }
         ]
