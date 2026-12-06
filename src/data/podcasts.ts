@@ -2,6 +2,88 @@
 
 export const podcasts = [
     {
+        name: "Feltörte a mesterséges intelligencia a bitcoint?",
+        id: "E126",
+        intro: "Napok alatt 60 ezerről 40 ezer dollár közelébe esett a bitcoin árfolyama, miközben az terjedt, hogy a mesterséges intelligencia feltörte a bitcoint. Ebben a rendkívüli adásban sorra vesszük, mit mondott hivatalosan az amerikai NSA és a két nagy AI-cég, melyik három álhír mozgatta az árfolyamot, és miért nem a Bitcoin titkosítási görbéje a gyanús. Szó lesz arról is, mely érmék lennének egyáltalán veszélyben, miért vitatható Michael Saylor felvetése, hogy az elveszett érmék maradjanak befagyasztva, és hogy kvantumbiztos tranzakciót már ma is küldtek a Bitcoin hálózaton. Megnézzük, mi vitte le az árfolyamot, és hol tartunk a korábbi medvepiacokhoz képest. A végén gyakorlati tanácsok jönnek arról, mit tegyél most, és mit ne, mert a sürgősség valódi, a pánik viszont nem.",
+        chapters: [
+        {
+                time: "00:00",
+                label: "Bevezető"
+        },
+        {
+                time: "01:43",
+                label: "A legrosszabb hét az FTX óta"
+        },
+        {
+                time: "02:15",
+                label: "Röviden: feltörték a bitcoint?"
+        },
+        {
+                time: "03:09",
+                label: "Mit mondtak hivatalosan?"
+        },
+        {
+                time: "03:58",
+                label: "Három álhír"
+        },
+        {
+                time: "05:57",
+                label: "A gyanú a P-256-ra mutat"
+        },
+        {
+                time: "07:14",
+                label: "Két olvasat: nyugodt és aggódó"
+        },
+        {
+                time: "08:11",
+                label: "Mely érmék lennének veszélyben?"
+        },
+        {
+                time: "10:23",
+                label: "Napi egy feltört kulcs = 60 év"
+        },
+        {
+                time: "10:59",
+                label: "Saylor: maradjanak befagyasztva?"
+        },
+        {
+                time: "11:11",
+                label: "Miért nem értek egyet"
+        },
+        {
+                time: "13:36",
+                label: "Kvantumbiztos tranzakció már ma"
+        },
+        {
+                time: "14:05",
+                label: "Mi vitte le az árat?"
+        },
+        {
+                time: "16:16",
+                label: "Manipuláció vagy lavina?"
+        },
+        {
+                time: "16:39",
+                label: "A korábbi medvepiacok"
+        },
+        {
+                time: "17:49",
+                label: "Mit tegyél?"
+        },
+        {
+                time: "23:13",
+                label: "Zárás"
+        }
+        ],
+        img: "/pics/e126.jpg",
+        date: "2026.12.06.",
+        members: ["Feri"],
+        topic: "Bevezető - A legrosszabb hét az FTX óta - Röviden: feltörték a bitcoint? - Mit mondtak hivatalosan? - Három álhír - A gyanú a P-256-ra mutat - Két olvasat: nyugodt és aggódó - Mely érmék lennének veszélyben? - Napi egy feltört kulcs = 60 év - Saylor: maradjanak befagyasztva? - Miért nem értek egyet - Kvantumbiztos tranzakció már ma - Mi vitte le az árat? - Manipuláció vagy lavina? - A korábbi medvepiacok - Mit tegyél? - Zárás",
+        yt: "https://youtu.be/NAZyq7TkHzA",
+        related: ["E115", "E93", "E121"],
+        fountain: "https://fountain.fm/show/gCVs8tyNdgXfJqaRbL3N"
+    },
+    {
         name: "Ki és hogyan gazdagszik a pénznyomtatásból?",
         id: "E125",
         intro: "Az újonnan nyomtatott pénz nem egyszerre jut el mindenkihez: van, aki meggazdagszik belőle, és van, aki megfizeti az árát. A Bitcoin Miskolc konferencia után sorra vesszük, hogyan működik a Cantillon-hatás, miért érkezhet most először időben a mi nemzedékünk, és miért nem lehet a bitcoint rendelettel bevezetni. Szó lesz arról is, mit jelent az, hogy az emberiség történetében először van olyan pénzünk, amely véges, és senki sem állíthatja le, és hogyan táplálja a korlátlan pénznyomtatás a véget nem érő háborúkat. A végén bemutatjuk a SeedSigner nevű, csináld magad hardvertárcát, amellyel akár egy fényképből is készülhet seed-phrase.",
@@ -68,7 +150,7 @@ export const podcasts = [
         members: ["Kor", "Feri"],
         topic: "Aki közel ül a pénznyomtatóhoz (Intro) - Életem legvarázslatosabb hétvégéje - Így készül egy Bitcoin konferencia - Cantillon-hatás: most mi érkezünk időben? - Véges pénz, véget érő háborúk? - Nem a politika vezeti be a bitcoint - Kripto vagy Bitcoin a Székelyföldön? - Áprilisban Marosvásárhelyen - Megkeresni kevés, meg is kell tartani - Pénzegyház helyett bitcoiner klub - Miért ajánl többet a YouTube? - Az új szerelem: a SeedSigner - Seed fényképből, QR kockás füzetbe - Le akarták beszélni, mégis tárcát fejleszt",
         yt: "https://youtu.be/SvShBGk_e70",
-        fountain: "https://fountain.fm/show/gCVs8tyNdgXfJqaRbL3N"
+        fountain: "https://fountain.fm/episode/OT4Ah6GU9btIKN9L9YOj"
     },
     {
         name: "Kiben bízhatsz a Bitcoinban? Vagy senkiben sem kellene?",

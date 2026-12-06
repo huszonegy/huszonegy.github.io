@@ -1,0 +1,2784 @@
+1
+00:00:00,520 --> 00:00:05,000
+Sziasztok! Az elmúlt napok eseményei
+
+2
+00:00:02,960 --> 00:00:07,759
+azért felkavarták a hangulatot a Bitcoin
+
+3
+00:00:05,000 --> 00:00:10,240
+tájékán, és gondoltam, hogy egy gyors
+
+4
+00:00:07,759 --> 00:00:12,639
+videóval közéteszem azt, amit eddig
+
+5
+00:00:10,240 --> 00:00:13,880
+tudunk. Ez nem egy sürgősségi videó, de
+
+6
+00:00:12,639 --> 00:00:16,199
+szerintem nagyon fontos, hogy
+
+7
+00:00:13,880 --> 00:00:19,439
+tájékozódjunk hitelesen.
+
+8
+00:00:16,199 --> 00:00:22,400
+A nemzetközi hírekben, a Twitteren és
+
+9
+00:00:19,439 --> 00:00:25,039
+más hírfolyamokban rengeteg találgatás,
+
+10
+00:00:22,400 --> 00:00:27,679
+pletyka és híresztelés terjedte, hogy a
+
+11
+00:00:25,039 --> 00:00:30,160
+bitcoint feltörte. az Open AI vagy éppen
+
+12
+00:00:27,679 --> 00:00:31,720
+a Antropicnak a mesterséges
+
+13
+00:00:30,160 --> 00:00:33,800
+intelligenciaarendszere.
+
+14
+00:00:31,720 --> 00:00:36,200
+És erő ebben tegyünk most egy kicsit
+
+15
+00:00:33,800 --> 00:00:37,920
+tiszta lapot. Hozzunk egy új oldalt és
+
+16
+00:00:36,200 --> 00:00:40,000
+nézzük meg azt tisztán, hogy akkor mi is
+
+17
+00:00:37,920 --> 00:00:42,480
+történt. Az árfolyamnak az alakulását
+
+18
+00:00:40,000 --> 00:00:44,600
+azt látjuk. Elmúlt néhány hétben
+
+19
+00:00:42,480 --> 00:00:46,719
+körülbelül 60 és 80000 dollárnál is volt
+
+20
+00:00:44,600 --> 00:00:48,239
+a Bitcoin, most pedig 40000 dollár
+
+21
+00:00:46,719 --> 00:00:51,079
+környékén állt meg, és még nem tudjuk,
+
+22
+00:00:48,239 --> 00:00:52,559
+hogy hova fog ez vezetni, de külön kell
+
+23
+00:00:51,079 --> 00:00:54,920
+válaszolnunk azt a kérdést, hogy mi lesz
+
+24
+00:00:52,559 --> 00:00:57,000
+az árfolyammal és mi lesz a bitcoinnal.
+
+25
+00:00:54,920 --> 00:00:58,920
+illetve vajban, valóban biztonságos
+
+26
+00:00:57,000 --> 00:01:00,519
+maradt-e a Bitcoin? Többen írtatok
+
+27
+00:00:58,920 --> 00:01:02,760
+nekem, és kérdeztétek privát üzenetben
+
+28
+00:01:00,519 --> 00:01:04,879
+és akár, hogy kommentekben, hogy Feri,
+
+29
+00:01:02,760 --> 00:01:07,600
+mi a helyzet most? Mit lehet erről
+
+30
+00:01:04,879 --> 00:01:09,000
+tudni? És valóban hiteles információt,
+
+31
+00:01:07,600 --> 00:01:10,799
+vagy jól átgondolt információt
+
+32
+00:01:09,000 --> 00:01:12,280
+szeretnének kapni erről a helyzetről.
+
+33
+00:01:10,799 --> 00:01:14,000
+Teljesen megértem őket, én is ezt
+
+34
+00:01:12,280 --> 00:01:16,680
+tettem. Az elmúlt napokban folyamatosan
+
+35
+00:01:14,000 --> 00:01:18,040
+figyeltem a híreket a munkáim mellett,
+
+36
+00:01:16,680 --> 00:01:19,600
+de úgy gondolom sikerült elkapnom a
+
+37
+00:01:18,040 --> 00:01:22,479
+lényeget, és egyeztettünk a 21
+
+38
+00:01:19,600 --> 00:01:24,040
+csoportnak a admin kemény magjával is,
+
+39
+00:01:22,479 --> 00:01:26,240
+akik azért jobban benne vannak
+
+40
+00:01:24,040 --> 00:01:27,759
+programozói szinten ebben az egészben,
+
+41
+00:01:26,240 --> 00:01:29,680
+és megerősítettek abban, hogy amit én
+
+42
+00:01:27,759 --> 00:01:33,119
+látok, igazából ők ugyanazt látják.
+
+43
+00:01:29,680 --> 00:01:35,439
+Úgyhogy ezt én mondom, de természetesen
+
+44
+00:01:33,119 --> 00:01:36,759
+akár az ő véleményük is lehetne. Mivel
+
+45
+00:01:35,439 --> 00:01:37,920
+most nem tudok neveket mondani, és nem
+
+46
+00:01:36,759 --> 00:01:40,640
+is akarok, ezért most csak az én
+
+47
+00:01:37,920 --> 00:01:42,360
+véleményemet fogjátok itt hallani.
+
+48
+00:01:40,640 --> 00:01:45,119
+Szóval nézzük meg, hogy mi is történt
+
+49
+00:01:42,360 --> 00:01:47,399
+valójában.
+
+50
+00:01:45,119 --> 00:01:50,960
+Tehát 60000 dollár körül voltunk néhány
+
+51
+00:01:47,399 --> 00:01:52,000
+nappal ezelőtt, és jött egy NSA, azaz a
+
+52
+00:01:50,960 --> 00:01:53,360
+amerikai titkos szolgálat
+
+53
+00:01:52,000 --> 00:01:55,840
+figyelmeztetett, hogy valami olyan
+
+54
+00:01:53,360 --> 00:01:58,159
+dolgot fedezhetett fel az Open AI vagy
+
+55
+00:01:55,840 --> 00:02:00,000
+az Entropic, amivel veszélyeztethetik
+
+56
+00:01:58,159 --> 00:02:01,200
+egyébként magát a titkosítási
+
+57
+00:02:00,000 --> 00:02:04,360
+rendszereket, nem kifejezetten a
+
+58
+00:02:01,200 --> 00:02:06,600
+bitcoint. Aztán jött egy Prince és egy
+
+59
+00:02:04,360 --> 00:02:08,959
+Drake bejelentés, ők hergelték a
+
+60
+00:02:06,600 --> 00:02:11,120
+tömeget, és ott is egy 10%-os esést
+
+61
+00:02:08,959 --> 00:02:13,640
+szenvedtünk el. majd jött egy csomó
+
+62
+00:02:11,120 --> 00:02:16,640
+álhír, és egészen 40000 dollárig tudták
+
+63
+00:02:13,640 --> 00:02:19,760
+lepo lepofozni az árfolyamot. Röviden mi
+
+64
+00:02:16,640 --> 00:02:21,360
+történt és mi nem? Nyilvános bizonyíték
+
+65
+00:02:19,760 --> 00:02:23,080
+nincs arra, hogy bárki feltörte volna a
+
+66
+00:02:21,360 --> 00:02:26,120
+Bitcoin kulcsot. Ugyanis nem mozdult
+
+67
+00:02:23,080 --> 00:02:28,280
+semmi olyan Bitcoin, olyan UTXO, olyan
+
+68
+00:02:26,120 --> 00:02:30,680
+érme, ami egyébként valakihez tartozik,
+
+69
+00:02:28,280 --> 00:02:33,360
+és az a tutta nélkül mozdult volna meg.
+
+70
+00:02:30,680 --> 00:02:35,680
+A bányászatot semmi nem akadályozza meg.
+
+71
+00:02:33,360 --> 00:02:38,080
+Azóta is átlag 10 percenként jönnek le a
+
+72
+00:02:35,680 --> 00:02:39,400
+blokkok és készülnek az új tranzakciók
+
+73
+00:02:38,080 --> 00:02:41,800
+és egyébként tranzaktálnak is az
+
+74
+00:02:39,400 --> 00:02:44,040
+emberek.
+
+75
+00:02:41,800 --> 00:02:46,680
+Ami viszont tényleg megváltozott, hogy a
+
+76
+00:02:44,040 --> 00:02:49,360
+Bitcoin közössége is nyíltan kihirdette
+
+77
+00:02:46,680 --> 00:02:52,680
+a legfontosabb programozók vagy
+
+78
+00:02:49,360 --> 00:02:55,360
+véleményvezérek, hogy hamarosan már át
+
+79
+00:02:52,680 --> 00:02:56,720
+kell állnunk posztkvantum titkosításra.
+
+80
+00:02:55,360 --> 00:02:59,720
+Ez azt jelenti, hogy a kvantumzentes
+
+81
+00:02:56,720 --> 00:03:02,200
+technikának a rémét el kell ültözzük, de
+
+82
+00:02:59,720 --> 00:03:04,159
+hogy ez a rém, ez itt van-e jelen, itt
+
+83
+00:03:02,200 --> 00:03:07,319
+van-e a szobában körülöttünk, vagy nincs
+
+84
+00:03:04,159 --> 00:03:09,159
+a jelenben, ez a következő diákból majd
+
+85
+00:03:07,319 --> 00:03:13,480
+remélem nyilvánvalóvá válik. Szóval mit
+
+86
+00:03:09,159 --> 00:03:15,799
+is mondtak? Azt mondták, hogy az az NS
+
+87
+00:03:13,480 --> 00:03:18,200
+azt mondta a nemzetbiztonsági titkos
+
+88
+00:03:15,799 --> 00:03:19,920
+szolgálat Amerikában, hogy a mesterség
+
+89
+00:03:18,200 --> 00:03:22,640
+és intelligencia fejlesztések nem
+
+90
+00:03:19,920 --> 00:03:24,440
+jelentenek azon azonnali veszélyt, de
+
+91
+00:03:22,640 --> 00:03:26,319
+széleskörű a fenyegetettség is, hogy
+
+92
+00:03:24,440 --> 00:03:29,480
+lépnünk kell. Alapvetően ez egy korrekt
+
+93
+00:03:26,319 --> 00:03:32,519
+kommunikáció volt. Aztán az Open AI és
+
+94
+00:03:29,480 --> 00:03:33,920
+az Entropic is december 5-én azt
+
+95
+00:03:32,519 --> 00:03:36,120
+nyilatkozta, hogy egyébként tényleg nem
+
+96
+00:03:33,920 --> 00:03:38,519
+veszélyeztetik a posztkvantum
+
+97
+00:03:36,120 --> 00:03:39,959
+szabványait. Szóval nem nem említették
+
+98
+00:03:38,519 --> 00:03:41,799
+egyébként sem az algoritmust, sem a
+
+99
+00:03:39,959 --> 00:03:44,040
+bitcoint, sem pedig a módszertant, vagy
+
+100
+00:03:41,799 --> 00:03:46,920
+egyáltalán azt, hogy melyik titkosítási
+
+101
+00:03:44,040 --> 00:03:49,560
+rendszer az, amelyik veszélyben lehet.
+
+102
+00:03:46,920 --> 00:03:52,200
+Ez egy kicsit ilyen árnyékolt, ilyen
+
+103
+00:03:49,560 --> 00:03:55,799
+kicsit sédi megfogalmazás, hogy akkor
+
+104
+00:03:52,200 --> 00:03:58,239
+most ez valójában kire vonatkozik,
+
+105
+00:03:55,799 --> 00:04:01,360
+miért, tudunk is valamit, vagy nem, és
+
+106
+00:03:58,239 --> 00:04:04,079
+rengeteg pletyka terjedt el. Van például
+
+107
+00:04:01,360 --> 00:04:06,920
+három álhír, ami jelentősen meghatározta
+
+108
+00:04:04,079 --> 00:04:09,040
+az árfolyamot. Ugyanis nem ezek nem az
+
+109
+00:04:06,920 --> 00:04:10,560
+árfolyamok, nem a hírek adják el és
+
+110
+00:04:09,040 --> 00:04:11,840
+veszik a bitcoint, viszont az emberek.
+
+111
+00:04:10,560 --> 00:04:13,640
+És az emberek, akiknek nincsen időjük
+
+112
+00:04:11,840 --> 00:04:15,920
+utánanézni, és hirtelen meghallják azt,
+
+113
+00:04:13,640 --> 00:04:18,199
+hogy hú, valami történt a bitcoinnal, és
+
+114
+00:04:15,920 --> 00:04:19,759
+nem tudják pontosan azt, hogy hogyan is
+
+115
+00:04:18,199 --> 00:04:21,799
+működik a Bitcoin hálózata, milyen
+
+116
+00:04:19,759 --> 00:04:23,120
+titkosítást védi, azok nagyon gyorsan
+
+117
+00:04:21,799 --> 00:04:27,240
+beleesetnek abba a hibába, hogy
+
+118
+00:04:23,120 --> 00:04:29,400
+megfélemlek. Például Kiosaki a szegény
+
+119
+00:04:27,240 --> 00:04:31,240
+papa, gazdag papának a szerzője is
+
+120
+00:04:29,400 --> 00:04:32,720
+nyíltan bevallotta, hogy még egyébként
+
+121
+00:04:31,240 --> 00:04:34,880
+egy néhány hete még vásárolt is
+
+122
+00:04:32,720 --> 00:04:36,160
+bitcoint, most viszont mindennét eladta.
+
+123
+00:04:34,880 --> 00:04:37,800
+Hát köszönjük meg neki is, hogy ilyen
+
+124
+00:04:36,160 --> 00:04:40,199
+alacsony van az árfolyam. Aki most tud
+
+125
+00:04:37,800 --> 00:04:42,280
+beszállni, annak viszont ez egy esélyt,
+
+126
+00:04:40,199 --> 00:04:45,080
+és akár kioszakinek a coinjait is meg
+
+127
+00:04:42,280 --> 00:04:47,880
+tudjátok venni. Szóval az Open AI azt
+
+128
+00:04:45,080 --> 00:04:50,600
+híresztelte, illetve Martin Screlly,
+
+129
+00:04:47,880 --> 00:04:52,160
+hogy az Open AI bebizonyította, hogy P =
+
+130
+00:04:50,600 --> 00:04:55,160
+BPQ-val,
+
+131
+00:04:52,160 --> 00:04:56,479
+BQP-vel ez igazából most ne menjünk bele
+
+132
+00:04:55,160 --> 00:04:59,240
+a részletekbe, de kiderült, hogy ez
+
+133
+00:04:56,479 --> 00:05:02,039
+igazából egy álhír volt. Aztán az is
+
+134
+00:04:59,240 --> 00:05:04,080
+fényt látott december 5-én
+
+135
+00:05:02,039 --> 00:05:06,560
+híresztelések, hogy szatosi érméi
+
+136
+00:05:04,080 --> 00:05:07,919
+megmozdultak. Ugye az lenne az első
+
+137
+00:05:06,560 --> 00:05:11,199
+olyan
+
+138
+00:05:07,919 --> 00:05:13,639
+bizonyítéka annak, hogy kvantumáttörést
+
+139
+00:05:11,199 --> 00:05:15,199
+értek el, hogy ami eddig tényleg millió
+
+140
+00:05:13,639 --> 00:05:17,680
+évekbe került volna, vagy milliárd
+
+141
+00:05:15,199 --> 00:05:19,600
+évekbe és elképzelhetetlen nagy
+
+142
+00:05:17,680 --> 00:05:22,000
+energiába, az elképzelhetetlen nagy
+
+143
+00:05:19,600 --> 00:05:24,800
+energiát azt úgy képzeljétek el, hogy
+
+144
+00:05:22,000 --> 00:05:26,960
+talán a mi nap mi napunk és a
+
+145
+00:05:24,800 --> 00:05:28,600
+naprendszerünk is kevés lenne az összes
+
+146
+00:05:26,960 --> 00:05:30,280
+atom ahhoz, hogy olyan processzorokat
+
+147
+00:05:28,600 --> 00:05:32,520
+építsünk, amivel milliárd év alatt ki
+
+148
+00:05:30,280 --> 00:05:35,000
+lehetne számolni egy ilyen
+
+149
+00:05:32,520 --> 00:05:36,479
+aláírást. És hogyha valaki ezt a
+
+150
+00:05:35,000 --> 00:05:38,039
+jelenben meg tudja mozgatni, akkor azt
+
+151
+00:05:36,479 --> 00:05:40,440
+jelenti, hogy tényleg kvantumáttörést
+
+152
+00:05:38,039 --> 00:05:41,960
+ért el. Ez ki ez bebizony
+
+153
+00:05:40,440 --> 00:05:44,240
+bebizonyosodott errő, ugye ez egyik ez
+
+154
+00:05:41,960 --> 00:05:47,120
+álhír volt és egy nagyon régebbi bányász
+
+155
+00:05:44,240 --> 00:05:49,639
+mozgatta át a régi címe, az új címeire a
+
+156
+00:05:47,120 --> 00:05:52,199
+bitcoinjait. November közepe óta
+
+157
+00:05:49,639 --> 00:05:54,479
+feltételezgetik meg, sejtjik azt, hogy
+
+158
+00:05:52,199 --> 00:05:57,199
+feltörték az RSA
+
+159
+00:05:54,479 --> 00:05:58,560
+2048-at és erre is sincs semmilyen
+
+160
+00:05:57,199 --> 00:06:02,680
+bizonyíték. Teljesen valószínű, hogy
+
+161
+00:05:58,560 --> 00:06:05,639
+árhír volt. A gyanúa P256-os görbére
+
+162
+00:06:02,680 --> 00:06:08,639
+mutat. Amit egyébként a weboldalak,
+
+163
+00:06:05,639 --> 00:06:10,599
+Pesky és az internet használ. És nagyon
+
+164
+00:06:08,639 --> 00:06:12,520
+érdekes, hogy a paraméterei között van
+
+165
+00:06:10,599 --> 00:06:15,039
+egy olyan véletlen szám, egy hatalmas
+
+166
+00:06:12,520 --> 00:06:17,520
+véletlen szám, amit egyébként az NSA
+
+167
+00:06:15,039 --> 00:06:19,280
+generált, és ez későbbiekben még fel fog
+
+168
+00:06:17,520 --> 00:06:20,840
+jönni. A Bitcoin nem ezt a görbét
+
+169
+00:06:19,280 --> 00:06:22,880
+használja, mint sokan úgy gondolják,
+
+170
+00:06:20,840 --> 00:06:25,919
+hogy ezt használja, de nem. A sec
+
+171
+00:06:22,880 --> 00:06:28,039
+P256K1-et használja a Bitcoin és igen,
+
+172
+00:06:25,919 --> 00:06:30,759
+az Ethereum is. Nagyon sok kryptó
+
+173
+00:06:28,039 --> 00:06:33,199
+viszont mást. A Bitcoin ezt használja,
+
+174
+00:06:30,759 --> 00:06:35,599
+és ebbe az a különleges, vagy az a jó,
+
+175
+00:06:33,199 --> 00:06:38,360
+hogy minden egyes paramétere ismert, és
+
+176
+00:06:35,599 --> 00:06:40,919
+ezáltal nincsenek benne olyan rejtett
+
+177
+00:06:38,360 --> 00:06:44,000
+kiskapuk, vagy backdoorok, hátsó ajtók,
+
+178
+00:06:40,919 --> 00:06:45,440
+mint például az NS-nek és a NIST
+
+179
+00:06:44,000 --> 00:06:48,919
+hát nem is tudom, szervezetnek, a
+
+180
+00:06:45,440 --> 00:06:51,360
+tanúsítószervezetnek a a ajánlott
+
+181
+00:06:48,919 --> 00:06:54,160
+görbéje, aminek valószínűleg tartalmaz
+
+182
+00:06:51,360 --> 00:06:56,479
+egy hátsó kaput.
+
+183
+00:06:54,160 --> 00:06:59,120
+Igen, ez egy feltételezések voltak, hogy
+
+184
+00:06:56,479 --> 00:07:00,800
+hogy vajon a NS tényleg tudott-e erről a
+
+185
+00:06:59,120 --> 00:07:02,280
+hátsó kapról, vagy hogyan számolták ki
+
+186
+00:07:00,800 --> 00:07:04,479
+azt a véletlen számot. Talán erre az
+
+187
+00:07:02,280 --> 00:07:07,039
+hissem konkrét adatok is jelentek meg,
+
+188
+00:07:04,479 --> 00:07:09,199
+hogy ami teljesen
+
+189
+00:07:07,039 --> 00:07:11,759
+hát nem is tudom, véletlenszerű-e vagy
+
+190
+00:07:09,199 --> 00:07:16,400
+nem, de egy hatalmas számot adtak meg a
+
+191
+00:07:11,759 --> 00:07:19,680
+P256-nak. De menjünk tovább.
+
+192
+00:07:16,400 --> 00:07:21,919
+Tehát egyrészről nincs RSI áttörés. Ez
+
+193
+00:07:19,680 --> 00:07:24,400
+azt jelenti, hogy a titkosítási görvét
+
+194
+00:07:21,919 --> 00:07:27,479
+még továbbra is egyébként védettnek
+
+195
+00:07:24,400 --> 00:07:29,160
+tartjuk. Nagyon sokan kifejtették a
+
+196
+00:07:27,479 --> 00:07:31,080
+véleményüket egyébként köztük az
+
+197
+00:07:29,160 --> 00:07:32,319
+jelentős szaktekintély. Ők tényleg azt
+
+198
+00:07:31,080 --> 00:07:34,960
+mondják, hogy nincs pánikhelyzet,
+
+199
+00:07:32,319 --> 00:07:37,479
+viszont azért figyelni kell rá. Vannak
+
+200
+00:07:34,960 --> 00:07:39,440
+aggódóbb táborok is. Van, aki azt
+
+201
+00:07:37,479 --> 00:07:41,160
+mondta, hogy továbbra sem már nem
+
+202
+00:07:39,440 --> 00:07:43,240
+megbízható az a görbes, amit a Bitcoin
+
+203
+00:07:41,160 --> 00:07:45,759
+és az etherum is használ. Ez az ő
+
+204
+00:07:43,240 --> 00:07:48,960
+véleménye. Volt a Drakenek a becsülése,
+
+205
+00:07:45,759 --> 00:07:51,800
+ami szerinte a 128 bites titkosítási
+
+206
+00:07:48,960 --> 00:07:53,759
+kulcs igazából 85 bitnek felel meg. Ugye
+
+207
+00:07:51,800 --> 00:07:55,800
+emlékszünk a nyári colcard esetnél, hogy
+
+208
+00:07:53,759 --> 00:07:58,240
+ezek a bitek, ezek az entrópiák meg ezek
+
+209
+00:07:55,800 --> 00:08:00,080
+a hatalmas számrendszerek, ezek
+
+210
+00:07:58,240 --> 00:08:04,599
+mennyire fontosak, hogy a nem mindegy,
+
+211
+00:08:00,080 --> 00:08:06,280
+hogy 1285 256 vagy mondjuk 30 bit védi a
+
+212
+00:08:04,599 --> 00:08:08,240
+tárcádat.
+
+213
+00:08:06,280 --> 00:08:10,639
+És sokan azt mondják, hogy egyébként
+
+214
+00:08:08,240 --> 00:08:12,919
+csak a nagyobb tárcákat üzemeltető
+
+215
+00:08:10,639 --> 00:08:14,039
+tőzsdék azok, akik ennek jobban most per
+
+216
+00:08:12,919 --> 00:08:16,080
+pillanat ki vannak téve, hogy jobban
+
+217
+00:08:14,039 --> 00:08:17,520
+kell gondolkodjunk.
+
+218
+00:08:16,080 --> 00:08:19,199
+Mik azok az érmék, amik veszélyben
+
+219
+00:08:17,520 --> 00:08:20,919
+lehetnek egyáltalán? Mertogy egyébként
+
+220
+00:08:19,199 --> 00:08:22,680
+ha úgy használod a bitcoint, ahogy a
+
+221
+00:08:20,919 --> 00:08:24,280
+szoftverek alapbeállításai vannak, és
+
+222
+00:08:22,680 --> 00:08:26,319
+azt elég nehéz megváltoztatni, vagy nem
+
+223
+00:08:24,280 --> 00:08:28,240
+is lehet, akkor te gyakorlatilag, hogyha
+
+224
+00:08:26,319 --> 00:08:30,720
+egy költesz egy Bitcoin érmét, akkor az
+
+225
+00:08:28,240 --> 00:08:31,919
+a Bitcoin érme az nem ugyanarra a címre
+
+226
+00:08:30,720 --> 00:08:34,120
+megy vissza, hogyha nem költöd el
+
+227
+00:08:31,919 --> 00:08:37,000
+teljesen. Tehát van egy
+
+228
+00:08:34,120 --> 00:08:39,200
+mondjuk forintban mondva 100000 Ft-os
+
+229
+00:08:37,000 --> 00:08:41,479
+Bitcoin címleted, és te abból fizetsz
+
+230
+00:08:39,200 --> 00:08:43,519
+60000 Ft-ot, akkor az a 60000 Ftnyi
+
+231
+00:08:41,479 --> 00:08:45,240
+Bitcoin az elmegy a nyilván annak a
+
+232
+00:08:43,519 --> 00:08:47,399
+félnak, akinek el akarod küldeni. A
+
+233
+00:08:45,240 --> 00:08:48,760
+40000 viszont nem marad ott a helyén, és
+
+234
+00:08:47,399 --> 00:08:50,720
+nem is ugyanoda megy vissza, hanem egy
+
+235
+00:08:48,760 --> 00:08:52,279
+teljesen másik címre, egy olyan címre
+
+236
+00:08:50,720 --> 00:08:54,440
+megy rá, ami teljesen új és friss.
+
+237
+00:08:52,279 --> 00:08:56,040
+Ezeket maguk kezelik a tárcák. Ennek nem
+
+238
+00:08:54,440 --> 00:08:58,240
+kell, hogy tudomásod legyen erről.
+
+239
+00:08:56,040 --> 00:08:59,680
+Viszont nekem amikor kezdőként ezt
+
+240
+00:08:58,240 --> 00:09:01,720
+láttam, akkor kicsit olyan fura volt,
+
+241
+00:08:59,680 --> 00:09:03,760
+hogy én azt hittem, hogy a címek mindig
+
+242
+00:09:01,720 --> 00:09:06,040
+állandóak, és a címek igazából mint a
+
+243
+00:09:03,760 --> 00:09:07,880
+bankszámlaszámok úgy viselkednek.
+
+244
+00:09:06,040 --> 00:09:09,959
+Valójában igen. Viszont minden egyes
+
+245
+00:09:07,880 --> 00:09:11,560
+tárcát hoz, amit generálsz magadnak,
+
+246
+00:09:09,959 --> 00:09:13,920
+akár szoftveres, akár hardver valóben,
+
+247
+00:09:11,560 --> 00:09:16,160
+teljesen mindegy. Ott körülbelül négy
+
+248
+00:09:13,920 --> 00:09:18,079
+milliárdnyi, vagy egészen sok címed van,
+
+249
+00:09:16,160 --> 00:09:20,000
+tehát mindig van új címed, amire át
+
+250
+00:09:18,079 --> 00:09:22,200
+tudod tenni az érméidet. De viszont
+
+251
+00:09:20,000 --> 00:09:25,600
+régebben, mielőtt ez a szabány bejött a
+
+252
+00:09:22,200 --> 00:09:28,000
+Bitcoin világába, előtte még állandó
+
+253
+00:09:25,600 --> 00:09:31,440
+címeket használtak, és körülbelül a
+
+254
+00:09:28,000 --> 00:09:33,760
+Bitcoin készletének az 1ada van ilyen
+
+255
+00:09:31,440 --> 00:09:37,920
+címen, aminek igazából látszik a
+
+256
+00:09:33,760 --> 00:09:39,440
+publikus kódja. a címe az újabbaknál
+
+257
+00:09:37,920 --> 00:09:41,959
+most már azt használjuk, hogy azok egy
+
+258
+00:09:39,440 --> 00:09:43,720
+hashsel vannak védve. Igazából azt,
+
+259
+00:09:41,959 --> 00:09:45,519
+hogyha nem költöttél még erről a
+
+260
+00:09:43,720 --> 00:09:47,760
+címedről, és mindig egy új címet teszed
+
+261
+00:09:45,519 --> 00:09:49,320
+vissza az aprót, amit egyébként mondom
+
+262
+00:09:47,760 --> 00:09:50,560
+még egyszer, a szoftverek így működnek
+
+263
+00:09:49,320 --> 00:09:52,040
+jelenleg is, tehát nem kellett neked
+
+264
+00:09:50,560 --> 00:09:54,959
+semmit beállítani, hogy így működjön. Ez
+
+265
+00:09:52,040 --> 00:09:56,800
+alapból így működik már egy jó ideje,
+
+266
+00:09:54,959 --> 00:09:59,040
+akkor azok a címek nem nagyon
+
+267
+00:09:56,800 --> 00:10:00,839
+megtörhetőek alapvetően kvantumszentás
+
+268
+00:09:59,040 --> 00:10:02,640
+technikával sem, de az a probléma a
+
+269
+00:10:00,839 --> 00:10:04,360
+kvantumszán technikával, hogy még nincs
+
+270
+00:10:02,640 --> 00:10:06,240
+itt nincsen működő modell, azt sem
+
+271
+00:10:04,360 --> 00:10:08,519
+tudják még igazából, hogy hogyan lehetne
+
+272
+00:10:06,240 --> 00:10:10,040
+ezt skálázni, hogy értelmes feladatokat
+
+273
+00:10:08,519 --> 00:10:15,680
+is el lehessen vele végezni, ne csak egy
+
+274
+00:10:10,040 --> 00:10:19,399
+elméleti, hát elméleti játék legyen.
+
+275
+00:10:15,680 --> 00:10:21,040
+Tehát aki BC1Q-val kezdődik a címe, az
+
+276
+00:10:19,399 --> 00:10:23,079
+több mint valószínű teljesen
+
+277
+00:10:21,040 --> 00:10:25,279
+biztonságban egyébként is, de azért
+
+278
+00:10:23,079 --> 00:10:27,519
+figyelni kell és ezért is hoztuk létre
+
+279
+00:10:25,279 --> 00:10:30,000
+ezt a videót.
+
+280
+00:10:27,519 --> 00:10:31,959
+eset az, hogyha valaki tényleg áttörést
+
+281
+00:10:30,000 --> 00:10:33,640
+érhetett volna el, és akkor képzeljétek
+
+282
+00:10:31,959 --> 00:10:35,079
+el, hogy mondjuk ha napi egy kulcsot
+
+283
+00:10:33,640 --> 00:10:38,000
+feltörl mondjuk a szatosinak a
+
+284
+00:10:35,079 --> 00:10:40,839
+tárcájából, ami nem egy tárca valójában,
+
+285
+00:10:38,000 --> 00:10:43,040
+hanem különböző tárcák, minden egyes 50
+
+286
+00:10:40,839 --> 00:10:45,639
+bitcoinhoz egy-egy külön tárca tartozik,
+
+287
+00:10:43,040 --> 00:10:48,440
+ugyanis régebben így bányásztak, akkor
+
+288
+00:10:45,639 --> 00:10:50,399
+is 60 évig tartana egyébként még valaki
+
+289
+00:10:48,440 --> 00:10:51,639
+ezt feltörné. A legrosszabb esetben ez
+
+290
+00:10:50,399 --> 00:10:53,639
+nem azt jelenti, hogy ez lehetséges,
+
+291
+00:10:51,639 --> 00:10:55,160
+csak hogyha olyan áttörést értek el, ami
+
+292
+00:10:53,639 --> 00:10:57,480
+rendkívül
+
+293
+00:10:55,160 --> 00:11:01,839
+kellemetlenre a mondjuk a titkosításokra
+
+294
+00:10:57,480 --> 00:11:04,320
+nézve, akkor ez történhet meg.
+
+295
+00:11:01,839 --> 00:11:06,279
+Másik kérdés, ezt Michael Sailor vetette
+
+296
+00:11:04,320 --> 00:11:07,839
+fel, hogy és ezt már nagyon sokan
+
+297
+00:11:06,279 --> 00:11:09,880
+felvetették előtte, de ő most megint
+
+298
+00:11:07,839 --> 00:11:11,800
+bedobta, hogy az elveszett termék
+
+299
+00:11:09,880 --> 00:11:14,360
+maradjanak befogyasztva.
+
+300
+00:11:11,800 --> 00:11:16,480
+Én Én és nagyon sok mindenki más ezzel
+
+301
+00:11:14,360 --> 00:11:18,920
+nem ért egyet a Bitcoin világában. Én
+
+302
+00:11:16,480 --> 00:11:21,200
+úgy gondolom, hogy az érmék azok azokhoz
+
+303
+00:11:18,920 --> 00:11:25,160
+tartoznak, akik azokat fogadták és
+
+304
+00:11:21,200 --> 00:11:27,000
+megdolgoztak érte. Azokat elvenni az nem
+
+305
+00:11:25,160 --> 00:11:29,079
+jó dolog. És honnan tudjuk azt, hogy
+
+306
+00:11:27,000 --> 00:11:31,519
+Szatosi tényleg nincs életben, és nem
+
+307
+00:11:29,079 --> 00:11:32,880
+tudja mozgatni a bitcoinjait?
+
+308
+00:11:31,519 --> 00:11:34,839
+Ö, vagy csak egyszerűen csak hátra
+
+309
+00:11:32,880 --> 00:11:37,040
+vonult, hogyha egyszer befagyasszanak
+
+310
+00:11:34,839 --> 00:11:39,440
+egy érmét, valakinek az érmé teljesen
+
+311
+00:11:37,040 --> 00:11:41,079
+hogy él-e vagy holte, akkor arra
+
+312
+00:11:39,440 --> 00:11:43,399
+lehetőség lenne, hogy a tiédet is
+
+313
+00:11:41,079 --> 00:11:45,279
+befagyasszák egyszer, vagy azokat a
+
+314
+00:11:43,399 --> 00:11:47,200
+országoknak az érmé befagyasszák, akik
+
+315
+00:11:45,279 --> 00:11:50,920
+akivel nem értünk egyet. A szabad
+
+316
+00:11:47,200 --> 00:11:53,320
+pénznek az egyik alapvető erénye és
+
+317
+00:11:50,920 --> 00:11:55,040
+funkciója, hogy az az ellenséget pénze
+
+318
+00:11:53,320 --> 00:11:56,920
+is, az mindenki pénze, azt nem lehet
+
+319
+00:11:55,040 --> 00:11:59,839
+befagyasztani, és nem lehet elvenni
+
+320
+00:11:56,920 --> 00:12:01,079
+mástól az akaratán kívül arra anélkül,
+
+321
+00:11:59,839 --> 00:12:02,720
+hogy ő alá nem írta volna ezt a
+
+322
+00:12:01,079 --> 00:12:04,120
+tranzakciót.
+
+323
+00:12:02,720 --> 00:12:07,000
+Aztán itt bejöttek olyan különböző
+
+324
+00:12:04,120 --> 00:12:08,480
+gondolatok is, hogy és amiatt teljesen
+
+325
+00:12:07,000 --> 00:12:10,160
+én is egyet tudok egyet tudok érteni,
+
+326
+00:12:08,480 --> 00:12:12,240
+hogy igenis hagyjuk ott Satosinak az
+
+327
+00:12:10,160 --> 00:12:13,920
+érmé, igen, hogyha ő nem nyúl hozzá és
+
+328
+00:12:12,240 --> 00:12:17,000
+látja ezt a fenyegetettséget, akkor vagy
+
+329
+00:12:13,920 --> 00:12:19,000
+már nincs közöttünk, vagy pedig így
+
+330
+00:12:17,000 --> 00:12:21,000
+gondolja jónak, vagy nem törődik vele.
+
+331
+00:12:19,000 --> 00:12:22,800
+Ez is egy megoldás lehet, nem? Akkor
+
+332
+00:12:21,000 --> 00:12:26,199
+viszont a kvantumzánes technikának van
+
+333
+00:12:22,800 --> 00:12:28,120
+egy olyan bountyja, egy olyan jó kis
+
+334
+00:12:26,199 --> 00:12:30,959
+nyereményjátéka, hogyha ők azt meg
+
+335
+00:12:28,120 --> 00:12:32,320
+tudják fejteni, akkor igazából 50
+
+336
+00:12:30,959 --> 00:12:35,040
+bitcoinokat tudnak kapni, hogyha
+
+337
+00:12:32,320 --> 00:12:36,600
+feltörnek egy-egy címkét. És ha jobban
+
+338
+00:12:35,040 --> 00:12:38,920
+belegondolunk, ez az igazi proof of
+
+339
+00:12:36,600 --> 00:12:41,240
+work, mert hát elvégezte a munkát érte
+
+340
+00:12:38,920 --> 00:12:42,519
+és megkapta. Gondoljatok bele, hogy ez
+
+341
+00:12:41,240 --> 00:12:44,639
+mennyivel másabb, mint a mi
+
+342
+00:12:42,519 --> 00:12:46,639
+joggrendszerünk. Én úgy gondolom, ez
+
+343
+00:12:44,639 --> 00:12:48,120
+hogy ez igazságos tud lenni. Vigyáznunk
+
+344
+00:12:46,639 --> 00:12:50,160
+kell az érméninkre, és azt meg is kell
+
+345
+00:12:48,120 --> 00:12:51,880
+tudnunk védeni. Tudnunk kell azt, hogy
+
+346
+00:12:50,160 --> 00:12:53,639
+hogyan működik a rendszer. Hogyha
+
+347
+00:12:51,880 --> 00:12:55,639
+bitcoint tárolsz saját magadnak, ami egy
+
+348
+00:12:53,639 --> 00:12:57,399
+nagyon jó dolog, arra fel kell készülni
+
+349
+00:12:55,639 --> 00:12:58,920
+és meg meg kell szerezni azokat a
+
+350
+00:12:57,399 --> 00:13:00,720
+szükséges ismereteket, amik ahhoz
+
+351
+00:12:58,920 --> 00:13:03,240
+kellenek, hogy tényleg magabiztosan tudj
+
+352
+00:13:00,720 --> 00:13:05,480
+tárolni és felelőssé teljesen. Én úgy
+
+353
+00:13:03,240 --> 00:13:07,680
+gondolom, hogy ez egyre könnyebb lesz
+
+354
+00:13:05,480 --> 00:13:09,279
+majd a jövőben, mert egyre többen
+
+355
+00:13:07,680 --> 00:13:10,920
+érdeklődnek a Bitcoin iránt, és egyre
+
+356
+00:13:09,279 --> 00:13:12,480
+több igény lesz arra, hogy megoldásokat
+
+357
+00:13:10,920 --> 00:13:15,360
+hozzunk.
+
+358
+00:13:12,480 --> 00:13:17,839
+Úgyhogy nem lesz az annyira ijesztő, de
+
+359
+00:13:15,360 --> 00:13:20,199
+tudjátok a siker az sosem olyan, hogy
+
+360
+00:13:17,839 --> 00:13:21,680
+egyszer megszerzed, egyszer megszerzed a
+
+361
+00:13:20,199 --> 00:13:23,839
+vagyont például, egyszer sikeres leszel,
+
+362
+00:13:21,680 --> 00:13:26,240
+és akkor örökké sikeres leszel. Azt nap
+
+363
+00:13:23,839 --> 00:13:28,360
+mint nap, minden egyes napálni kell, be
+
+364
+00:13:26,240 --> 00:13:29,839
+kell bizonyítani időről időre, hogy te
+
+365
+00:13:28,360 --> 00:13:32,199
+még mindig képes vagy rá, te mindig
+
+366
+00:13:29,839 --> 00:13:34,680
+hasznos vagy, és te mind még mindig érsz
+
+367
+00:13:32,199 --> 00:13:38,399
+annyit, amennyi a vagyonod például.
+
+368
+00:13:34,680 --> 00:13:40,160
+Ugyanez Bitcoin is természetesen.
+
+369
+00:13:38,399 --> 00:13:42,360
+Quvantumbiztos tranzakciókat képzeljétek
+
+370
+00:13:40,160 --> 00:13:45,160
+el már a mai napon is, illetve az előző
+
+371
+00:13:42,360 --> 00:13:48,320
+napokban is küldtek lelkes felhasználók,
+
+372
+00:13:45,160 --> 00:13:50,440
+akik 20 másodperc alatt tudtak aláírni
+
+373
+00:13:48,320 --> 00:13:52,320
+egy így egy tranzakciót. Ezáltal már
+
+374
+00:13:50,440 --> 00:13:54,120
+kvantumbiztos tranzakció is létezik
+
+375
+00:13:52,320 --> 00:13:56,079
+egyébként a Bitcoin hálózatán. Azért
+
+376
+00:13:54,120 --> 00:13:58,120
+kérdés az, hogy megegyezünk-e benne,
+
+377
+00:13:56,079 --> 00:13:59,720
+milyen szoftvereket használunk, de úgy
+
+378
+00:13:58,120 --> 00:14:01,880
+gondolom ez csak rajtunk múlik.
+
+379
+00:13:59,720 --> 00:14:03,320
+Szegviten és a hagyományos hálózaton
+
+380
+00:14:01,880 --> 00:14:05,399
+keresztül is tudták egyébként ezeket
+
+381
+00:14:03,320 --> 00:14:07,680
+küldeni. Ezeket meg lehet nézni jelenleg
+
+382
+00:14:05,399 --> 00:14:09,440
+is a hálózaton. Szóval mi vitte le az
+
+383
+00:14:07,680 --> 00:14:12,920
+árát a bitcoinnak? Mert sokan igazából
+
+384
+00:14:09,440 --> 00:14:14,240
+ezt kérdezik. Azt kérdezték tőlem, hogy
+
+385
+00:14:12,920 --> 00:14:15,720
+Feri, mi lesz a bitcoinnal? És ilyenkor
+
+386
+00:14:14,240 --> 00:14:16,959
+mindig visszakérdezem, hogy oké, de az
+
+387
+00:14:15,720 --> 00:14:18,839
+árfolyammal mi lesz, vagy pedig a
+
+388
+00:14:16,959 --> 00:14:21,199
+biztonsággal? Én úgy gondolom, az
+
+389
+00:14:18,839 --> 00:14:22,920
+árfolyam majd megoldja magát. Ez úgy is
+
+390
+00:14:21,199 --> 00:14:25,360
+ki fogja magát rúgni, ki fogja magát
+
+391
+00:14:22,920 --> 00:14:27,160
+forni. A gyengébb kezek eladnak, akik
+
+392
+00:14:25,360 --> 00:14:29,160
+kevésbé értenek hozzá, az erősebb kezek
+
+393
+00:14:27,160 --> 00:14:32,199
+pedig megveszik, akik értenek hozzá és
+
+394
+00:14:29,160 --> 00:14:33,600
+felmérik annak a felelősségét és
+
+395
+00:14:32,199 --> 00:14:35,839
+jelentőségét, hogy bitcoint tudnak
+
+396
+00:14:33,600 --> 00:14:37,920
+tárolni és venni még ilyen alacsonyabb
+
+397
+00:14:35,839 --> 00:14:41,160
+áron is, és jóval alacsonyabb áron, mint
+
+398
+00:14:37,920 --> 00:14:42,800
+az előző csúcs. A Bitcoin biztonság az
+
+399
+00:14:41,160 --> 00:14:45,600
+egy sokkal fontosabb kérdés. Ezeket
+
+400
+00:14:42,800 --> 00:14:48,399
+vettük át az előző diákon. Tehát nincsen
+
+401
+00:14:45,600 --> 00:14:50,399
+fas, nem kell megijedni. A Bitcoin
+
+402
+00:14:48,399 --> 00:14:53,560
+továbbra is biztonságos. A mai nap is
+
+403
+00:14:50,399 --> 00:14:55,639
+nincs nincs a szobában kvantum fantom,
+
+404
+00:14:53,560 --> 00:14:57,680
+ami ellopja a bitcoinunkat, de oda kell
+
+405
+00:14:55,639 --> 00:15:00,440
+rá figyelni is, mert dolgoznak a ezen a
+
+406
+00:14:57,680 --> 00:15:02,120
+megoldáson. 2027 január végéig jelezték
+
+407
+00:15:00,440 --> 00:15:04,199
+a fejlesztők, hogy addig elő fognak
+
+408
+00:15:02,120 --> 00:15:05,399
+állni egy olyan javaslatcsomaggal, ami
+
+409
+00:15:04,199 --> 00:15:06,920
+úgy gondolják, hogy mindenkinek
+
+410
+00:15:05,399 --> 00:15:08,920
+megfelelő lehet, és akkor majd közösen
+
+411
+00:15:06,920 --> 00:15:11,160
+eldöntjük konszenzussal, hogy tényleg
+
+412
+00:15:08,920 --> 00:15:13,639
+jó-e ez vagy nem. De mégis mi vitte le
+
+413
+00:15:11,160 --> 00:15:15,320
+az árát? A félelem természetesen az,
+
+414
+00:15:13,639 --> 00:15:18,600
+hogy mi lesz a bitcoinnal. Meg is értem
+
+415
+00:15:15,320 --> 00:15:20,399
+egyébként. Érdekes volt figyelni a a
+
+416
+00:15:18,600 --> 00:15:23,000
+magukat, az információkat is, de én már
+
+417
+00:15:20,399 --> 00:15:25,399
+kicsit gyanakodtam, hogy ez egy picit
+
+418
+00:15:23,000 --> 00:15:27,440
+ez inkább félelemkeltés, és sok cég
+
+419
+00:15:25,399 --> 00:15:29,440
+egyébként reklámozta is az ő saját
+
+420
+00:15:27,440 --> 00:15:31,440
+megoldását, hogy hát hú, vége van a
+
+421
+00:15:29,440 --> 00:15:34,360
+Bitcoinnak, de az én megoldásom az itt
+
+422
+00:15:31,440 --> 00:15:36,480
+van, és az milyen szuper. Tőkeétel,
+
+423
+00:15:34,360 --> 00:15:38,199
+rengeteg tőkeáttétel épült ki a
+
+424
+00:15:36,480 --> 00:15:40,959
+tőzsdéken. Ezeknek minden egyes
+
+425
+00:15:38,199 --> 00:15:43,800
+bemarket, minden egyes lefelé tartó
+
+426
+00:15:40,959 --> 00:15:47,079
+árfolyam esés alatt sajnos vége kell,
+
+427
+00:15:43,800 --> 00:15:49,040
+hogy legyen. Ugyanis ezek nélkül nem
+
+428
+00:15:47,079 --> 00:15:51,120
+tudunk feljebb menni. Állhírek
+
+429
+00:15:49,040 --> 00:15:53,160
+tömkelege, intézményi kiáramlás a
+
+430
+00:15:51,120 --> 00:15:55,000
+Bitcoin LTF-ekből, amik egyébként
+
+431
+00:15:53,160 --> 00:15:57,000
+ugyanúgy tőzsdei
+
+432
+00:15:55,000 --> 00:15:58,880
+hogy mondjam, mozgások, mert emberek
+
+433
+00:15:57,000 --> 00:16:00,120
+általában azért vesznek LTF-et, mert nem
+
+434
+00:15:58,880 --> 00:16:01,560
+akarnak még a Coinbase-re, vagy a
+
+435
+00:16:00,120 --> 00:16:03,079
+Binance-re, vagy egyéb tőzsdyre menni,
+
+436
+00:16:01,560 --> 00:16:05,839
+inkább megveszik a saját bankjuknál az
+
+437
+00:16:03,079 --> 00:16:07,839
+ETF-et, ugyanúgy működik. Meg hát ugye
+
+438
+00:16:05,839 --> 00:16:10,040
+eleve be marketben vagyunk, úgyhogy
+
+439
+00:16:07,839 --> 00:16:11,560
+ennek itt volt az alja. egy
+
+440
+00:16:10,040 --> 00:16:13,360
+kriptospecifikus
+
+441
+00:16:11,560 --> 00:16:15,720
+esés volt, tehát alapvetően Nazdak nem
+
+442
+00:16:13,360 --> 00:16:17,279
+annyira esett vele.
+
+443
+00:16:15,720 --> 00:16:20,480
+Úgyhogy
+
+444
+00:16:17,279 --> 00:16:22,040
+ez történt. Sokan egyébként Ázsiában is
+
+445
+00:16:20,480 --> 00:16:25,079
+azon gondolkodnak, hogy ez egy
+
+446
+00:16:22,040 --> 00:16:27,240
+manipuláció és vagy lavina volt. Több
+
+447
+00:16:25,079 --> 00:16:29,720
+mint 500000 kereskedőt, fél millió
+
+448
+00:16:27,240 --> 00:16:32,839
+kereskedőt likvidáltak, 4 milliárd
+
+449
+00:16:29,720 --> 00:16:36,160
+pozíciót zártak be, és Binanceel a
+
+450
+00:16:32,839 --> 00:16:38,040
+legnagyobb likvidációt is újra áttörték,
+
+451
+00:16:36,160 --> 00:16:40,160
+vagy megdöntötték. 50 millió dollár
+
+452
+00:16:38,040 --> 00:16:43,120
+értékű volt.
+
+453
+00:16:40,160 --> 00:16:46,240
+A bitcoint szerintem megtakarításként
+
+454
+00:16:43,120 --> 00:16:48,199
+kell kezelni. A diáknak egy része, ahogy
+
+455
+00:16:46,240 --> 00:16:49,720
+láttátok, tőzsdérről szólt. Az két
+
+456
+00:16:48,199 --> 00:16:51,680
+különböző dolog. Én úgy gondolom, a
+
+457
+00:16:49,720 --> 00:16:53,600
+bitcoint hosszútávú tárolásra és
+
+458
+00:16:51,680 --> 00:16:55,600
+értékmegőrzésre érdemes a legjobban
+
+459
+00:16:53,600 --> 00:16:57,440
+használni, de természetesen, mint minden
+
+460
+00:16:55,600 --> 00:16:58,959
+mással lehet tőzsdén is kereskedni vele,
+
+461
+00:16:57,440 --> 00:17:01,240
+ahogy lehet sport fogadni
+
+462
+00:16:58,959 --> 00:17:04,839
+sporteseményekre is, meg arra is, hogy
+
+463
+00:17:01,240 --> 00:17:07,199
+ki lesz a következő brit trónörökös.
+
+464
+00:17:04,839 --> 00:17:09,199
+Mindenre lehet fogadni a tőzsdén is,
+
+465
+00:17:07,199 --> 00:17:10,839
+illetve a való életben is. A Bitcoin
+
+466
+00:17:09,199 --> 00:17:12,959
+pedig egy teljesen másik eszköz,
+
+467
+00:17:10,839 --> 00:17:15,400
+szerintem másra való, nem a tőzsdézésre
+
+468
+00:17:12,959 --> 00:17:18,600
+való, hanem hosszútávú értékmegőrzésre.
+
+469
+00:17:15,400 --> 00:17:20,640
+De nézzük meg, hogy az előző bika bika
+
+470
+00:17:18,600 --> 00:17:23,559
+piacok után a medvepiacok meddig
+
+471
+00:17:20,640 --> 00:17:27,439
+tartottak. 2013-15 között ez 14 hónap
+
+472
+00:17:23,559 --> 00:17:30,640
+volt, aztán 12, 12 és most 14 hónap tart
+
+473
+00:17:27,439 --> 00:17:33,640
+most ez a lefelé menet. Ez a medvepiac.
+
+474
+00:17:30,640 --> 00:17:36,720
+Itt 126000-ről estünk 40000-re. Ez 68-os
+
+475
+00:17:33,640 --> 00:17:40,240
+leértékelődés. Az előző medvepiacokhoz
+
+476
+00:17:36,720 --> 00:17:41,919
+képest ez alapvetően még elmarad. Azt
+
+477
+00:17:40,240 --> 00:17:43,480
+látjuk, hogy van egy csökkenő tendencia.
+
+478
+00:17:41,919 --> 00:17:46,480
+A kérdés az, hogy ez most is meglesz-e
+
+479
+00:17:43,480 --> 00:17:47,840
+így. Ez a jövő zenéje, ezt nem tudjuk.
+
+480
+00:17:46,480 --> 00:17:50,480
+Sokkal fontosabb az, hogy a Bitcoin
+
+481
+00:17:47,840 --> 00:17:52,200
+biztonságos-e vagy nem. De azt pedig már
+
+482
+00:17:50,480 --> 00:17:54,640
+megbeszéltük, hogy a Bitcoin alapvetően
+
+483
+00:17:52,200 --> 00:17:56,360
+biztonságos eszköz. Tehát nagyon fontos,
+
+484
+00:17:54,640 --> 00:17:59,120
+ne pánikolj,
+
+485
+00:17:56,360 --> 00:18:00,880
+ne kattints sehova, ahova egyébként nem
+
+486
+00:17:59,120 --> 00:18:03,440
+gondoltad meg, hogy kattintasz. Nagyon
+
+487
+00:18:00,880 --> 00:18:05,480
+sok most a csalás. Engem is egyébként
+
+488
+00:18:03,440 --> 00:18:07,760
+rendszeresen keresnek külföldi számokon,
+
+489
+00:18:05,480 --> 00:18:09,600
+ha egyet kinyomok, egy másodperc múlva
+
+490
+00:18:07,760 --> 00:18:11,960
+Nagy-Britanniából, Spanyolországból,
+
+491
+00:18:09,600 --> 00:18:14,000
+Franciaországból, Ciprusról hívnak.
+
+492
+00:18:11,960 --> 00:18:15,159
+törléstiltás, minden ilyen telefonszámra
+
+493
+00:18:14,000 --> 00:18:17,799
+nem keresnek titeket szerintem
+
+494
+00:18:15,159 --> 00:18:19,840
+külföldről sehonnan. És ne adjátok meg
+
+495
+00:18:17,799 --> 00:18:22,280
+senkinek a seed szavakat. Nagyon fontos.
+
+496
+00:18:19,840 --> 00:18:24,480
+Tehát bárki, aki segíteni akar távolról,
+
+497
+00:18:22,280 --> 00:18:26,039
+az annak semmiképpen nem szabad megadni
+
+498
+00:18:24,480 --> 00:18:28,039
+ezeket az adatokat, hiszen akkor
+
+499
+00:18:26,039 --> 00:18:29,600
+hozzáfélhetnek a bitcoinjaidhoz. Nagyon
+
+500
+00:18:28,039 --> 00:18:32,080
+sokan ezt kihasználják és csalásra
+
+501
+00:18:29,600 --> 00:18:34,000
+használják ezeket az alkalmakat.
+
+502
+00:18:32,080 --> 00:18:35,480
+Kisösszegnél szerintük nincs teendőt.
+
+503
+00:18:34,000 --> 00:18:37,480
+Az, hogy kinek mi a kis összeg, az egy
+
+504
+00:18:35,480 --> 00:18:40,200
+jó kérdés. Szerintem mindenkinek más a
+
+505
+00:18:37,480 --> 00:18:41,960
+kisösszeg. Én úgy gondolom, hogyha a
+
+506
+00:18:40,200 --> 00:18:43,720
+olyan címeket használsz, amiket
+
+507
+00:18:41,960 --> 00:18:46,280
+egyébként egy átlagtárcafelhasználó,
+
+508
+00:18:43,720 --> 00:18:48,440
+átlaghver valet használó használ, akkor
+
+509
+00:18:46,280 --> 00:18:50,320
+valószínűleg nem lehet gond. A egyről
+
+510
+00:18:48,440 --> 00:18:52,520
+tprut címek azok egyébként, amik úgy
+
+511
+00:18:50,320 --> 00:18:54,919
+vannak építve, hogy a nyilvános legyen a
+
+512
+00:18:52,520 --> 00:18:57,280
+kulcsa. Ezekről érdemes átmigrálni
+
+513
+00:18:54,919 --> 00:18:59,600
+szegvit vagy egyéb címekre, amit
+
+514
+00:18:57,280 --> 00:19:01,120
+egyébként a tárca alapból felkínál. Ha
+
+515
+00:18:59,600 --> 00:19:03,080
+nem tudod, esetleg keres rá, vagy írd be
+
+516
+00:19:01,120 --> 00:19:05,799
+kommentbe, és akkor a 21 csoportba is
+
+517
+00:19:03,080 --> 00:19:07,880
+tudunk ebben segíteni. Ne hagyszálj újra
+
+518
+00:19:05,799 --> 00:19:11,880
+címeket, de ezt egyébként minden egyes
+
+519
+00:19:07,880 --> 00:19:14,280
+szoftver tárca meg szoftver is kerüli.
+
+520
+00:19:11,880 --> 00:19:16,080
+Természetesen tudsz saját címre is
+
+521
+00:19:14,280 --> 00:19:19,559
+küldeni, hogyha nagyon szeretnél, de
+
+522
+00:19:16,080 --> 00:19:21,080
+érdemes nem használni őket.
+
+523
+00:19:19,559 --> 00:19:23,159
+Erről már beszéltünk jelentős
+
+524
+00:19:21,080 --> 00:19:26,440
+összegekről. Tőkeétel. Hát igen, ez
+
+525
+00:19:23,159 --> 00:19:29,240
+probléma lehet. Ilyenkor. Ne próbáljátok
+
+526
+00:19:26,440 --> 00:19:32,520
+meg elkapni a kést. És ez nagyon fontos
+
+527
+00:19:29,240 --> 00:19:36,559
+gondolat szerintem beszélgettem tegnap
+
+528
+00:19:32,520 --> 00:19:37,919
+egy üzenetben egy egy srácal, aki rámírt
+
+529
+00:19:36,559 --> 00:19:39,480
+bitcoinal kapcsolatban ugyanezeket a
+
+530
+00:19:37,919 --> 00:19:41,520
+kérdéseket tették fel, amit ti is meg
+
+531
+00:19:39,480 --> 00:19:44,640
+mindenki más is, meg amire erről a videó
+
+532
+00:19:41,520 --> 00:19:46,360
+amiről a videó most szólt, és kérdezte,
+
+533
+00:19:44,640 --> 00:19:49,200
+hogy most érdemes-e bitcoint vásárolni
+
+534
+00:19:46,360 --> 00:19:50,799
+vagy nem. Én úgy gondolom, nekem az a
+
+535
+00:19:49,200 --> 00:19:52,799
+értékrendem, én az nekem az az
+
+536
+00:19:50,799 --> 00:19:54,520
+ajánlásom, hogy Bcoint nem akkor
+
+537
+00:19:52,799 --> 00:19:57,000
+vásárolsz, amikor le vagy felesik az
+
+538
+00:19:54,520 --> 00:19:58,760
+árfolyam, hanem akkor vásárolsz, mikor
+
+539
+00:19:57,000 --> 00:20:00,159
+pénzed van rá, mikor olyan pénzed van,
+
+540
+00:19:58,760 --> 00:20:02,440
+amit el akarsz tenni, amit egyszer
+
+541
+00:20:00,159 --> 00:20:04,880
+megkerestél, és most rövid távon nincs
+
+542
+00:20:02,440 --> 00:20:07,280
+rá szükséged, ezért félrerakod. Ne
+
+543
+00:20:04,880 --> 00:20:09,440
+feszítsétek ki magatokat túlságosan,
+
+544
+00:20:07,280 --> 00:20:11,240
+mert az árfolyam sokkal mélyebbre eshet,
+
+545
+00:20:09,440 --> 00:20:14,679
+mint a te te kitartásod, és sokkal
+
+546
+00:20:11,240 --> 00:20:16,840
+magasabbra mehet, mint a türelmed. Ezért
+
+547
+00:20:14,679 --> 00:20:18,360
+sokan túl magasan veszik, és a
+
+548
+00:20:16,840 --> 00:20:20,000
+mélypontot messze nem találják el, és
+
+549
+00:20:18,360 --> 00:20:22,240
+idegesek lesznek, hogy még mindig esik
+
+550
+00:20:20,000 --> 00:20:24,919
+esett 10%-ot az árfolyam, és én és én
+
+551
+00:20:22,240 --> 00:20:27,679
+meg belevettem az aljába, azt hittem. És
+
+552
+00:20:24,919 --> 00:20:29,919
+sokan egyébként el is adják a magaslatok
+
+553
+00:20:27,679 --> 00:20:31,840
+előtt, mert úgy gondolják, hogy hogy
+
+554
+00:20:29,919 --> 00:20:33,280
+most már túl sok pénzt realizáltak. A
+
+555
+00:20:31,840 --> 00:20:35,120
+Bitcoin nem erre való. A Bitcoin
+
+556
+00:20:33,280 --> 00:20:37,039
+alapvetően, ha megérted, hogy mi ez az
+
+557
+00:20:35,120 --> 00:20:38,480
+eszköz, és én nagyon javaslom neked a
+
+558
+00:20:37,039 --> 00:20:40,080
+Bitcoin Miskolc előadásait,
+
+559
+00:20:38,480 --> 00:20:42,000
+konferenciának a felvétele hamarosan
+
+560
+00:20:40,080 --> 00:20:44,960
+fenn lesz egyébként a YouTube-on majd
+
+561
+00:20:42,000 --> 00:20:47,799
+kollégáim most már végeztek vele. Szóval
+
+562
+00:20:44,960 --> 00:20:49,960
+ha megérted, hogy mi a Bitcoin, akkor
+
+563
+00:20:47,799 --> 00:20:52,840
+akkor azt abból nincs kiszálló. Az nem
+
+564
+00:20:49,960 --> 00:20:55,480
+egy olyan eszköz, hogy most realizálok,
+
+565
+00:20:52,840 --> 00:20:57,960
+mint Robert Kiosaki, hogy ő most megért
+
+566
+00:20:55,480 --> 00:20:59,520
+és akkor eladta. Ha megérted azt, hogy a
+
+567
+00:20:57,960 --> 00:21:01,240
+Bitcoin az egyik legbiztonságosabb
+
+568
+00:20:59,520 --> 00:21:02,880
+eszköz, és ameddig biztonságos marad,
+
+569
+00:21:01,240 --> 00:21:04,600
+igazából ez lett volna a Kiosakinak a
+
+570
+00:21:02,880 --> 00:21:07,159
+kérdése, csak szerintem nem nézett
+
+571
+00:21:04,600 --> 00:21:09,120
+utána, akkor tudta volna azt is, hogy
+
+572
+00:21:07,159 --> 00:21:11,720
+minden más legalább annyira sérülékeny
+
+573
+00:21:09,120 --> 00:21:14,120
+vagy érzékeny, mint a Bitcoin, vagy egy
+
+574
+00:21:11,720 --> 00:21:17,400
+nagyságrenddel még jobban.
+
+575
+00:21:14,120 --> 00:21:19,360
+Bitcoin szóval nem akkor veszel, amikor
+
+576
+00:21:17,400 --> 00:21:20,679
+spekulálsz az árfolyamra, hanem akkor
+
+577
+00:21:19,360 --> 00:21:23,039
+veszel, amikor olyan pénzed van, amit
+
+578
+00:21:20,679 --> 00:21:24,880
+félre akarsz tenni hosszú távra. És
+
+579
+00:21:23,039 --> 00:21:26,200
+hogyha kell az a pénz később, mert
+
+580
+00:21:24,880 --> 00:21:27,720
+nyilván azért teszünk félre, hogy majd
+
+581
+00:21:26,200 --> 00:21:29,480
+egyszer felhasználjuk, de hogyha neked
+
+582
+00:21:27,720 --> 00:21:31,120
+egy másfél, két év múlva vagy öt hónap
+
+583
+00:21:29,480 --> 00:21:34,279
+múlva van rá szükséged, akkor akkor add
+
+584
+00:21:31,120 --> 00:21:36,039
+el, mikor szükséged van rá. Sokan, én is
+
+585
+00:21:34,279 --> 00:21:37,440
+egyébként kipróbáltam természetesen a
+
+586
+00:21:36,039 --> 00:21:39,080
+Bitcoin backed landinget, ez azt
+
+587
+00:21:37,440 --> 00:21:40,640
+jelenti, hogy bitcoinra veszel fel
+
+588
+00:21:39,080 --> 00:21:43,200
+kölcsönt, és ugye ugye nem kell eladnod
+
+589
+00:21:40,640 --> 00:21:45,240
+a Bitcoinat. Nagyon fontos, ez is egy jó
+
+590
+00:21:43,200 --> 00:21:47,240
+irány lehet, nem rossz eszköz, nem
+
+591
+00:21:45,240 --> 00:21:48,880
+mindenkinek. Én úgy gondolom, hogy csak
+
+592
+00:21:47,240 --> 00:21:52,159
+olyan eszközt vegyél fel, csak annyi
+
+593
+00:21:48,880 --> 00:21:55,039
+pénzt vegyél fel Bitcoin fedezetre,
+
+594
+00:21:52,159 --> 00:21:57,240
+amennyit nem fogsz számolgatni. Tehát ha
+
+595
+00:21:55,039 --> 00:21:58,840
+már számolgatnod kell, hogy ha ennyit
+
+596
+00:21:57,240 --> 00:22:01,080
+esik, akkor bajban leszek, ha ennyit,
+
+597
+00:21:58,840 --> 00:22:04,559
+akkor pedig jól járok. Ha már
+
+598
+00:22:01,080 --> 00:22:06,960
+számolgatni kell, hogy szerinted ez jó-e
+
+599
+00:22:04,559 --> 00:22:08,520
+vagy nem, akkor ez nem a te terméked. Ez
+
+600
+00:22:06,960 --> 00:22:10,320
+akkora a te termék és nem az a te
+
+601
+00:22:08,520 --> 00:22:13,559
+nagyságrended. A te nagyságrended az,
+
+602
+00:22:10,320 --> 00:22:15,039
+amit úgy veszel fel Bitcoin alapú
+
+603
+00:22:13,559 --> 00:22:16,720
+kölcsönt vagy hitelt, amikor nem
+
+604
+00:22:15,039 --> 00:22:18,320
+számolgatsz. egyébként nagyon praktikus
+
+605
+00:22:16,720 --> 00:22:20,120
+tud lenni, mert hogyha arról költesz
+
+606
+00:22:18,320 --> 00:22:22,679
+mondjuk napi szinten, akkor nem kell
+
+607
+00:22:20,120 --> 00:22:24,840
+eladnod egy kis bitcoint sem azért, hogy
+
+608
+00:22:22,679 --> 00:22:26,720
+mondjuk a boltban vásárolj, hanem ezt a
+
+609
+00:22:24,840 --> 00:22:28,960
+kis 1000-2000 Ft-ot hozzáírják a
+
+610
+00:22:26,720 --> 00:22:30,799
+számládhoz és akkor készen vagy. De
+
+611
+00:22:28,960 --> 00:22:32,640
+ennek csak olyan konstrukciónak lehet
+
+612
+00:22:30,799 --> 00:22:34,960
+lennie, amikor nem kezdesz el
+
+613
+00:22:32,640 --> 00:22:36,640
+idegeskedni és egyáltalán számolni sem.
+
+614
+00:22:34,960 --> 00:22:38,880
+Ha számolnod kell, akkor nem teheted
+
+615
+00:22:36,640 --> 00:22:40,400
+meg, hogy Bitcoin fedezetű kölcsönt
+
+616
+00:22:38,880 --> 00:22:42,559
+vegyél fel. Akkor szerintem egyszerűen
+
+617
+00:22:40,400 --> 00:22:46,200
+csak add el a bitcoinodat. Az elmúlt
+
+618
+00:22:42,559 --> 00:22:48,360
+nyolc év tapasztalata nekem azt mondja,
+
+619
+00:22:46,200 --> 00:22:49,880
+hogy mindig akkor kell adni, mikor el
+
+620
+00:22:48,360 --> 00:22:52,000
+akarsz adni, és mindig akkor vegyél,
+
+621
+00:22:49,880 --> 00:22:54,919
+mikor venni akarsz. Sosincs jó vagy
+
+622
+00:22:52,000 --> 00:22:56,640
+rossz időpont halogatni, visszanézni a
+
+623
+00:22:54,919 --> 00:22:59,039
+múltat, hogy de jó lett volna akkor
+
+624
+00:22:56,640 --> 00:23:01,520
+venni, de de jó lett volna akkor
+
+625
+00:22:59,039 --> 00:23:05,120
+inkább elkölteni a bitcoinodat, az
+
+626
+00:23:01,520 --> 00:23:06,760
+mindig mindig eléggé nehéz lelkileg.
+
+627
+00:23:05,120 --> 00:23:08,600
+Egyszerűen csak használd pénzként,
+
+628
+00:23:06,760 --> 00:23:12,039
+használd megtakarításként, használd
+
+629
+00:23:08,600 --> 00:23:15,120
+arra, amire tervezték a bitcoint.
+
+630
+00:23:12,039 --> 00:23:18,159
+Úgyhogy a sürgősség valódi, a pánék
+
+631
+00:23:15,120 --> 00:23:20,159
+viszont nem. Tehát tényleg lépnünk kell
+
+632
+00:23:18,159 --> 00:23:22,600
+azért egyrészről, hogy ezt az egész
+
+633
+00:23:20,159 --> 00:23:26,080
+őrületet, ezt az egész kritikai hullámot
+
+634
+00:23:22,600 --> 00:23:28,960
+ezt lesodórjuk a Bitcoin térképéről, és
+
+635
+00:23:26,080 --> 00:23:30,559
+tényleg túllünk ezen is a ezen a pipán
+
+636
+00:23:28,960 --> 00:23:33,240
+is. Én úgy gondolom, hogy a Bitcoin
+
+637
+00:23:30,559 --> 00:23:36,559
+ettől még erősebb lesz, ugyanis ennyire
+
+638
+00:23:33,240 --> 00:23:38,760
+harcedzett eszköz kevés van a piacon.
+
+639
+00:23:36,559 --> 00:23:40,760
+Hát láttuk például 2008-ban az
+
+640
+00:23:38,760 --> 00:23:43,039
+ingatlanpiaci
+
+641
+00:23:40,760 --> 00:23:45,760
+hitelpiaci válságot. Nem élte túl
+
+642
+00:23:43,039 --> 00:23:47,480
+például az ingatlanpiac jelentős része,
+
+643
+00:23:45,760 --> 00:23:50,679
+meg a bankrendszer jelentős része nem
+
+644
+00:23:47,480 --> 00:23:52,679
+élte túl. A Bitcoin az elmúlt 16 év
+
+645
+00:23:50,679 --> 00:23:55,480
+csapásait mind végigélte, és nem voltak
+
+646
+00:23:52,679 --> 00:23:57,480
+kis csapások. Ez szerintem még nem is az
+
+647
+00:23:55,480 --> 00:24:00,840
+egyik legnagyobb. Úgyhogy nem kell
+
+648
+00:23:57,480 --> 00:24:02,679
+pánikolni a részletekről, hogy milyen
+
+649
+00:24:00,840 --> 00:24:04,240
+algoritmussal, milyen titkosítással,
+
+650
+00:24:02,679 --> 00:24:05,919
+milyen javaslattal fognak majd élni a
+
+651
+00:24:04,240 --> 00:24:07,600
+fejlesztők. Arról folyamatosan
+
+652
+00:24:05,919 --> 00:24:10,480
+beszámolunk majd mind a Bitcoin Miskol
+
+653
+00:24:07,600 --> 00:24:13,720
+csatornáján, mind pedig a 21 podcastben
+
+654
+00:24:10,480 --> 00:24:17,880
+és a 21-nek a Telegram csatornáján is.
+
+655
+00:24:13,720 --> 00:24:19,960
+Úgyhogy Andreas Antonullos hírlevelét
+
+656
+00:24:17,880 --> 00:24:22,360
+egyébként ott olvassátok a kijelzőn. Ez
+
+657
+00:24:19,960 --> 00:24:25,000
+egy december 5-i hírlevél. Ő is úgy
+
+658
+00:24:22,360 --> 00:24:27,480
+gondolja, hogy a bitcoint át kell
+
+659
+00:24:25,000 --> 00:24:29,080
+állítani posztvantum kvantum utáni
+
+660
+00:24:27,480 --> 00:24:30,640
+kvantumálló
+
+661
+00:24:29,080 --> 00:24:33,279
+aláírásokra.
+
+662
+00:24:30,640 --> 00:24:35,960
+Alapvetően a piaci mozgások nem
+
+663
+00:24:33,279 --> 00:24:37,760
+támasztják alá a való valóságot. Tehát
+
+664
+00:24:35,960 --> 00:24:39,960
+igazából félelemről van szó. És ha
+
+665
+00:24:37,760 --> 00:24:42,120
+félelemről van szó egyébként, akkor ez
+
+666
+00:24:39,960 --> 00:24:43,880
+egy nagyon jó lehetőség is annak, aki
+
+667
+00:24:42,120 --> 00:24:45,679
+még nem rendelkezik bitcoinnal. De
+
+668
+00:24:43,880 --> 00:24:48,080
+tényleg ne feszítsétek túl magatokat.
+
+669
+00:24:45,679 --> 00:24:50,039
+Nagyon fontos. Ha venni akartok
+
+670
+00:24:48,080 --> 00:24:52,600
+bitcoint, ne egyszerre tegyétek, szépen,
+
+671
+00:24:50,039 --> 00:24:55,279
+lassan vásároljatok be. Rengetegszer
+
+672
+00:24:52,600 --> 00:24:58,159
+mondtam már ezt másoknak is egyébként,
+
+673
+00:24:55,279 --> 00:25:00,559
+akik akik meghallgatták az előadásaimat,
+
+674
+00:24:58,159 --> 00:25:02,279
+beszélgettek velem, és és ők is érezték
+
+675
+00:25:00,559 --> 00:25:04,159
+azt a magabiztosságot, hogy húha, hát
+
+676
+00:25:02,279 --> 00:25:06,559
+akkor tudok mindent, és akkor hirtelen
+
+677
+00:25:04,159 --> 00:25:09,960
+beleveszek, és vagy jól jártak, vagy nem
+
+678
+00:25:06,559 --> 00:25:12,279
+jól. Igazából ez egy 50-50% esélye van,
+
+679
+00:25:09,960 --> 00:25:14,440
+de de inkább én azt javastam, hogy ha
+
+680
+00:25:12,279 --> 00:25:16,159
+most szállsz be a bitcoinba, akkor
+
+681
+00:25:14,440 --> 00:25:18,000
+mindig jó beszélni a Bitcoinba, mindig
+
+682
+00:25:16,159 --> 00:25:19,840
+jó félretenni bitcoinban, de szépen
+
+683
+00:25:18,000 --> 00:25:22,080
+lassan tanuld meg, hogy hogyan kell
+
+684
+00:25:19,840 --> 00:25:24,120
+bitcoint tárolni, hogy ne a tőzsdén
+
+685
+00:25:22,080 --> 00:25:26,559
+legyen a bitcoinod.
+
+686
+00:25:24,120 --> 00:25:27,760
+Hát ennyit most így vasárnap. Ha
+
+687
+00:25:26,559 --> 00:25:30,760
+bármilyen kérdésetek van, akkor
+
+688
+00:25:27,760 --> 00:25:32,159
+kommentmezőben megtaláltok, illetve a 21
+
+689
+00:25:30,760 --> 00:25:35,760
+Telegram csatornán is a csapat
+
+690
+00:25:32,159 --> 00:25:38,520
+rendelkezésetekre áll az idejük és a
+
+691
+00:25:35,760 --> 00:25:40,520
+lehetőségeik erejéig, mert természetesen
+
+692
+00:25:38,520 --> 00:25:43,760
+semmi ilyen szolgáltatásunk nincsen,
+
+693
+00:25:40,520 --> 00:25:47,039
+amit pénzre árulunk. Úgyhogy ezt ez egy
+
+694
+00:25:43,760 --> 00:25:49,120
+önkéntes vállalás. Szép hétvégét nektek,
+
+695
+00:25:47,039 --> 00:25:53,679
+nyugodjatok meg, hétfőn is jönnek majd a
+
+696
+00:25:49,120 --> 00:25:53,679
+blokkok, meg azután is. Sziasztok! o
+
