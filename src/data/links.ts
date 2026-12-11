@@ -27,6 +27,11 @@ export const links = [
                         url: "https://t.me/huszonegy",
                     },
                     {
+                        name: "twentyone.world",
+                        text: "A nemzetközi TwentyOne-hálózat, amelynek a HUSZONEGY is tagja: helyi nyelvű, csak bitcoinról szóló közösségek a világ sok országában.",
+                        url: "https://twentyone.world",
+                    },
+                    {
                         name: "nostr.hu",
                         text: "Magyar nyelvű Nostr-útmutató: kliensek, kulcsok, átjátszók (relay) és a Köztér közösségi tér egy helyen.",
                         url: "https://nostr.hu",
