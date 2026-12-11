@@ -30,7 +30,7 @@ Robert Kiyosaki, aki – nagyon érdekes – elvérzett ebben az egész Bitcoin 
 
 – Igen. Hát úgy jött, hogy amikor már úgy gondoltam, hogy érdemes lenne ezt biztonságosan tárolni, megnéztem a lehetséges kínálatot az ilyenfajta tárolókból, és hát mindegyikre úgy tekintettem, hogy ezt gyakorlatilag meg tudom csinálni én is saját magamnak, és hogy miért ne próbálnám meg. Úgyhogy csináltam egy ilyen prototípust, azt leteszteltem, és bedobtam a közösségbe, hogy figyeljetek, ilyet tudok készíteni, ha bárkinek szüksége van rá, igénybe tudja venni. Viszonylag egyszerűen működik, egy pöttyözős módszert használ. Nem kifejezetten a konkrét szavakat írom le egy fémlapra, hanem a szavak sorszámának a bináris értékeit kell beleütni igazából a lapba, és így viszonylag diszkrét is, meg kompakt.
 
-Így szájhagyomány útján terjed, nem reklámozom nagyon sehol. Egyedül Nostr-on csinálok néha róla posztot, meg a Telegram csoportba írtam róla talán kétszer. Volt egy olyan eset is, hogy a csoportban valaki pont kérdezett ilyen backup megoldásokról, aztán egy régebbi vásárló egyből be is taggelt, hogy figyu, itt van Mordai, éppen ilyeneket készít. Itthon van egy ilyen kis asztali CNC-gépem.
+Így szájhagyomány útján terjed, nem reklámozom nagyon sehol. Egyedül Nostr-on csinálok néha róla posztot, meg a Telegram csoportba írtam róla talán kétszer. Volt egy olyan eset is, hogy a csoportban valaki pont kérdezett ilyen backup megoldásokról, aztán egy régebbi vásárló egyből be is taggelt, hogy figyu, [itt van Mordai](https://t.me/mordai21), éppen ilyeneket készít. Itthon van egy ilyen kis asztali CNC-gépem.
 
 – Tök jó. Otthon van asztali CNC-géped?
 
