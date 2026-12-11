@@ -2,6 +2,80 @@
 
 export const podcasts = [
     {
+        name: "16 éve temetik a bitcoint. Most is tévednek?",
+        id: "E127",
+        intro: "Zuhant a bitcoin árfolyama, Robert Kiyosaki eladta a bitcoinját, és megint sokan temetik a bitcoint, ahogy az elmúlt 16 évben már annyiszor. Sorra vesszük, ki pánikol és ki nem, miért tűnhetett mesterségesnek a mostani pánikhullám, és miért rossz ötlet befagyasztani Satoshi érméit.",
+        chapters: [
+        {
+                time: "00:00",
+                label: "16 éve temetik a bitcoint (Intro)"
+        },
+        {
+                time: "00:56",
+                label: "Ki pánikol, és ki nem?"
+        },
+        {
+                time: "04:48",
+                label: "Pénzként tartod, vagy tőzsdézel?"
+        },
+        {
+                time: "07:38",
+                label: "Seed-lapka otthoni CNC-gépen"
+        },
+        {
+                time: "10:24",
+                label: "Nem a te entrópiád, nem a te bitcoinod"
+        },
+        {
+                time: "14:28",
+                label: "Minden ütésből erősebben áll fel"
+        },
+        {
+                time: "17:19",
+                label: "Befagyasszák Satoshi érméit?"
+        },
+        {
+                time: "19:44",
+                label: "Aki kvantummal feltöri, megérdemli?"
+        },
+        {
+                time: "22:22",
+                label: "Biztos bástya a gyerekeknek"
+        },
+        {
+                time: "24:52",
+                label: "Bitcoin itthon: rajtunk múlik"
+        },
+        {
+                time: "28:27",
+                label: "Helyi meetup, elfogadó közösség"
+        },
+        {
+                time: "35:13",
+                label: "Miért nehéz a családnak elmagyarázni?"
+        },
+        {
+                time: "39:11",
+                label: "New Deal és digitális euró: hol a csapda?"
+        },
+        {
+                time: "42:52",
+                label: "Viharos idők, csodálatos korszak"
+        },
+        {
+                time: "47:37",
+                label: "A nagy piros gomb meséje"
+        }
+        ],
+        img: "/pics/e127.jpg",
+        date: "2026.12.11.",
+        members: ["Mordai", "Feri"],
+        topic: "16 éve temetik a bitcoint (Intro) - Ki pánikol, és ki nem? - Pénzként tartod, vagy tőzsdézel? - Seed-lapka otthoni CNC-gépen - Nem a te entrópiád, nem a te bitcoinod - Minden ütésből erősebben áll fel - Befagyasszák Satoshi érméit? - Aki kvantummal feltöri, megérdemli? - Biztos bástya a gyerekeknek - Bitcoin itthon: rajtunk múlik - Helyi meetup, elfogadó közösség - Miért nehéz a családnak elmagyarázni? - New Deal és digitális euró: hol a csapda? - Viharos idők, csodálatos korszak - A nagy piros gomb meséje",
+        yt: "https://youtu.be/J_mfRLj9drU",
+        related: ["E126", "E93", "E58"],
+        fountain: "https://fountain.fm/show/gCVs8tyNdgXfJqaRbL3N"
+    },
+    {
         name: "Feltörte a mesterséges intelligencia a bitcoint?",
         id: "E126",
         intro: "Napok alatt 60 ezerről 40 ezer dollár közelébe esett a bitcoin árfolyama, miközben az terjedt, hogy a mesterséges intelligencia feltörte a bitcoint. Ebben a rendkívüli adásban sorra vesszük, mit mondott hivatalosan az amerikai NSA és a két nagy AI-cég, melyik három álhír mozgatta az árfolyamot, és miért nem a Bitcoin titkosítási görbéje a gyanús. Szó lesz arról is, mely érmék lennének egyáltalán veszélyben, miért vitatható Michael Saylor felvetése, hogy az elveszett érmék maradjanak befagyasztva, és hogy kvantumbiztos tranzakciót már ma is küldtek a Bitcoin hálózaton. Megnézzük, mi vitte le az árfolyamot, és hol tartunk a korábbi medvepiacokhoz képest. A végén gyakorlati tanácsok jönnek arról, mit tegyél most, és mit ne, mert a sürgősség valódi, a pánik viszont nem.",
@@ -81,7 +155,7 @@ export const podcasts = [
         topic: "Bevezető - A legrosszabb hét az FTX óta - Röviden: feltörték a bitcoint? - Mit mondtak hivatalosan? - Három álhír - A gyanú a P-256-ra mutat - Két olvasat: nyugodt és aggódó - Mely érmék lennének veszélyben? - Napi egy feltört kulcs = 60 év - Saylor: maradjanak befagyasztva? - Miért nem értek egyet - Kvantumbiztos tranzakció már ma - Mi vitte le az árat? - Manipuláció vagy lavina? - A korábbi medvepiacok - Mit tegyél? - Zárás",
         yt: "https://youtu.be/NAZyq7TkHzA",
         related: ["E115", "E93", "E121"],
-        fountain: "https://fountain.fm/show/gCVs8tyNdgXfJqaRbL3N"
+        fountain: "https://fountain.fm/episode/FWZ8qt0cIIp5RYxefE37"
     },
     {
         name: "Ki és hogyan gazdagszik a pénznyomtatásból?",

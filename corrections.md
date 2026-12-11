@@ -74,6 +74,8 @@ Ez a fájl referencia a szépítés 3. és 4. fázisához. Egy bejegyzés = elí
 - Com / Chom → **David Chaum** (kriptográfus, az ecash feltalálója a 80-as években; a gépi átirat „Chamian Cash" alakja → **Chaumian cash**)
 - **calle** (a Cashu megalkotója és főfejlesztője; ragozva: Callénak)
 - Karo teljes neve **Karo Zagorus** (visszatérő vendég; korábban a Wasabinál és a Keystone tárcagyártónál dolgozott; könyve: *Bitcoin and the Trust Problem*, kiadója a **Konsensus** — bitcoinwords.github.io/bitcoin-and-the-trust-problem). Nincs róla fotó, a sárkányjelmez a felismerhető megjelenése — indexképen ezt használjuk. Szándékosan játékos, szokatlan szóhasználata (pl. „retirementet végrehajtani a usereken") nem félrehallás, marad.
+- Brian (a „Big Red Button” kapcsán) → **Joe Bryan** (a *Mi a probléma?* / *What's The Problem?* film készítője; a „nagy piros gomb” ebből való; NEM rajzfilm, lásd Linkek)
+- Mordá / Mordály → **Mordai** (vendég)
 - MBK / Emvéká → **NVK** (Rodolfo Novak, a Coinkite/COLDCARD alapítója; „Novák” → **Novak**)
 - **Kor** — a **Passzív Milliomos** YouTube csatorna gazdája
 - Glázer Anita → **Glaser Anita**
@@ -187,6 +189,8 @@ Ez a fájl referencia a szépítés 3. és 4. fázisához. Egy bejegyzés = elí
 - **Northapp** (Feri bitcoinnal foglalható parkolója és műfüves focipályája Miskolcon; northapp.hu)
 - **tollaskígyó** (kisbetűvel; a HUSZONEGY Telegram-csoportjának AI-tudásbázisa, Henky projektje — hortopato.cc/wiki)
 - Spectre / Spector / Spectter DIY → **Specter DIY** (csináld magad hardvertárca) · Seeds Signer / Seedsaner → **SeedSigner** · Satip / satocsi / satucsy → **Satochip** (smart card applet; satochip.io)
+- jaet / jéret (hardvertárca) → **Jade** (Blockstream Jade; ragozva: Jade-et)
+- Fable 5 → **Claude Fable 5** · Mythos → **Claude Mythos** (az Anthropic modelljei; a Mythost 2026 áprilisában kiberbiztonsági kockázat miatt csak korlátozottan adták ki)
 - liana / Lianaval lett → **Liana** wallet (miniscript-tárca; lianawallet.com) · Nancak / nancsak → **Nunchuk** · **Keeper** (Bitcoin Keeper, nem a Nunchuké)
 - Crafinos / Graphén OS → **GrapheneOS** · Ubiki / Ubiquii / ubikey → **YubiKey** · Bit Key → **Bitkey** · Cassa → **Casa**
 - Kronos (a Crypto.com kapcsán) → **Cronos** · Arc (layer 2) → **Ark**

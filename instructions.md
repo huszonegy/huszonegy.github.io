@@ -44,6 +44,7 @@ Ezzel a teaser, a cím, az indexkép és a leírás eleve összhangban születik
   - **Ami marad:** a műsornév, az adásszám és a vendég neve a köszöntésben; az a kérdés, amire a vendég bemutatkozása épül; és az első érdemi tartalom. Ennek a köszöntés után 20–30 másodpercen belül el kell indulnia.
   - **Mérleg a végén:** összesen hány másodpercet nyerünk, és mennyivel korábban indul így a választott csomag fő témája.
   - Ha Árpi elvégezte a vágásokat, a további időbélyegeket a mondatokhoz kötöm, mert a Riverside-idők eltolódnak.
+  - **A vágás utáni Riverside-átirat a vágáspontok körül szavakat veszít** (kötőszót, igét, akár egy „nem”-et is), a hangban viszont ezek megvannak. A félbetört vagy megfordult értelmű mondat a frissített átiratban ezért nem vágási hiba, nem jelzem vágásellenőrzésként. A teaser és a reklámhelyek szövegét értelemszerűen kiegészítve írom ki.
 - **Gemini-brief:** a választott csomag indexképéhez rögtön megírom a briefet (5. lépés), hogy Árpi az export alatt legenerálhassa, és a videó már a végleges indexképpel kerüljön fel.
 - **Tervfájl:** a választott csomagot, a reklámhelyeket és a résztvevőket elmentem a `tmp/eXXX_terv.md` fájlba — a B) fázis (akár új munkamenetben) ebből dolgozik, nem kell semmit újra kitalálni.
 
