@@ -95,7 +95,7 @@ onMounted(async () => {
                     <h2 class="upcoming-title">Közelgő meetupok</h2>
                     <p v-if="status === 'loading'" class="upcoming-empty">Időpontok betöltése…</p>
                     <p v-else-if="events.length === 0" class="upcoming-empty">
-                        Most nincs meghirdetett időpont. A portálon és a Telegram csoportban szólunk, ha lesz.
+                        Most nincs meghirdetett időpont. A portálon és a <a href="https://t.me/huszonegy" target="_blank" rel="noopener noreferrer">Telegram csoportban</a> szólunk, ha lesz.
                     </p>
                     <template v-else>
                     <a v-for="e in events" :key="e.link" :href="e.link" target="_blank" rel="noopener noreferrer"
