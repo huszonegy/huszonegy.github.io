@@ -164,7 +164,7 @@ Ez a fájl referencia a szépítés 3. és 4. fázisához. Egy bejegyzés = elí
 - Bitex / Bitax / beatbox → **Bitaxe** (nyílt forráskódú kis szólóbányász) — ⚠️ a „beatbox” lehet **BitBox** is (svájci hardvertárca, pl. E11), a kontextus dönt
 - Mity Age / Emity Age → **Amity Age** (Dušan Matuška szlovén Bitcoin-oktató cége; kalózhajós stand)
 - Lawrence Lapard → **Lawrence Lepard** (*The Big Print* szerzője) · Markoss / Mark most → **Mark Moss**
-- Adam Touring → **Alan Turing** · Adam Beck → **Adam Back** · Jack Dorsak → **Jack Dorsey** (Bitkey)
+- Adam Touring → **Alan Turing** · Adam Beck / Eden Back → **Adam Back** · Jack Dorsak → **Jack Dorsey** (Bitkey)
 - alt BG → **ALTBG** (The Blockchain Group, francia Bitcoin treasury cég) · Prospera / Proszpera → **Prospera** (Honduras)
 - Có cep 2.0 / cok point → **Chokepoint 2.0**
 - Kaduc / Cadó Ecus / Kaduceus → **Caduceus** (a megszűnt állami validátorcég; C-vel)
@@ -184,6 +184,7 @@ Ez a fájl referencia a szépítés 3. és 4. fázisához. Egy bejegyzés = elí
 - kávézac / kávéz azból → **kávézacc** · teazac → **teazacc** (Feri poénjai az árfolyamjóslásra)
 - dicsimoku → **Ichimoku** (Ichimoku-felhő, technikai indikátor) · MCD → **MACD** · RST → **RSI**
 - Don John / Donjon → **Ledger Donjon** (a Ledger biztonsági kutatócsapata; link: [donjon.ledger.com](https://donjon.ledger.com))
+- Shrinks / Shrink → **SHRINCS** (hash alapú, posztkvantum aláírási javaslat a Bitcoinhoz) · Tepro → **Taproot** · JG GPT / Csejt-Cipiti → **ChatGPT**
 - Blake 2 / B2 → **Blake2b** (a BIP-110 hívei által indított, Blake2b bányászati algoritmusra váltott lánc); ha „Blake coin”-ként említik: **Blake coin**
 - Umbrell / Umbrella → **Umbrel** (node-operációs rendszer; umbrel.com) · RSberry / Rapsberry → **Raspberry Pi**
 - **Northapp** (Feri bitcoinnal foglalható parkolója és műfüves focipályája Miskolcon; northapp.hu)

@@ -1,0 +1,5084 @@
+1
+00:00:00,040 --> 00:00:03,800
+A bitcoinál ugye nem jelszavak vannak,
+
+2
+00:00:02,040 --> 00:00:05,279
+hanem ugye a bizonyítások. És ugye akkor
+
+3
+00:00:03,800 --> 00:00:06,680
+tudsz elkölteni egy érményt, hogyha be
+
+4
+00:00:05,279 --> 00:00:08,440
+tudod bizonyítani a hálózóknak, hogyan
+
+5
+00:00:06,680 --> 00:00:10,280
+nálad vannak azok a kulcsok, nálad van a
+
+6
+00:00:08,440 --> 00:00:11,240
+matek, a mateknek az a része, amivel
+
+7
+00:00:10,280 --> 00:00:13,200
+kijön az egyenlet.
+
+8
+00:00:11,240 --> 00:00:15,240
+>> Azt kell az egészből megjegyezni, mert
+
+9
+00:00:13,200 --> 00:00:17,480
+ezt könnyű megérteni, hogy a nyilvános
+
+10
+00:00:15,240 --> 00:00:20,119
+kulcsban benne van a privát kulcs, mint
+
+11
+00:00:17,480 --> 00:00:21,800
+szorzó, de mivel nem tudunk osztani, nem
+
+12
+00:00:20,119 --> 00:00:24,199
+tudjuk elosztani a G-vel, nem tudjuk
+
+13
+00:00:21,800 --> 00:00:26,000
+visszaszámolni belőle, de benne van. Na
+
+14
+00:00:24,199 --> 00:00:28,240
+most ebből, hogy itt megmutatom ezt a
+
+15
+00:00:26,000 --> 00:00:30,759
+pontot, találd ki, hogy mi volt ez a 256
+
+16
+00:00:28,240 --> 00:00:32,520
+művelet, ami ott a háttérben látszik. Ez
+
+17
+00:00:30,759 --> 00:00:36,040
+a nehéz feladat, amit nem tudunk
+
+18
+00:00:32,520 --> 00:00:36,040
+visszafelé csinálni.
+
+19
+00:00:38,480 --> 00:00:44,360
+>> Sziasztok kedves 21 Bitcoin podcast
+
+20
+00:00:41,200 --> 00:00:46,480
+hallgatók. Ez a 128. adásunk és ismét
+
+21
+00:00:44,360 --> 00:00:49,000
+Tamást köszöntjük vendégként. A Bitcoin
+
+22
+00:00:46,480 --> 00:00:50,960
+nem csak jelszó és nem csak technológia,
+
+23
+00:00:49,000 --> 00:00:53,120
+nem csak bloklánc, hanem matek is és
+
+24
+00:00:50,960 --> 00:00:54,640
+természetesen emberek hálózata. Viszont
+
+25
+00:00:53,120 --> 00:00:56,719
+most a matek részét fogjuk egy picit
+
+26
+00:00:54,640 --> 00:00:59,600
+előtérbe venni. Nagyon sok kérdés merült
+
+27
+00:00:56,719 --> 00:01:01,399
+fel ezekkel a görbékkel, titkosítással
+
+28
+00:00:59,600 --> 00:01:03,320
+vagy nem titkosítással kapcsolatban,
+
+29
+00:01:01,399 --> 00:01:04,360
+számokkal kapcsolatban. Tamás, mit
+
+30
+00:01:03,320 --> 00:01:07,400
+hoztál nekünk erre?
+
+31
+00:01:04,360 --> 00:01:10,439
+>> Sziasztok, újra itt. Az utóbbi heteknek
+
+32
+00:01:07,400 --> 00:01:12,560
+a slágertémája ugye ez most rette a
+
+33
+00:01:10,439 --> 00:01:14,680
+elliptikus görbéktől, és hogy az AI az
+
+34
+00:01:12,560 --> 00:01:16,840
+hogy töri föl az eliptikus görbéket.
+
+35
+00:01:14,680 --> 00:01:18,520
+Arra gondoltam, hogy talán jobb
+
+36
+00:01:16,840 --> 00:01:20,240
+mindenkinek, hogyha nem annyira az
+
+37
+00:01:18,520 --> 00:01:22,280
+ismeretlentől rettegünk, hanem egy
+
+38
+00:01:20,240 --> 00:01:24,280
+kicsit az ismerőstől, hogy mik is ezek
+
+39
+00:01:22,280 --> 00:01:26,040
+az eliptikus görbék, ami egyébként egy
+
+40
+00:01:24,280 --> 00:01:28,040
+nagyon szép dolog. Én és tudom venni a
+
+41
+00:01:26,040 --> 00:01:30,200
+matekban a szépséget. Annyira nem vagyok
+
+42
+00:01:28,040 --> 00:01:32,000
+nagy matematikus, csak egyszerű
+
+43
+00:01:30,200 --> 00:01:34,079
+informatikus, de azt gondoltam, hogy
+
+44
+00:01:32,000 --> 00:01:35,880
+amennyire én én fel tudtam fogni, úgy
+
+45
+00:01:34,079 --> 00:01:38,200
+talán bárki fel tudja fogni ezt. És
+
+46
+00:01:35,880 --> 00:01:40,560
+akkor összeraktam egy kis prezentációt
+
+47
+00:01:38,200 --> 00:01:42,159
+erről az elliptikus görbe matekról, hogy
+
+48
+00:01:40,560 --> 00:01:44,360
+mi is ezre, illetve hát tágabban a
+
+49
+00:01:42,159 --> 00:01:46,799
+kriptográfiáról beszélnék. A
+
+50
+00:01:44,360 --> 00:01:48,200
+kriptográfiában mindig azt szoktuk
+
+51
+00:01:46,799 --> 00:01:49,960
+emlegetni, hogy ott ilyen egy irányú
+
+52
+00:01:48,200 --> 00:01:52,040
+algoritmusok vannak, amit egyik irányba
+
+53
+00:01:49,960 --> 00:01:54,240
+könnyű megcsinálni, másik irányba nehéz.
+
+54
+00:01:52,040 --> 00:01:56,159
+A számítógépekben ezt számokra kell
+
+55
+00:01:54,240 --> 00:01:58,200
+valahogy levetíteni, hogy mik is ezek az
+
+56
+00:01:56,159 --> 00:02:00,759
+algoritmusok. Pontosan. Ezt a matek
+
+57
+00:01:58,200 --> 00:02:03,680
+nyelvére ezt úgy úgy fordították át a
+
+58
+00:02:00,759 --> 00:02:05,439
+annak idején már a 70-es évektől az okos
+
+59
+00:02:03,680 --> 00:02:07,039
+matematikusok, kriptográfusok, amik
+
+60
+00:02:05,439 --> 00:02:09,720
+ezeket feltalálták ezeket az
+
+61
+00:02:07,039 --> 00:02:11,640
+algoritmusokat, hogy például képzeljünk
+
+62
+00:02:09,720 --> 00:02:13,480
+el egy olyan matematikát, amiben csak
+
+63
+00:02:11,640 --> 00:02:16,360
+összeadni tudunk, vagy hát szorozni,
+
+64
+00:02:13,480 --> 00:02:18,920
+mert az az a összeadásoknak a sorozata,
+
+65
+00:02:16,360 --> 00:02:20,800
+de osztani nem. Tehát szorozni tudunk,
+
+66
+00:02:18,920 --> 00:02:22,080
+meg összeadni, osztani nem. Tehát
+
+67
+00:02:20,800 --> 00:02:24,239
+tulajdonképpen még egyszerűbb is az
+
+68
+00:02:22,080 --> 00:02:26,319
+élet, mint a valóságban. Ez ilyen első
+
+69
+00:02:24,239 --> 00:02:27,959
+osztályos matek. Egy ilyen nagyon
+
+70
+00:02:26,319 --> 00:02:29,360
+egyszerű példa. Mi van akkor, hogyha
+
+71
+00:02:27,959 --> 00:02:31,400
+olyan matekunk van, amiből nem tudunk
+
+72
+00:02:29,360 --> 00:02:33,160
+osztani? És én azt mondom neked, hogy
+
+73
+00:02:31,400 --> 00:02:36,160
+315,
+
+74
+00:02:33,160 --> 00:02:38,200
+akkor ebből következik az, hogy te tudod
+
+75
+00:02:36,160 --> 00:02:40,519
+azt, hogy én tudom azt, hogy te azt
+
+76
+00:02:38,200 --> 00:02:43,480
+tudod, hogy öt. Anélkül, hogy kimondtam
+
+77
+00:02:40,519 --> 00:02:47,720
+volna azt, hogy öt, mert ugye a 3 x 5 az
+
+78
+00:02:43,480 --> 00:02:48,959
+15. De mit? De hogyha egy hallgató ezt
+
+79
+00:02:47,720 --> 00:02:52,280
+hallgatja, hogy én azt mondtam, hogy
+
+80
+00:02:48,959 --> 00:02:54,000
+három és 15 a és nem tud osztani, akkor
+
+81
+00:02:52,280 --> 00:02:56,519
+ő nem tudja, hogy öt. Tehát úgy vittünk
+
+82
+00:02:54,000 --> 00:02:58,800
+át információt kettőnk között, hogy
+
+83
+00:02:56,519 --> 00:03:01,239
+igazából nem mondtuk ki, és a külső
+
+84
+00:02:58,800 --> 00:03:03,959
+lehallgató nem tudta, hogy mit, milyen
+
+85
+00:03:01,239 --> 00:03:05,920
+információt adtunk át. és nag nagyon
+
+86
+00:03:03,959 --> 00:03:07,760
+leegyszerűsítve körülbelül ez a ez a
+
+87
+00:03:05,920 --> 00:03:10,040
+nyilvános kulcsú titkosítási
+
+88
+00:03:07,760 --> 00:03:12,599
+rendszereknek az alapja nagyon egyszerű
+
+89
+00:03:10,040 --> 00:03:14,519
+matekre lehozva, de most majd később
+
+90
+00:03:12,599 --> 00:03:15,920
+eljutunk majd a valósághoz is, hogy ez a
+
+91
+00:03:14,519 --> 00:03:18,840
+valóságban hogy működik, mert nyilván
+
+92
+00:03:15,920 --> 00:03:21,760
+itt eb ebben a példában azért a a
+
+93
+00:03:18,840 --> 00:03:23,959
+hallgató az elkezdhet próbálkozni és
+
+94
+00:03:21,760 --> 00:03:27,680
+akkor elkezd elkezdje szorozni tud azt
+
+95
+00:03:23,959 --> 00:03:31,799
+mondja, hogy 3 x 2 az hat az nem jó 3 x
+
+96
+00:03:27,680 --> 00:03:34,599
+3 9 nem jó 3 x 4 12 nem jó 3 x 5 bingó
+
+97
+00:03:31,799 --> 00:03:36,720
+akkor ötre gond gondoltak. Ötre gondolt
+
+98
+00:03:34,599 --> 00:03:39,000
+a költő. Tehát látszik, hogy négy
+
+99
+00:03:36,720 --> 00:03:40,879
+lépésből azért ő kitalálta, hogy mi van.
+
+100
+00:03:39,000 --> 00:03:42,000
+Kicsit a számak nagyságrendjét is lehet
+
+101
+00:03:40,879 --> 00:03:46,080
+itt
+
+102
+00:03:42,000 --> 00:03:49,159
+elemezgetni. Ugye a 15 az ilyen négy
+
+103
+00:03:46,080 --> 00:03:52,079
+bites szám. Ugye négy bit lehet
+
+104
+00:03:49,159 --> 00:03:55,280
+ábrázolni. Az a négy négy lépés, amiben
+
+105
+00:03:52,079 --> 00:03:56,799
+kitaláltuk, az olyan 3 bit mondjuk.
+
+106
+00:03:55,280 --> 00:03:58,360
+Tehát tehát, hogy körülbelül azt
+
+107
+00:03:56,799 --> 00:04:00,159
+mondhatjuk erre most így nagyon
+
+108
+00:03:58,360 --> 00:04:02,640
+pongyolán fogalmazva, hogy egy ilyen
+
+109
+00:04:00,159 --> 00:04:05,480
+négy bites
+
+110
+00:04:02,640 --> 00:04:07,360
+matekban, vagy négy bites szám
+
+111
+00:04:05,480 --> 00:04:09,760
+nagyságrendben olyan három bitnyi
+
+112
+00:04:07,360 --> 00:04:11,920
+nehézséggel lehetett kitalálni végül a
+
+113
+00:04:09,760 --> 00:04:14,040
+megoldást. Most gondoljunk el, hogyha
+
+114
+00:04:11,920 --> 00:04:16,799
+mondjuk 256 bitünk lenne, akkor meg
+
+115
+00:04:14,040 --> 00:04:18,959
+mondjuk mit tudom én 180 bit. egyébként
+
+116
+00:04:16,799 --> 00:04:20,840
+a valóságban a Bitcoin által használt
+
+117
+00:04:18,959 --> 00:04:23,759
+titkosításban azt szokták mondani, hogy
+
+118
+00:04:20,840 --> 00:04:26,960
+a Bitcoin által használt 256 bites ilyen
+
+119
+00:04:23,759 --> 00:04:29,280
+kulcsmezőben kettő a 128-on lépésbe
+
+120
+00:04:26,960 --> 00:04:31,240
+lehet mindenképp kitalálni a a titkot,
+
+121
+00:04:29,280 --> 00:04:33,320
+ami egy olyan nagyságrendű szám m a
+
+122
+00:04:31,240 --> 00:04:35,360
+228-on tudjuk, ez egy ilyen
+
+123
+00:04:33,320 --> 00:04:37,919
+asztronomikus nagyságrend, tehát hogy a
+
+124
+00:04:35,360 --> 00:04:39,840
+amikor a világ mondjuk a föld összes
+
+125
+00:04:37,919 --> 00:04:42,160
+atomjából számítógépet csinálunk és
+
+126
+00:04:39,840 --> 00:04:44,400
+azokat futtatjuk néhány milliárd évig,
+
+127
+00:04:42,160 --> 00:04:46,240
+akkor se fogja kitalálni ez a
+
+128
+00:04:44,400 --> 00:04:47,880
+nagyságrend. De az alapelv az körülbelül
+
+129
+00:04:46,240 --> 00:04:48,960
+ugyanaz, amit most itt elmondtam, nagyon
+
+130
+00:04:47,880 --> 00:04:51,000
+leegyszerűsítve.
+
+131
+00:04:48,960 --> 00:04:52,560
+>> Hogyha majd váltunk a kijelző közül, egy
+
+132
+00:04:51,000 --> 00:04:55,680
+nagyon abszolút kérdés, én már hallom a
+
+133
+00:04:52,560 --> 00:04:58,039
+filmbe a hallgatóknak a kérdését, hogy
+
+134
+00:04:55,680 --> 00:04:59,960
+oké Tamás, számokról van szó, de amikor
+
+135
+00:04:58,039 --> 00:05:01,440
+én meg titkos kulcs, meg privát kulcs,
+
+136
+00:04:59,960 --> 00:05:04,960
+amikor nézem a bitcoin címet, abban
+
+137
+00:05:01,440 --> 00:05:07,360
+vannak karakterek is, meg vannak számok
+
+138
+00:05:04,960 --> 00:05:09,680
+is. Akkor azok most valójában számok,
+
+139
+00:05:07,360 --> 00:05:11,560
+csak hekadecimális számok, vagy pedig az
+
+140
+00:05:09,680 --> 00:05:13,120
+milyen szám? Azok tényleg számok-e?
+
+141
+00:05:11,560 --> 00:05:15,360
+>> Majd eljutunk oda.
+
+142
+00:05:13,120 --> 00:05:17,759
+>> Oké. A számítógép a képernyőre a
+
+143
+00:05:15,360 --> 00:05:20,000
+számokat ki tudja írni betűk, illetve a
+
+144
+00:05:17,759 --> 00:05:21,759
+16-os számrendszerben már eleve ott
+
+145
+00:05:20,000 --> 00:05:24,160
+karakterünk van, mint ahány számot
+
+146
+00:05:21,759 --> 00:05:25,600
+ismerünk. 0ától 9-ig, ott 16-ig kéne
+
+147
+00:05:24,160 --> 00:05:27,160
+elmenni. Tehát ott mellve azt szokták
+
+148
+00:05:25,600 --> 00:05:30,000
+csinálni, hogy a kilenc után még jön az
+
+149
+00:05:27,160 --> 00:05:32,039
+a B C D EF. Ez csak egy egyszerű példa.
+
+150
+00:05:30,000 --> 00:05:33,880
+Tehát körülbelül így emiatt vannak ott
+
+151
+00:05:32,039 --> 00:05:35,240
+betűk is, de eljutunk oda is majd a
+
+152
+00:05:33,880 --> 00:05:37,199
+prezentációban.
+
+153
+00:05:35,240 --> 00:05:39,080
+>> Oké. Még azt akartam ezzel az egyszerű
+
+154
+00:05:37,199 --> 00:05:40,960
+példával kapcsolatban mondani, hogyha
+
+155
+00:05:39,080 --> 00:05:42,639
+viszont a hallgatónak van egy okos éja
+
+156
+00:05:40,960 --> 00:05:44,560
+és azt mondja, hogy hát de figyelj már,
+
+157
+00:05:42,639 --> 00:05:47,240
+ne sorba menjünk ezeken a számokon, hogy
+
+158
+00:05:44,560 --> 00:05:49,080
+2 3 4 5, hanem mondjuk először szorozzuk
+
+159
+00:05:47,240 --> 00:05:51,039
+meg 10-zel, akkor az 30, az nem az
+
+160
+00:05:49,080 --> 00:05:53,199
+fölötte van, akkor felezzük meg öt
+
+161
+00:05:51,039 --> 00:05:55,800
+bingó. Akkor két lépésből kitaláltuk. Na
+
+162
+00:05:53,199 --> 00:05:58,160
+most körülbelül itt tartunk most így
+
+163
+00:05:55,800 --> 00:06:00,720
+2026 végén, hogy nagyon okos AI-jaink
+
+164
+00:05:58,160 --> 00:06:03,479
+vannak, akik próbálnak ilyen kis
+
+165
+00:06:00,720 --> 00:06:05,919
+rövidítéseket, rövid debutot kitalálni a
+
+166
+00:06:03,479 --> 00:06:08,520
+kertek alatt ezekre a megoldásokra. Ami
+
+167
+00:06:05,919 --> 00:06:11,880
+pletykákat hallunk, nincs megerősítve,
+
+168
+00:06:08,520 --> 00:06:14,080
+hogy esetleg a Bitcoinnak a 256 bites
+
+169
+00:06:11,880 --> 00:06:16,840
+elliptikus görbe alapú titkosítását már
+
+170
+00:06:14,080 --> 00:06:19,319
+nem 128, hanem akár 85 bites
+
+171
+00:06:16,840 --> 00:06:20,880
+nagyságrendben fel lehet törni, ami még
+
+172
+00:06:19,319 --> 00:06:23,240
+mindig egy asztronomikus szám, tehát
+
+173
+00:06:20,880 --> 00:06:24,919
+praktikusan nem feltörést jelent, de
+
+174
+00:06:23,240 --> 00:06:27,199
+erre azt mondják a kriptográfusok, hogy
+
+175
+00:06:24,919 --> 00:06:28,720
+meggyengült az algoritmus, és akkor jó
+
+176
+00:06:27,199 --> 00:06:30,800
+lenne tovább lépni valami nagyobb
+
+177
+00:06:28,720 --> 00:06:33,160
+számra. Például ugye ezt csinálják a
+
+178
+00:06:30,800 --> 00:06:35,840
+különböző nagy cégek az ilyen mindenféle
+
+179
+00:06:33,160 --> 00:06:38,080
+hálózati rendszereikben, de még ez sincs
+
+180
+00:06:35,840 --> 00:06:39,599
+bizonyítva, tehát erre se hallottunk
+
+181
+00:06:38,080 --> 00:06:41,440
+bizonyíték, ez is csak pletyka. Na,
+
+182
+00:06:39,599 --> 00:06:43,919
+akkor menjünk tovább, hogy mi mi is ez
+
+183
+00:06:41,440 --> 00:06:45,919
+az eliptikus görbe? Eliptikus görbe hát
+
+184
+00:06:43,919 --> 00:06:47,919
+ez itt így így van lerajzolva. Ez azért
+
+185
+00:06:45,919 --> 00:06:49,800
+elliptikus görbe, mert ez hát látszik
+
+186
+00:06:47,919 --> 00:06:52,599
+rajta, hogy ez így ennél elliptikus
+
+187
+00:06:49,800 --> 00:06:55,639
+görbe. Ez hogyha
+
+188
+00:06:52,599 --> 00:06:57,160
+megnézzük a képletét, az is itt van alul
+
+189
+00:06:55,639 --> 00:07:01,000
+a
+
+190
+00:06:57,160 --> 00:07:02,960
+koordinátarendszerben. Y n = x a hogy
+
+191
+00:07:01,000 --> 00:07:04,479
+van x a harmadikon plus 7. Ezt most nem
+
+192
+00:07:02,960 --> 00:07:06,280
+kell kiszámolni, vagy ilyesmi, de
+
+193
+00:07:04,479 --> 00:07:07,960
+egyébként konkrétan ez az a görb, amit a
+
+194
+00:07:06,280 --> 00:07:09,639
+Bitcoin használ, azért írtam ide.
+
+195
+00:07:07,960 --> 00:07:11,720
+egyébként lehetne más is az a hét
+
+196
+00:07:09,639 --> 00:07:13,319
+helyett lehetne más szám is, de de ez
+
+197
+00:07:11,720 --> 00:07:14,800
+konkrétan a Bitcoin által használt
+
+198
+00:07:13,319 --> 00:07:16,759
+görbének a képlete.
+
+199
+00:07:14,800 --> 00:07:19,520
+>> Tudjuk majd azt érinteni azt a kérdést,
+
+200
+00:07:16,759 --> 00:07:22,039
+hogy a NS-nek, a titkos szolgálatnak a
+
+201
+00:07:19,520 --> 00:07:24,280
+NIST szabványokban megkövetti a titkos
+
+202
+00:07:22,039 --> 00:07:26,160
+szám, ami nem hét, hanem ez egy ez egy
+
+203
+00:07:24,280 --> 00:07:29,000
+nagyon nagy szám, amit viszont a titkos
+
+204
+00:07:26,160 --> 00:07:31,639
+szolgat adott meg. Az miért probléma, és
+
+205
+00:07:29,000 --> 00:07:33,240
+miért jobb, hogyha teljesen nyilvános a
+
+206
+00:07:31,639 --> 00:07:35,080
+görbe, a Bitcoinnak a görbéje. Nem
+
+207
+00:07:33,240 --> 00:07:36,960
+tudom, erről tudunk-e majd beszélni.
+
+208
+00:07:35,080 --> 00:07:39,960
+Erről azt érdemes tudni, hogy a annak
+
+209
+00:07:36,960 --> 00:07:43,720
+idején a NS, az amerikai titkosszolgálat
+
+210
+00:07:39,960 --> 00:07:46,240
+kiadott egy másik képletű görbén alapuló
+
+211
+00:07:43,720 --> 00:07:47,879
+szabványt. Ezt, amit a mi használunk,
+
+212
+00:07:46,240 --> 00:07:51,560
+vagy a Bitcoin használja, ezt egy cég
+
+213
+00:07:47,879 --> 00:07:53,680
+adta ki. Tulajdonképpen a a elméletileg
+
+214
+00:07:51,560 --> 00:07:55,280
+ugyanaz, csak más paraméterekkel.
+
+215
+00:07:53,680 --> 00:07:57,240
+Szatosi Nakamotó pedig azt mondta, hogy
+
+216
+00:07:55,280 --> 00:07:58,319
+ő nem azt választja, amit az NS adott
+
+217
+00:07:57,240 --> 00:08:00,599
+ki, kér, hanem azt, amit inkább egy
+
+218
+00:07:58,319 --> 00:08:02,759
+magáncég, mert abban jobban bízik. De
+
+219
+00:08:00,599 --> 00:08:05,919
+erre sincs bizony. Tehát le lehet vannak
+
+220
+00:08:02,759 --> 00:08:07,479
+ott is pletykák, hogy esetleg a NS által
+
+221
+00:08:05,919 --> 00:08:10,520
+kiadott titkosításban van valami
+
+222
+00:08:07,479 --> 00:08:12,840
+kiskapu, amit az NSC kihasználhat. Nincs
+
+223
+00:08:10,520 --> 00:08:14,599
+rá bizonyíték, de lehetséges. Most is az
+
+224
+00:08:12,840 --> 00:08:16,319
+egyébként az történik, hogy a Zenesé
+
+225
+00:08:14,599 --> 00:08:17,800
+kiadta, hogy ez már nem jó, ezt ne
+
+226
+00:08:16,319 --> 00:08:19,280
+használjuk, és valami másikat
+
+227
+00:08:17,800 --> 00:08:23,039
+használjunk helyett, ami nagyobbig
+
+228
+00:08:19,280 --> 00:08:24,919
+számú. Hát aki ebben, aki nagyon bízik a
+
+229
+00:08:23,039 --> 00:08:27,560
+amerikai titkos szolgálatban, a az
+
+230
+00:08:24,919 --> 00:08:30,000
+használja azt. Aki meg nem bízik benne,
+
+231
+00:08:27,560 --> 00:08:32,360
+az legyen egy kicsi szkeptikus. Egyelőre
+
+232
+00:08:30,000 --> 00:08:34,279
+ezek is csak pletykák, de szóval itt itt
+
+233
+00:08:32,360 --> 00:08:36,880
+tartunk, és én én nem akarom megmondani
+
+234
+00:08:34,279 --> 00:08:39,360
+ebben az igaz igazat. Én csak annyit
+
+235
+00:08:36,880 --> 00:08:40,479
+mondok, ami ami amit tudunk. Hát ami
+
+236
+00:08:39,360 --> 00:08:42,000
+amik amik a tények,
+
+237
+00:08:40,479 --> 00:08:43,360
+>> de ez hasznos volt, és ide is tartozott
+
+238
+00:08:42,000 --> 00:08:44,920
+mer, hogy ott is görbékről van szó. És
+
+239
+00:08:43,360 --> 00:08:46,920
+akkor térjünk vissza akkor erre a
+
+240
+00:08:44,920 --> 00:08:48,680
+>> Igen. Tehát akkor térjünk vissza, hogy
+
+241
+00:08:46,920 --> 00:08:50,519
+hogy csináljuk meg azt a matekot, hogy
+
+242
+00:08:48,680 --> 00:08:52,600
+csak összeadni meg szorozni tudjunk, de
+
+243
+00:08:50,519 --> 00:08:56,680
+osztani nem. Hát ezt úgy csináljuk, úgy
+
+244
+00:08:52,600 --> 00:08:58,800
+találták ki a a matematikusok, hogy a
+
+245
+00:08:56,680 --> 00:09:00,560
+sima egyenes számegyenes helyett sorban
+
+246
+00:08:58,800 --> 00:09:03,920
+vannak a számok, ennek a görbének a
+
+247
+00:09:00,560 --> 00:09:06,480
+pontjait használjuk, és úgy értelmezzük
+
+248
+00:09:03,920 --> 00:09:08,720
+az összeadás nevű műveletet, ami itt az
+
+249
+00:09:06,480 --> 00:09:11,640
+első ábrán látszik.
+
+250
+00:09:08,720 --> 00:09:14,600
+Van két pontunk, ez a ez az egyik egyes
+
+251
+00:09:11,640 --> 00:09:16,440
+pont kettes pont. Ez két szám. És annak
+
+252
+00:09:14,600 --> 00:09:18,200
+az összege az úgy néz ki, hogy ráteszünk
+
+253
+00:09:16,440 --> 00:09:20,200
+egy egyenest a görbére, az egy harmadik
+
+254
+00:09:18,200 --> 00:09:21,920
+pontban metszi a görbét valahol, vagy
+
+255
+00:09:20,200 --> 00:09:24,160
+ezen az oldalon, vagy a másik oldalon
+
+256
+00:09:21,920 --> 00:09:26,959
+valahol metszeni fogja. Hát mivel ez a
+
+257
+00:09:24,160 --> 00:09:29,160
+görb, ez ilyen tekereg a síkon, biztos,
+
+258
+00:09:26,959 --> 00:09:30,399
+hogy valahol metszeni fogja, majd utána,
+
+259
+00:09:29,160 --> 00:09:32,040
+hogy még jobban összezavarjuk az
+
+260
+00:09:30,399 --> 00:09:34,600
+ellenséget. Ezt még az xtengelyen
+
+261
+00:09:32,040 --> 00:09:37,160
+áttükrözzük ide alulra, és akkor ez ez a
+
+262
+00:09:34,600 --> 00:09:39,279
+ez ennek a két pontnak az összege. Tehát
+
+263
+00:09:37,160 --> 00:09:42,440
+ez így így ezt fogadjuk el, ez a
+
+264
+00:09:39,279 --> 00:09:44,079
+definíció. Na most ennek a dolognak a
+
+265
+00:09:42,440 --> 00:09:45,560
+szélső értéke, amikor saját magával
+
+266
+00:09:44,079 --> 00:09:48,040
+adjuk össze a számot, ugye, tehát
+
+267
+00:09:45,560 --> 00:09:50,200
+kettővel szorozzuk, ez ugyanaz, első
+
+268
+00:09:48,040 --> 00:09:51,800
+osztályos matek, akkor itt a a jobb
+
+269
+00:09:50,200 --> 00:09:53,480
+oldali ábrán látszik, hogy akkor ugye
+
+270
+00:09:51,800 --> 00:09:56,360
+nem két pontunk van, hanem egy, és akkor
+
+271
+00:09:53,480 --> 00:09:58,640
+a oda a görbéhez húzunk egy érintőt,
+
+272
+00:09:56,360 --> 00:10:00,920
+tehát összecsúszik a két pont1-be, akkor
+
+273
+00:09:58,640 --> 00:10:03,079
+egy érintőt kapunk, és utána a többi az
+
+274
+00:10:00,920 --> 00:10:05,079
+ugyanaz. Itt met és áttükrözzük az
+
+275
+00:10:03,079 --> 00:10:07,880
+xtengelyen, és össze van zavarva az
+
+276
+00:10:05,079 --> 00:10:09,880
+ellenség. Tehát ennyi. Na most a
+
+277
+00:10:07,880 --> 00:10:12,720
+matematikusoknak az az állítása, hogy
+
+278
+00:10:09,880 --> 00:10:14,800
+abból, hogyha itt nem tudjuk az egyik
+
+279
+00:10:12,720 --> 00:10:16,680
+pontot, mondjuk csak az egyiket ismerjük
+
+280
+00:10:14,800 --> 00:10:18,480
+meg ezt az eredményt, abból nem tudjuk
+
+281
+00:10:16,680 --> 00:10:20,160
+visszaszámolni egyszer egy egyszerű
+
+282
+00:10:18,480 --> 00:10:21,959
+számítással, hogy hol volt a másik pont.
+
+283
+00:10:20,160 --> 00:10:24,040
+Legfeljebb illesztgetni tudjuk rá ezt a
+
+284
+00:10:21,959 --> 00:10:26,600
+görbét. Egy ilyen művelet esetén még
+
+285
+00:10:24,040 --> 00:10:28,640
+viszonylag könnyen megtehető, de majd
+
+286
+00:10:26,600 --> 00:10:31,040
+mindjárt látjuk, hogy ezt hogy hogy
+
+287
+00:10:28,640 --> 00:10:32,800
+használjuk a valóságban. Egy kérdésem
+
+288
+00:10:31,040 --> 00:10:34,720
+lehet, az egyes és a kettes pont például
+
+289
+00:10:32,800 --> 00:10:37,000
+azok a azok a kulcsok, amik mondjuk mi
+
+290
+00:10:34,720 --> 00:10:38,839
+kiszámolunk, illetve kidobálunk
+
+291
+00:10:37,000 --> 00:10:41,079
+entrópiával, vagy ki kiadja nekünk egy
+
+292
+00:10:38,839 --> 00:10:43,360
+véletlenzám generátor, az Xtengelyen
+
+293
+00:10:41,079 --> 00:10:44,839
+lévő értékét adja meg, és azt felvetít
+
+294
+00:10:43,360 --> 00:10:45,480
+felvetíted a görbére. Igaz, jól
+
+295
+00:10:44,839 --> 00:10:48,560
+gondolom?
+
+296
+00:10:45,480 --> 00:10:51,399
+>> Nem, nem teljesen, de ezt majd később
+
+297
+00:10:48,560 --> 00:10:51,920
+most haladjunk apró lépésekben.
+
+298
+00:10:51,399 --> 00:10:54,959
+>> Később
+
+299
+00:10:51,920 --> 00:10:56,800
+>> itt ezen az ábrán gyakorlatilag ugyanez
+
+300
+00:10:54,959 --> 00:10:58,399
+látszik, csak egy háromszoros szorzás,
+
+301
+00:10:56,800 --> 00:11:01,680
+ami úgy néz ki, hogy először összeadjuk
+
+302
+00:10:58,399 --> 00:11:03,279
+saját magával. Tehát érintőt húzunk. Az
+
+303
+00:11:01,680 --> 00:11:05,560
+ugyanaz volt, ugyanaz, mint az előző
+
+304
+00:11:03,279 --> 00:11:07,440
+ábrán. A másik csak fordítva, a második
+
+305
+00:11:05,560 --> 00:11:09,560
+volt csak fordítva. Tehát hogyha ezt a
+
+306
+00:11:07,440 --> 00:11:11,839
+pontot megszorozzuk kettővel, akkor az
+
+307
+00:11:09,560 --> 00:11:14,279
+itt ide kerül. És utána hozzáadjuk még
+
+308
+00:11:11,839 --> 00:11:17,000
+egyszer saját magához, tehát áthúzzuk a
+
+309
+00:11:14,279 --> 00:11:19,200
+az egyenest az eredeti pontunkon meg a
+
+310
+00:11:17,000 --> 00:11:22,279
+2p ponton, tehát a 2p-hez hozzáadjuk az
+
+311
+00:11:19,200 --> 00:11:23,519
+1P-t, áttükrözzük, ez a 3P, ez az
+
+312
+00:11:22,279 --> 00:11:27,200
+eredmény.
+
+313
+00:11:23,519 --> 00:11:29,440
+>> Ühüm. Oké. Ez még remélhetőleg remélem
+
+314
+00:11:27,200 --> 00:11:32,360
+értette mindenki. Ha valaki nem értette,
+
+315
+00:11:29,440 --> 00:11:34,279
+tekér vissza a videót. És nézzünk meg
+
+316
+00:11:32,360 --> 00:11:38,600
+egy még bonyolultabb példát. Amikor
+
+317
+00:11:34,279 --> 00:11:40,000
+13-bal szorzunk már az öt lépés. Ez úgy
+
+318
+00:11:38,600 --> 00:11:42,079
+néz ki, nem fogom most mindet
+
+319
+00:11:40,000 --> 00:11:44,360
+részletesen elmondani, de először meg
+
+320
+00:11:42,079 --> 00:11:46,760
+először ugye megszorozzuk kettővel,
+
+321
+00:11:44,360 --> 00:11:48,880
+aztán hozzáadjuk saját magát, akkor lesz
+
+322
+00:11:46,760 --> 00:11:52,040
+a háromszoros. Ez ez az, ami az előző
+
+323
+00:11:48,880 --> 00:11:53,680
+képernyőm volt, az első két lépés. Utána
+
+324
+00:11:52,040 --> 00:11:56,240
+megint megszorozzuk kettővel, akkor már
+
+325
+00:11:53,680 --> 00:11:58,480
+6G lesz. És itt itt itt az eredeti ered
+
+326
+00:11:56,240 --> 00:12:00,240
+eredeti pontot G0-nak hívjuk. Egyébként
+
+327
+00:11:58,480 --> 00:12:03,120
+azért hívjuk G0-nak, ezt nem mondtam,
+
+328
+00:12:00,240 --> 00:12:05,440
+mert a bitcoinban is G0-nak hívják. Majd
+
+329
+00:12:03,120 --> 00:12:08,160
+azt mindjárt meglátjuk, hogy mi az
+
+330
+00:12:05,440 --> 00:12:12,279
+>> utána megint megint duplázzuk a
+
+331
+00:12:08,160 --> 00:12:14,760
+hatszorozás megint duplázzuk ugye 12zer
+
+332
+00:12:12,279 --> 00:12:16,639
+G0 és utána még egyszer hozzáadjuk saját
+
+333
+00:12:14,760 --> 00:12:19,600
+magát és akkor lesz 13. Tehát öt
+
+334
+00:12:16,639 --> 00:12:20,639
+lépésben eljutottunk a ide az eredeti
+
+335
+00:12:19,600 --> 00:12:22,560
+G-ből,
+
+336
+00:12:20,639 --> 00:12:24,440
+>> ami Ja, igen. Ami itt volt. Ide
+
+337
+00:12:22,560 --> 00:12:26,560
+jutottunk. Na most képzeljük el azt,
+
+338
+00:12:24,440 --> 00:12:29,120
+hogy nem nem tudjuk ezeket a lépéseket,
+
+339
+00:12:26,560 --> 00:12:30,959
+csak azt látjuk, hogy innen eljutottunk
+
+340
+00:12:29,120 --> 00:12:32,480
+ide, és találjuk ki, hogy hány lépésben
+
+341
+00:12:30,959 --> 00:12:35,199
+hogy jutottunk el. Tehát tulajdonképpen
+
+342
+00:12:32,480 --> 00:12:37,320
+ez az a nehéz feladat, amit nehéz, amit
+
+343
+00:12:35,199 --> 00:12:39,639
+amit nem lehet a matematikusok szerint
+
+344
+00:12:37,320 --> 00:12:43,000
+egyszerűen kiszámolni, de így már talán
+
+345
+00:12:39,639 --> 00:12:44,880
+érezhető. Tehát, hogy ezt ismerjük meg a
+
+346
+00:12:43,000 --> 00:12:47,079
+13g-t
+
+347
+00:12:44,880 --> 00:12:49,600
+G pont helyét, azt, hogy 13, azt nem
+
+348
+00:12:47,079 --> 00:12:50,800
+tudjuk. És akkor mondjuk meg, hogy 13.
+
+349
+00:12:49,600 --> 00:12:53,240
+Ugye ez volt a feladat.
+
+350
+00:12:50,800 --> 00:12:56,040
+>> Ühüm. Oké. Ez ez ez ugyanaz, mint amikor
+
+351
+00:12:53,240 --> 00:12:58,760
+mondtuk, hogy 3 és 15, de nem tudtuk az
+
+352
+00:12:56,040 --> 00:12:59,760
+ötöt. Itt a 13 az öt.
+
+353
+00:12:58,760 --> 00:13:01,560
+>> Értem.
+
+354
+00:12:59,760 --> 00:13:04,120
+>> Most nézzük meg ugyanezt egy ábrára
+
+355
+00:13:01,560 --> 00:13:06,680
+rárajzolva, egy ilyen folyamatábrára. Ez
+
+356
+00:13:04,120 --> 00:13:08,720
+ugyanaz. Csak az azért akartam
+
+357
+00:13:06,680 --> 00:13:10,000
+lerajzolni, hogy még rémisztőbb legyen,
+
+358
+00:13:08,720 --> 00:13:11,399
+tehát vagy hogy még jobban látszódjon,
+
+359
+00:13:10,000 --> 00:13:14,040
+hogy ez egy bonyolult dolog. Tehát, hogy
+
+360
+00:13:11,399 --> 00:13:17,000
+itt először innen elindulunk,
+
+361
+00:13:14,040 --> 00:13:19,079
+ez az első görbe, azzal eljutunk ide,
+
+362
+00:13:17,000 --> 00:13:21,959
+aztán lemegyünk ide, a második görmén
+
+363
+00:13:19,079 --> 00:13:23,519
+eljutunk ide, onnan ide. ilyen harmadik.
+
+364
+00:13:21,959 --> 00:13:25,199
+Na, szóval és akkor a végén ugyanoda
+
+365
+00:13:23,519 --> 00:13:27,000
+eljutunk. Tehát látszik, hogy ez egy
+
+366
+00:13:25,199 --> 00:13:28,440
+elég bonyolult dolog. És akkor még csak
+
+367
+00:13:27,000 --> 00:13:30,680
+13-mal szoroztunk.
+
+368
+00:13:28,440 --> 00:13:32,839
+>> Ha olyan bitcoinoli alkalmazást keresel,
+
+369
+00:13:30,680 --> 00:13:35,440
+amiben egyszerűen tudsz bitcoint venni
+
+370
+00:13:32,839 --> 00:13:38,519
+úgy, hogy a privát kulcsokat te kezeled,
+
+371
+00:13:35,440 --> 00:13:40,639
+nézd meg a relayt. A relayed svájci app
+
+372
+00:13:38,519 --> 00:13:43,720
+Mika engedéllyel és kimondottan a
+
+373
+00:13:40,639 --> 00:13:45,959
+hosszútávú megtakarítóknak tervezték.
+
+374
+00:13:43,720 --> 00:13:48,440
+Bármikor vehetsz bitcoint azonnal, és
+
+375
+00:13:45,959 --> 00:13:51,120
+beállíthatsz heti vagy havi automatikus
+
+376
+00:13:48,440 --> 00:13:54,240
+vásárlást is. Ráadásul havi egy
+
+377
+00:13:51,120 --> 00:13:55,839
+automatikus vásárlás 100 euróig teljesen
+
+378
+00:13:54,240 --> 00:13:58,880
+díjmentes.
+
+379
+00:13:55,839 --> 00:14:02,040
+Regisztrációnál add meg a 21 kódot, így
+
+380
+00:13:58,880 --> 00:14:05,560
+10%-kal csökken a vásárlási díjad, és a
+
+381
+00:14:02,040 --> 00:14:07,560
+podcast működését is támogatod ezzel. A
+
+382
+00:14:05,560 --> 00:14:10,560
+részletes leírás címe:
+
+383
+00:14:07,560 --> 00:14:10,560
+bitcoinmentor.hu/rei,
+
+384
+00:14:11,880 --> 00:14:15,000
+vagyis relay.
+
+385
+00:14:13,639 --> 00:14:17,000
+És akkor itt jön, hogy hogy működik a
+
+386
+00:14:15,000 --> 00:14:19,720
+Bitcoin. Kulcsgenerálás
+
+387
+00:14:17,000 --> 00:14:21,639
+az úgy működik, hogy ez a G pont, ez a
+
+388
+00:14:19,720 --> 00:14:23,759
+bitcoinnál meg van határozva. Majd
+
+389
+00:14:21,639 --> 00:14:26,040
+mindjárt meglátjuk, hogy hol. Következő
+
+390
+00:14:23,759 --> 00:14:30,480
+ábrán. Ez egy fix érték, amit mindenki
+
+391
+00:14:26,040 --> 00:14:33,680
+tud. Ez a szabvány, ez a set p6kal
+
+392
+00:14:30,480 --> 00:14:35,720
+satöbbi a nevű izé szabványt meghatároz,
+
+393
+00:14:33,680 --> 00:14:39,199
+illetve egy bip, egy Bitcoin bipben is
+
+394
+00:14:35,720 --> 00:14:41,639
+benne van. Hát az egy jól ismert pont.
+
+395
+00:14:39,199 --> 00:14:43,800
+És a titkos kulcs, amit kitalálunk, az a
+
+396
+00:14:41,639 --> 00:14:46,320
+az a 13 helyén egy nagyobb egy sokkal
+
+397
+00:14:43,800 --> 00:14:47,839
+nagyobb szám, egy 256 bites szám, amiről
+
+398
+00:14:46,320 --> 00:14:50,639
+már sokszor beszéltünk itt, hogy az
+
+399
+00:14:47,839 --> 00:14:53,800
+annyi mi olyan nagyságrendű szám, mint
+
+400
+00:14:50,639 --> 00:14:55,440
+amennyi a világegyetemen az összes atom
+
+401
+00:14:53,800 --> 00:14:57,839
+száma, és akkor abból kiválasztunk egy
+
+402
+00:14:55,440 --> 00:15:01,000
+atomot a világegyetem. Az egy szám, egy
+
+403
+00:14:57,839 --> 00:15:02,800
+256 bit leírható szám. Az van a 13
+
+404
+00:15:01,000 --> 00:15:05,160
+helyett. Tehát ezt a G pontot
+
+405
+00:15:02,800 --> 00:15:08,240
+megszorozzuk azzal a számmal. Na most ha
+
+406
+00:15:05,160 --> 00:15:10,399
+valaki nagyon szemfües, akkor
+
+407
+00:15:08,240 --> 00:15:12,000
+gondolhatja azt, hogy hát igen, de azt
+
+408
+00:15:10,399 --> 00:15:13,720
+mondtuk, hogy az ilyen asztronomikus
+
+409
+00:15:12,000 --> 00:15:15,920
+méretű számokkal nem tudunk számolni,
+
+410
+00:15:13,720 --> 00:15:17,680
+mert az nagyon nagy. Itt látszott ezen
+
+411
+00:15:15,920 --> 00:15:18,920
+az ábrán, hogy igazából a 13-szor
+
+412
+00:15:17,680 --> 00:15:21,399
+szorzás az nem azt jelentette, hogy
+
+413
+00:15:18,920 --> 00:15:23,720
+13-szor adtuk össze, hanem öt lépésből
+
+414
+00:15:21,399 --> 00:15:25,160
+megvolt a 13. Na most ez igaz a nagy
+
+415
+00:15:23,720 --> 00:15:26,800
+számoknál is, tehát hogy mindig tudunk
+
+416
+00:15:25,160 --> 00:15:28,600
+duplázgatni, akkor sokkal gyorsabban
+
+417
+00:15:26,800 --> 00:15:30,920
+haladunk. Tehát a kiszámoláshoz sokkal
+
+418
+00:15:28,600 --> 00:15:33,279
+kevesebb lépés kell. Ez már egy ez ez
+
+419
+00:15:30,920 --> 00:15:35,360
+már ez már a valóság. Ez a Bitcoin.
+
+420
+00:15:33,279 --> 00:15:37,920
+Hiába van egy olyan óriási nagy számunk,
+
+421
+00:15:35,360 --> 00:15:42,079
+ezt nekem kiszámolta, és ezt a a rajzot
+
+422
+00:15:37,920 --> 00:15:44,319
+a a chat GPT rajzolta. Ez egy valós
+
+423
+00:15:42,079 --> 00:15:46,839
+privát kulcs ott fölül a a képernyő
+
+424
+00:15:44,319 --> 00:15:49,639
+tetején, példakulcs.
+
+425
+00:15:46,839 --> 00:15:52,319
+És erre azt mondta a JG GPT, hogy 255
+
+426
+00:15:49,639 --> 00:15:54,480
+duplázással és 114 összeadással ő ki
+
+427
+00:15:52,319 --> 00:15:56,440
+tudta számolni ezt a ez egy ekkora
+
+428
+00:15:54,480 --> 00:15:59,279
+számmal való szorzást. Egyébként itt
+
+429
+00:15:56,440 --> 00:16:03,759
+látszik a GP is, azok is 256 bites
+
+430
+00:15:59,279 --> 00:16:05,720
+koordinátákból állnak. Áll a GPont.
+
+431
+00:16:03,759 --> 00:16:08,920
+Ezeket a számokat szorozva ezzel
+
+432
+00:16:05,720 --> 00:16:11,600
+körülbelül ilyen összesen ez ilyen 269
+
+433
+00:16:08,920 --> 00:16:13,160
+lépésből meg lehetett csinálni. 269
+
+434
+00:16:11,600 --> 00:16:15,319
+lépés az nem sok. Azt egy mai
+
+435
+00:16:13,160 --> 00:16:17,680
+processzornak az egy pillanat. Tehát
+
+436
+00:16:15,319 --> 00:16:20,519
+tehát nem nem kellett egy asztronomikus
+
+437
+00:16:17,680 --> 00:16:23,040
+méretű mennyi szor összeadni saját
+
+438
+00:16:20,519 --> 00:16:25,480
+magával. Ez a gyorsítás a a
+
+439
+00:16:23,040 --> 00:16:28,360
+kiszámolásban. De hát látszik ezen a
+
+440
+00:16:25,480 --> 00:16:29,880
+képen. Na most na igen. A bitcoinnélál
+
+441
+00:16:28,360 --> 00:16:33,000
+még amiben nem most nem akarok
+
+442
+00:16:29,880 --> 00:16:35,279
+belejönni. belejön egy olyan bonyolítás,
+
+443
+00:16:33,000 --> 00:16:37,920
+hogy ne ne nem ezen a szép eliptikus
+
+444
+00:16:35,279 --> 00:16:40,079
+görbén vagyunk, hanem ugye ott csak
+
+445
+00:16:37,920 --> 00:16:42,399
+annak a pontjain, és még elosztjuk a
+
+446
+00:16:40,079 --> 00:16:49,000
+azokat a pontokat egy nagy számmal, ami
+
+447
+00:16:42,399 --> 00:16:51,199
+itt alul látszik. 2 a 256 - 2 32 - 97.
+
+448
+00:16:49,000 --> 00:16:53,920
+Ez is egy konstans a bitcoin van. És a
+
+449
+00:16:51,199 --> 00:16:56,199
+és annak az osztásnak a a maradékát
+
+450
+00:16:53,920 --> 00:16:59,680
+vesszük, és akkor ki kijön egy ilyen kis
+
+451
+00:16:56,199 --> 00:17:02,079
+négyzet, ami nullától egyig tart. Ez az
+
+452
+00:16:59,680 --> 00:17:03,360
+nem nem volt lényeges. Ez tulajdonképpen
+
+453
+00:17:02,079 --> 00:17:05,319
+csak egy ilyen normalizálás a
+
+454
+00:17:03,360 --> 00:17:08,640
+számítógépek tudjanak számolni egy véges
+
+455
+00:17:05,319 --> 00:17:12,439
+térben. És abban itt a képernyőn
+
+456
+00:17:08,640 --> 00:17:14,439
+látszik, h a az az a hat 260 valahány
+
+457
+00:17:12,439 --> 00:17:16,400
+művelet, hogy az melyik pontokból melyik
+
+458
+00:17:14,439 --> 00:17:18,919
+pontokba megy. És innen indultunk a
+
+459
+00:17:16,400 --> 00:17:21,079
+G-ből, és ide jutottunk. Ez a nyilvános
+
+460
+00:17:18,919 --> 00:17:23,280
+kulcs. Hát amikor megszorozzuk a G
+
+461
+00:17:21,079 --> 00:17:25,079
+pontot ezzel a privát kulccsal, az lesz
+
+462
+00:17:23,280 --> 00:17:27,919
+a nyilvános kulcsunk. Ugye az is egy
+
+463
+00:17:25,079 --> 00:17:29,799
+pont a térben, és ez ennyi művelet volt.
+
+464
+00:17:27,919 --> 00:17:32,039
+Na most ebből, hogy itt megmutatom ezt a
+
+465
+00:17:29,799 --> 00:17:34,559
+pontot, találd ki, hogy mi volt ez a 256
+
+466
+00:17:32,039 --> 00:17:36,320
+művelet, ami ott a háttérben látszik. Ez
+
+467
+00:17:34,559 --> 00:17:37,840
+a nehéz feladat, amit nem tudunk
+
+468
+00:17:36,320 --> 00:17:38,160
+visszafelé csinálni.
+
+469
+00:17:37,840 --> 00:17:39,760
+>> Ühüm.
+
+470
+00:17:38,160 --> 00:17:40,880
+>> És ez az, amitől most rettegünk, hogy
+
+471
+00:17:39,760 --> 00:17:41,200
+talán mégis.
+
+472
+00:17:40,880 --> 00:17:43,320
+>> Ühüm.
+
+473
+00:17:41,200 --> 00:17:45,559
+>> Én nem akarom megmondani, hogy nem, de
+
+474
+00:17:43,320 --> 00:17:47,520
+valahogy szemléltetni akartam, hogy hogy
+
+475
+00:17:45,559 --> 00:17:49,600
+mi a feladat. Így talán kevésbé
+
+476
+00:17:47,520 --> 00:17:51,600
+rémisztő, vagy még rémisztőbb, nem
+
+477
+00:17:49,600 --> 00:17:54,520
+tudom. Ezt mindenki döntse el. És akkor
+
+478
+00:17:51,600 --> 00:17:56,480
+összefoglalva akkor van egy G pontunk,
+
+479
+00:17:54,520 --> 00:17:57,240
+ami nyilvános. Azt fixés tudott.
+
+480
+00:17:56,480 --> 00:17:59,720
+>> Igen.
+
+481
+00:17:57,240 --> 00:18:01,840
+>> És van egy Q, a nyilvános kulcsunk. Ez a
+
+482
+00:17:59,720 --> 00:18:03,679
+címünk igazából a Bitcoin cím, amire te
+
+483
+00:18:01,840 --> 00:18:05,440
+tudsz fogadni, amit meg tudszni más. És
+
+484
+00:18:03,679 --> 00:18:08,679
+ami egyébként a blokkláncon is ugye ez
+
+485
+00:18:05,440 --> 00:18:11,720
+szerepel, hogy ez a ez a nyilvános címed
+
+486
+00:18:08,679 --> 00:18:13,280
+ugye eleve hogyha a privát kulcsotnak az
+
+487
+00:18:11,720 --> 00:18:14,760
+aláírását a privát kulcsotatot ugye
+
+488
+00:18:13,280 --> 00:18:17,559
+sosem fedi fel a hálózat, de hogyha jól
+
+489
+00:18:14,760 --> 00:18:20,080
+tudom kérlek erősíts meg az aláírása
+
+490
+00:18:17,559 --> 00:18:21,760
+annak a szorzatnak az elvégzés annak a
+
+491
+00:18:20,080 --> 00:18:23,919
+műveletnek az elvégzése után ami már
+
+492
+00:18:21,760 --> 00:18:25,760
+bekerül a tranzakciókba, abban már lehet
+
+493
+00:18:23,919 --> 00:18:27,600
+következtetni a annak a kulcsnak a
+
+494
+00:18:25,760 --> 00:18:29,000
+privát kulcsára, igaz? Annak a címnek a
+
+495
+00:18:27,600 --> 00:18:29,919
+privát kulcsára.
+
+496
+00:18:29,000 --> 00:18:30,960
+>> Nem,
+
+497
+00:18:29,919 --> 00:18:33,080
+>> nem.
+
+498
+00:18:30,960 --> 00:18:35,760
+Egész pontosan úgy néz ki, de majd erről
+
+499
+00:18:33,080 --> 00:18:37,120
+is lesz dia, mikor az aláírás elkészül,
+
+500
+00:18:35,760 --> 00:18:39,480
+akkor mellé kell tenni a publikus
+
+501
+00:18:37,120 --> 00:18:41,760
+kulcsot, tehát ezt a QT, mert az kell az
+
+502
+00:18:39,480 --> 00:18:44,280
+ellenőrzéséhez. Na és itt az az
+
+503
+00:18:41,760 --> 00:18:46,280
+érdekesség, ugye az azt kell az egészből
+
+504
+00:18:44,280 --> 00:18:48,559
+megjegyezni, mert ezt könnyű megérteni,
+
+505
+00:18:46,280 --> 00:18:50,960
+hogy a a nyilvános kulcsban benne van a
+
+506
+00:18:48,559 --> 00:18:53,000
+privát kulcs, mint szorzó, de mivel nem
+
+507
+00:18:50,960 --> 00:18:55,080
+tudunk osztani, nem tudjuk elosztani a
+
+508
+00:18:53,000 --> 00:18:57,159
+G-vel, nem tudjuk visszaszámolni belőle,
+
+509
+00:18:55,080 --> 00:18:59,240
+de benne van. Tehát, hogyha azzal is
+
+510
+00:18:57,159 --> 00:19:01,799
+szorzunk, akkor igazából szoroztunk a
+
+511
+00:18:59,240 --> 00:19:04,360
+privát kulcsunkkal, amit nem ismerünk.
+
+512
+00:19:01,799 --> 00:19:06,760
+Itt ebben ez a trükk. És akkor ezen
+
+513
+00:19:04,360 --> 00:19:08,880
+alapul az aláírásnak az ellenőrzése. De
+
+514
+00:19:06,760 --> 00:19:10,960
+a azt azt ne azt nem fogjuk megérteni,
+
+515
+00:19:08,880 --> 00:19:12,520
+mert én se értettem meg, most nem tudom
+
+516
+00:19:10,960 --> 00:19:13,520
+elmagyarázni, de de le van írva a
+
+517
+00:19:12,520 --> 00:19:16,000
+képlete.
+
+518
+00:19:13,520 --> 00:19:19,799
+>> Ja, egyébként még még még egy oldalt
+
+519
+00:19:16,000 --> 00:19:21,120
+mutatnék itt. Remélem így bejön. Aha.
+
+520
+00:19:19,799 --> 00:19:23,480
+>> Hogy ezek ezek a bitzámok hogy
+
+521
+00:19:21,120 --> 00:19:25,360
+alakulnak. Itt van egy kedves
+
+522
+00:19:23,480 --> 00:19:27,280
+kriptográfus, aki csinált egy ilyen
+
+523
+00:19:25,360 --> 00:19:30,240
+weboldalt, ami egy ilyen történelmi
+
+524
+00:19:27,280 --> 00:19:31,280
+jellegű áttekintés, hogy a különböző
+
+525
+00:19:30,240 --> 00:19:32,880
+Remélem jól látszik,
+
+526
+00:19:31,280 --> 00:19:35,440
+>> kicsit nagyíts rá.
+
+527
+00:19:32,880 --> 00:19:37,799
+>> Amikor elkezdtük nem tudom mikor a 70-es
+
+528
+00:19:35,440 --> 00:19:40,520
+évektől használni ezeket a elitikus
+
+529
+00:19:37,799 --> 00:19:43,280
+görbealapú eljárásokat, az első ilyen
+
+530
+00:19:40,520 --> 00:19:45,200
+szabvány ő szerinte ez egy 36 bites
+
+531
+00:19:43,280 --> 00:19:47,720
+dolog volt. Tehát ott nem 256 bites
+
+532
+00:19:45,200 --> 00:19:50,159
+kulcsokat használtak, csak 36 bitest.
+
+533
+00:19:47,720 --> 00:19:52,200
+Ami úgy néz ki, hogy ez a weboldal azt
+
+534
+00:19:50,159 --> 00:19:54,640
+csinálja, hogy naponta, tehát 24
+
+535
+00:19:52,200 --> 00:19:57,320
+óránként újra generál ilyen publikus
+
+536
+00:19:54,640 --> 00:19:59,080
+kulcsokat, ide fölrakja és a aki kapja
+
+537
+00:19:57,320 --> 00:20:01,240
+marja próbálja megfejteni. Na most itt
+
+538
+00:19:59,080 --> 00:20:03,679
+látszik, hogy ezt a 36 bitest, ami a
+
+539
+00:20:01,240 --> 00:20:05,120
+legelső, ezt ilyen naponta megfejtik,
+
+540
+00:20:03,679 --> 00:20:06,960
+vagy vagy hátta, hogy nem naponta,
+
+541
+00:20:05,120 --> 00:20:08,720
+utoljára december 11-én valaki
+
+542
+00:20:06,960 --> 00:20:11,400
+megfejtette. Tehát ezt simán egy
+
+543
+00:20:08,720 --> 00:20:13,360
+számítógéppel már ki lehet számolni. Hát
+
+544
+00:20:11,400 --> 00:20:16,919
+próbálkozásokkal, úgy ahogy az elején,
+
+545
+00:20:13,360 --> 00:20:20,159
+hogy kétszer h 3x3, úgy úgy hasonló
+
+546
+00:20:16,919 --> 00:20:22,320
+módszerrel. Tehát ez már nem alkalmas
+
+547
+00:20:20,159 --> 00:20:25,240
+használatra, de hát azért akkor jött a
+
+548
+00:20:22,320 --> 00:20:29,760
+következő az 52 bites, azt is feltörték,
+
+549
+00:20:25,240 --> 00:20:33,120
+64 bites, azt is feltörték már 80 bites
+
+550
+00:20:29,760 --> 00:20:35,159
+satöbbi, satöbbi. Itt vannak aztán már
+
+551
+00:20:33,120 --> 00:20:38,960
+kicsit erősebbek.
+
+552
+00:20:35,159 --> 00:20:41,120
+A 109 bites, amit 1997-ben
+
+553
+00:20:38,960 --> 00:20:43,919
+szabványosítottak, azt itt azt mondja,
+
+554
+00:20:41,120 --> 00:20:46,720
+hogy először 2002-ben törték föl 10000
+
+555
+00:20:43,919 --> 00:20:50,120
+PC együttműködésével.
+
+556
+00:20:46,720 --> 00:20:53,840
+Aztán volt egy 112 bites, amit 2009-ben
+
+557
+00:20:50,120 --> 00:20:56,400
+törtek föl 200 darab PS3-as konzollal.
+
+558
+00:20:53,840 --> 00:20:59,400
+Arra is jók a játékkonzolok. És akkor
+
+559
+00:20:56,400 --> 00:21:01,960
+utána jön a következő. Az egy 125 bites
+
+560
+00:20:59,400 --> 00:21:03,799
+már, amit még nem törtek föl.
+
+561
+00:21:01,960 --> 00:21:05,360
+>> Az a 242-en.
+
+562
+00:21:03,799 --> 00:21:08,480
+Igaz. Jól látom, ott ment a
+
+563
+00:21:05,360 --> 00:21:10,360
+>> Igen. Tehát az 242-en erősségű
+
+564
+00:21:08,480 --> 00:21:13,559
+algoritmus, és még nem bizonyította
+
+565
+00:21:10,360 --> 00:21:14,799
+senki, hogy fel tudná törni elvileg. És
+
+566
+00:21:13,559 --> 00:21:16,559
+akkor jövünk lefelé. Hát egyre
+
+567
+00:21:14,799 --> 00:21:22,120
+nagyobbak. És itt itt van a Bitcoin
+
+568
+00:21:16,559 --> 00:21:22,440
+által használt shp256 K1, ami 127 bites
+
+569
+00:21:22,120 --> 00:21:25,480
+>> ühüm
+
+570
+00:21:22,440 --> 00:21:27,080
+>> biztonságot garantál, illetve hát most
+
+571
+00:21:25,480 --> 00:21:29,480
+erről vannak pletykák, hogy talán nem
+
+572
+00:21:27,080 --> 00:21:31,240
+annyi, hanem csak mondjuk 86, de hát
+
+573
+00:21:29,480 --> 00:21:33,200
+látszik, hogy még azokat se törték föl
+
+574
+00:21:31,240 --> 00:21:35,240
+igazából. Az azokra sincs publikus
+
+575
+00:21:33,200 --> 00:21:37,400
+bizonyíték, hogy feltörték volna. És ogy
+
+576
+00:21:35,240 --> 00:21:40,520
+ez azért jó e ez ez a madárka itt a
+
+577
+00:21:37,400 --> 00:21:43,000
+Kanária szénbányában. Ugye a régen
+
+578
+00:21:40,520 --> 00:21:45,279
+állítólag ez ilyen az angol
+
+579
+00:21:43,000 --> 00:21:48,480
+százcastokban sokszor emlegetik, hogy
+
+580
+00:21:45,279 --> 00:21:50,559
+Canary the Colmine, hogy a Kanárit
+
+581
+00:21:48,480 --> 00:21:53,159
+levitték a szénbányába, mert ő és akkor
+
+582
+00:21:50,559 --> 00:21:55,039
+ott énekelgetett, de ő jó érzékenyebb a
+
+583
+00:21:53,159 --> 00:21:56,600
+szénmonoxid mérgezésre, mint az ember.
+
+584
+00:21:55,039 --> 00:21:59,120
+És akkor amikor a szegény Kanári
+
+585
+00:21:56,600 --> 00:22:00,360
+elhunyt, és már nem énekelgetett, akkor
+
+586
+00:21:59,120 --> 00:22:03,159
+lehetett tudni, hogy akkor gyorsan
+
+587
+00:22:00,360 --> 00:22:04,159
+meneküljünk a a bányából kifelé.
+
+588
+00:22:03,159 --> 00:22:06,840
+>> Igen.
+
+589
+00:22:04,159 --> 00:22:08,360
+>> Tehát most elvileg itt tartunk, de tehát
+
+590
+00:22:06,840 --> 00:22:10,600
+hogy nincs nincs semmi konkrét
+
+591
+00:22:08,360 --> 00:22:14,120
+bizonyítékunk, hogy nagyon meggyengült
+
+592
+00:22:10,600 --> 00:22:15,080
+volna a titkosítás, de pletykák vannak.
+
+593
+00:22:14,120 --> 00:22:18,080
+Szuper.
+
+594
+00:22:15,080 --> 00:22:20,600
+>> Úgyhogy menjünk vissza itt a hogyan lesz
+
+595
+00:22:18,080 --> 00:22:22,520
+a nyilvános kulcsunkból. Ez az gez ami
+
+596
+00:22:20,600 --> 00:22:25,200
+az előző ábrán a Q volt. Tehát
+
+597
+00:22:22,520 --> 00:22:29,919
+megszoroztuk a privát kulcsunkkal a ezt
+
+598
+00:22:25,200 --> 00:22:32,679
+a bizonyos G pontot. És akkor itt jön a
+
+599
+00:22:29,919 --> 00:22:33,480
+itt tudjuk emlegetni a kvantumállóságot.
+
+600
+00:22:32,679 --> 00:22:36,159
+>> Igen.
+
+601
+00:22:33,480 --> 00:22:39,159
+>> A a két koordináta közül elég az x-et
+
+602
+00:22:36,159 --> 00:22:41,360
+tudnunk, ugye, mert a képletből a görb
+
+603
+00:22:39,159 --> 00:22:42,799
+képletéből kiszámolható az y. Ott max
+
+604
+00:22:41,360 --> 00:22:44,159
+maximum annyi a kérdés, hogy fölül van
+
+605
+00:22:42,799 --> 00:22:46,960
+vagy alul.
+
+606
+00:22:44,159 --> 00:22:49,400
+Tehát az még egy bit. Ez itt alul ez van
+
+607
+00:22:46,960 --> 00:22:52,400
+elmagyarázva. Tehát ez így lesz egy szám
+
+608
+00:22:49,400 --> 00:22:55,000
+gyakorlatilag a a két koordinátából. Az
+
+609
+00:22:52,400 --> 00:22:57,799
+egy nagy szám, több is mint 250 bit.
+
+610
+00:22:55,000 --> 00:22:58,799
+Most ez pontosan nem emlékszem, de
+
+611
+00:22:57,799 --> 00:23:01,559
+mondjuk, hogy az is ilyen
+
+612
+00:22:58,799 --> 00:23:03,840
+nagyságrendeleg 256 bites szám. Arra
+
+613
+00:23:01,559 --> 00:23:06,279
+csinálunk egy SH256 hash. Na most a
+
+614
+00:23:03,840 --> 00:23:08,760
+hashről még nem beszéltünk most. A
+
+615
+00:23:06,279 --> 00:23:11,440
+hashelés az egy másik kriptográfiai
+
+616
+00:23:08,760 --> 00:23:12,880
+alapművelet. A vagy a eljárás az annak
+
+617
+00:23:11,440 --> 00:23:14,679
+is az a lényege, hogy egy irányú. És
+
+618
+00:23:12,880 --> 00:23:17,600
+gyakorlatilag az az annyira összekeveri
+
+619
+00:23:14,679 --> 00:23:19,600
+a meg kiszedi az információt a bitekből
+
+620
+00:23:17,600 --> 00:23:22,440
+vagy az adat eredeti bemenő adatból,
+
+621
+00:23:19,600 --> 00:23:24,799
+hogy azt még a kvantum számítógépekbe
+
+622
+00:23:22,440 --> 00:23:26,480
+hívők sem mondják azt, hogy a akár egy
+
+623
+00:23:24,799 --> 00:23:28,480
+kvantum számítógép is valaha ki fogja
+
+624
+00:23:26,480 --> 00:23:30,159
+tudni számolni. Arról semmi pletyka
+
+625
+00:23:28,480 --> 00:23:30,799
+nincs, azt biztonságosnak tartja
+
+626
+00:23:30,159 --> 00:23:31,520
+mindenki.
+
+627
+00:23:30,799 --> 00:23:33,400
+>> Ühüm.
+
+628
+00:23:31,520 --> 00:23:35,000
+>> De igazából el el is vész belőle az
+
+629
+00:23:33,400 --> 00:23:37,840
+információ, tehát ez csak egy jellemző
+
+630
+00:23:35,000 --> 00:23:39,760
+lenyomata az eredeti bejövő adatnak.
+
+631
+00:23:37,840 --> 00:23:42,799
+Utána egy másik hash azért a biztonság
+
+632
+00:23:39,760 --> 00:23:44,720
+kedvéér egy ilyen Rip MD 160-as hasht is
+
+633
+00:23:42,799 --> 00:23:48,039
+ráengedünk. Tehát ez már két hash egymás
+
+634
+00:23:44,720 --> 00:23:50,760
+után az. És utána ráteszünk egy ilyen
+
+635
+00:23:48,039 --> 00:23:52,960
+base 58-as kódolást, ami meg az, amiről
+
+636
+00:23:50,760 --> 00:23:55,840
+az elején kérdeztél, hogy ez azért 58,
+
+637
+00:23:52,960 --> 00:23:58,679
+mert leszük a rendelkezésre álló
+
+638
+00:23:55,840 --> 00:24:00,919
+karaktereket 58-ra, hogy hogy a kis ití,
+
+639
+00:23:58,679 --> 00:24:02,520
+a kis el-t meg a a nagyít-t meg az
+
+640
+00:24:00,919 --> 00:24:04,919
+egyest mondjuk például ne tudjuk
+
+641
+00:24:02,520 --> 00:24:07,440
+összekeverni, meg a vannak még hasonló
+
+642
+00:24:04,919 --> 00:24:10,720
+betűk, azokat kiszűri belőle. ö, tehát
+
+643
+00:24:07,440 --> 00:24:12,080
+58 karakterre lekódolja a számunkat, és
+
+644
+00:24:10,720 --> 00:24:13,279
+akkor abból jön ki egy ilyen bitcoin
+
+645
+00:24:12,080 --> 00:24:16,000
+címóban, mert már mert vannak betűk is,
+
+646
+00:24:13,279 --> 00:24:17,559
+meg számok is, kicsit rövidebb leírni,
+
+647
+00:24:16,000 --> 00:24:19,840
+illetve van benne ellenőrző összeg,
+
+648
+00:24:17,559 --> 00:24:20,279
+tehát ez ezt csinálja ez a BZ 58.
+
+649
+00:24:19,840 --> 00:24:21,960
+>> Értem.
+
+650
+00:24:20,279 --> 00:24:23,480
+>> Ez ez már visszaállítható ebből a szám,
+
+651
+00:24:21,960 --> 00:24:24,799
+tehát ez már két irányú algoritmus, csak
+
+652
+00:24:23,480 --> 00:24:27,720
+azért, hogy könnyű legyen emberileg
+
+653
+00:24:24,799 --> 00:24:29,960
+kezelni, látni a képernyőn. Ez egyébként
+
+654
+00:24:27,720 --> 00:24:33,679
+a az előzábrán levő privát kursból
+
+655
+00:24:29,960 --> 00:24:36,720
+készített Bitcoin cím konkrétan. És a az
+
+656
+00:24:33,679 --> 00:24:38,919
+újabb fajta ilyen szegbites eljárások is
+
+657
+00:24:36,720 --> 00:24:40,640
+ugyanígy le vannak itt írva. Most nem
+
+658
+00:24:38,919 --> 00:24:42,559
+fogom végmondani. Akit nagyon érdekel,
+
+659
+00:24:40,640 --> 00:24:44,120
+az nézzen utána, de ez ugyanaz, tehát
+
+660
+00:24:42,559 --> 00:24:47,360
+hogy ugyanabból a privát kulcsból itt
+
+661
+00:24:44,120 --> 00:24:48,880
+generáltunk ilyen szegvites címeket is.
+
+662
+00:24:47,360 --> 00:24:51,760
+Ab abbó kétféle van. Ugye vanak
+
+663
+00:24:48,880 --> 00:24:55,679
+hármassal kezdődők, meg ez a BC1Q-val
+
+664
+00:24:51,760 --> 00:24:57,440
+kezdődő. Ott annyi a még még a ennél a
+
+665
+00:24:55,679 --> 00:24:59,480
+BC1QS
+
+666
+00:24:57,440 --> 00:25:01,840
+megoldásnál, hogy ott már nem 58, hanem
+
+667
+00:24:59,480 --> 00:25:04,120
+már 32 karakterre szűkítjük csak a
+
+668
+00:25:01,840 --> 00:25:05,960
+lehetséges betűsz kínálatát. Az egy
+
+669
+00:25:04,120 --> 00:25:06,880
+kicsit hosszabb a cím, hogy hosszabb
+
+670
+00:25:05,960 --> 00:25:08,200
+lesz.
+
+671
+00:25:06,880 --> 00:25:11,080
+>> Lehet, hogy teljesen hülyeséget fogok
+
+672
+00:25:08,200 --> 00:25:12,720
+kérdezni. A BTC cím ugye a csomagolt
+
+673
+00:25:11,080 --> 00:25:14,240
+szegvét előtt ugye ott vannak nagy
+
+674
+00:25:12,720 --> 00:25:16,159
+karakterek meg kis karakterek, csak
+
+675
+00:25:14,240 --> 00:25:17,760
+azért bennem is elmt ugye ez számújt
+
+676
+00:25:16,159 --> 00:25:20,559
+egyébként ilyenkor, mert említetted az
+
+677
+00:25:17,760 --> 00:25:23,120
+előbb, hogy kissé, nagyé, nagy l kis l,
+
+678
+00:25:20,559 --> 00:25:24,840
+a natív szeges címnél pedig csak kis
+
+679
+00:25:23,120 --> 00:25:27,480
+karakterek vannak.
+
+680
+00:25:24,840 --> 00:25:29,159
+>> Igen, azem a pont azért van csak 32,
+
+681
+00:25:27,480 --> 00:25:30,559
+mert ott csak kis betűk vannak.
+
+682
+00:25:29,159 --> 00:25:32,600
+>> Ühüm. Logikus. Jó, oké.
+
+683
+00:25:30,559 --> 00:25:34,080
+>> De ezt lehet írni nagy betűkkel is, de
+
+684
+00:25:32,600 --> 00:25:36,360
+ak nem számít.
+
+685
+00:25:34,080 --> 00:25:38,480
+>> Nem számít. Aha. A ott a kis betű, nagy
+
+686
+00:25:36,360 --> 00:25:39,880
+betű ugyanazt jelenti. Egy egy egyszer,
+
+687
+00:25:38,480 --> 00:25:42,600
+tehát még egyszerűbb.
+
+688
+00:25:39,880 --> 00:25:44,520
+>> És az előző címnél a az B58-nál ott
+
+689
+00:25:42,600 --> 00:25:47,440
+viszont különbséget tesz a kis karakter.
+
+690
+00:25:44,520 --> 00:25:50,120
+>> Különbség van. Igen. Hát mer
+
+691
+00:25:47,440 --> 00:25:52,600
+nincsen 58féle betűnk. Már nem is tudom
+
+692
+00:25:50,120 --> 00:25:53,440
+hány betű, 30 valahány betű van.
+
+693
+00:25:52,600 --> 00:25:55,520
+>> Ezt pé nem tudtam.
+
+694
+00:25:53,440 --> 00:25:57,440
+>> ABC-be. Ühüm. Mármint, hogy nem tudtam
+
+695
+00:25:55,520 --> 00:25:59,360
+azt, hogy a ott ott a nagy karakterek az
+
+696
+00:25:57,440 --> 00:26:01,000
+számítanak.
+
+697
+00:25:59,360 --> 00:26:03,720
+De hát mostanában igazából szegvic
+
+698
+00:26:01,000 --> 00:26:06,600
+címeket szoktunk használni. Igen. Na és
+
+699
+00:26:03,720 --> 00:26:08,080
+akkor hogy működik az aláírás? Na ez az
+
+700
+00:26:06,600 --> 00:26:10,279
+a pont, amikor amit nem akarok
+
+701
+00:26:08,080 --> 00:26:12,279
+elmagyarázni, mert én se tudom, de itt
+
+702
+00:26:10,279 --> 00:26:16,159
+van leírva a körülbelül leegyszerűsítve
+
+703
+00:26:12,279 --> 00:26:17,840
+azokra a 3x5-ös dolgokra. Az a lényeg,
+
+704
+00:26:16,159 --> 00:26:21,080
+ebből talán annyit kell megérteni, hogy
+
+705
+00:26:17,840 --> 00:26:24,039
+ugye amit az előbb már mondtam, hogy a
+
+706
+00:26:21,080 --> 00:26:26,960
+ha nem nem sima számokkal számolunk,
+
+707
+00:26:24,039 --> 00:26:29,440
+hanem a a számokat összeszorozva a
+
+708
+00:26:26,960 --> 00:26:32,039
+G-vel, amit vissza, amiből nem tudjuk a
+
+709
+00:26:29,440 --> 00:26:34,320
+számot visszaalakítani, akkor a két
+
+710
+00:26:32,039 --> 00:26:36,679
+oldalon, tehát az aláíró és az ellenes
+
+711
+00:26:34,320 --> 00:26:38,679
+ellenőrző össze tudja rakni ugyanazt a
+
+712
+00:26:36,679 --> 00:26:41,760
+képletet ugyanazokból az adatokból,
+
+713
+00:26:38,679 --> 00:26:44,000
+anélkül, hogy az ellenőrző tudná az
+
+714
+00:26:41,760 --> 00:26:45,720
+aláírónak a privát kulcsát, csak a
+
+715
+00:26:44,000 --> 00:26:47,480
+publikus kulcsát, amiben benne van a
+
+716
+00:26:45,720 --> 00:26:49,480
+privát kulcsszorzóként. Tehát, hogy
+
+717
+00:26:47,480 --> 00:26:51,240
+végül a képletben benne lesz ugyanaz a
+
+718
+00:26:49,480 --> 00:26:52,880
+csak más sorrendben ugyanazok a számok,
+
+719
+00:26:51,240 --> 00:26:54,399
+és akkor ugyanaz jön ki a végén, akkor
+
+720
+00:26:52,880 --> 00:26:56,000
+nyertünk. Körülbelül ennyit kell
+
+721
+00:26:54,399 --> 00:26:57,960
+megérteni az aláírásról. Aki ennél
+
+722
+00:26:56,000 --> 00:27:00,600
+jobban meg akarja érteni, az az nézzen
+
+723
+00:26:57,960 --> 00:27:01,200
+utána. Nem akarom túlmagyarázni.
+
+724
+00:27:00,600 --> 00:27:02,760
+Jó,
+
+725
+00:27:01,200 --> 00:27:04,520
+>> de itt van valahol a itt itt van a
+
+726
+00:27:02,760 --> 00:27:08,039
+képlet nagyjából leegyszerűsítve meg a
+
+727
+00:27:04,520 --> 00:27:11,159
+leírása. Na most ez az aláírás ugye ez
+
+728
+00:27:08,039 --> 00:27:12,919
+még egyszer elmondva azt bizonyítja jó,
+
+729
+00:27:11,159 --> 00:27:15,279
+hogy ugye a privát kursból csináltunk
+
+730
+00:27:12,919 --> 00:27:17,080
+Bitcoin címet az előbb. A a
+
+731
+00:27:15,279 --> 00:27:19,000
+tranzakcióban benne van, hogy azt arról
+
+732
+00:27:17,080 --> 00:27:21,760
+a Bitcoin címről költjük el a bitcoint.
+
+733
+00:27:19,000 --> 00:27:24,159
+És az aláírás az azt bizonyítja, hogy
+
+734
+00:27:21,760 --> 00:27:26,360
+ezt a tranzakciót az állította össze,
+
+735
+00:27:24,159 --> 00:27:29,039
+akinek megvan a privát kulcsa ahhoz a
+
+736
+00:27:26,360 --> 00:27:31,760
+Bitcoin címhez, amiről költjük a pénzt.
+
+737
+00:27:29,039 --> 00:27:34,760
+Remélem ezt így ezt így lehetett érteni.
+
+738
+00:27:31,760 --> 00:27:36,360
+>> Szerintem igen. Ugye a bitcoinynál ugye
+
+739
+00:27:34,760 --> 00:27:37,880
+nem jelszavak vannak, hanem ugye
+
+740
+00:27:36,360 --> 00:27:39,360
+bizonyítások. És ugye akkor tudsz
+
+741
+00:27:37,880 --> 00:27:40,880
+elkölteni egy érmét, hogyha be tudod
+
+742
+00:27:39,360 --> 00:27:42,279
+bizonyítani a hálózatnak, hogyan nálad
+
+743
+00:27:40,880 --> 00:27:44,600
+vannak azok a kulcsok. Nálad van a
+
+744
+00:27:42,279 --> 00:27:46,799
+matek, a mateknek az a része, amivel
+
+745
+00:27:44,600 --> 00:27:49,519
+kijön az egyenlet magyarul. Igaz?
+
+746
+00:27:46,799 --> 00:27:52,000
+>> Igen. Tehát az én privát kulcsomból
+
+747
+00:27:49,519 --> 00:27:55,440
+indult el az a annak a Bitcoin címnek a
+
+748
+00:27:52,000 --> 00:27:56,480
+generálása. Az előbb látott. Ö na és
+
+749
+00:27:55,440 --> 00:27:58,919
+akkor most kicsit elevezzünk a
+
+750
+00:27:56,480 --> 00:28:00,600
+Bitcoinról, merthogy egyébként a az
+
+751
+00:27:58,919 --> 00:28:03,440
+egész világ most
+
+752
+00:28:00,600 --> 00:28:05,840
+ugye kripto feltörés rá rázban ég, nem
+
+753
+00:28:03,440 --> 00:28:07,760
+csak a bitcoinerek. Tehát például én
+
+754
+00:28:05,840 --> 00:28:10,760
+mostanában
+
+755
+00:28:07,760 --> 00:28:12,440
+ugye nekem a polgári szakmám az az
+
+756
+00:28:10,760 --> 00:28:14,279
+rendszerüzemeltetés és vagy hát
+
+757
+00:28:12,440 --> 00:28:15,600
+szerverek üzemeltetése mostanában nagyon
+
+758
+00:28:14,279 --> 00:28:17,960
+sokszor van az, hogy belépek egy
+
+759
+00:28:15,600 --> 00:28:21,360
+szerverre SSH-val, ami ugye a titkos
+
+760
+00:28:17,960 --> 00:28:23,279
+ilyen szerver távoli menedzselő
+
+761
+00:28:21,360 --> 00:28:25,799
+szoftver, és akkor kiírja nekem, hogy ez
+
+762
+00:28:23,279 --> 00:28:28,519
+nem jó ez a kulcs, amivel beléptem, mert
+
+763
+00:28:25,799 --> 00:28:30,200
+el lehet tárolni most a forgalmat, és
+
+764
+00:28:28,519 --> 00:28:31,760
+majd később egy Quantumcuterrel meg
+
+765
+00:28:30,200 --> 00:28:33,240
+lehet fejteni, hogy most mit csináltam,
+
+766
+00:28:31,760 --> 00:28:35,000
+vagy lehet, hogy 10 év múlva. Na most
+
+767
+00:28:33,240 --> 00:28:37,080
+vannak ugye olyan adatok, ahol ez
+
+768
+00:28:35,000 --> 00:28:39,039
+számít, ahol mondjuk titkosan tárolnak
+
+769
+00:28:37,080 --> 00:28:41,240
+adatokat, hogy 10 év múlva se lehessen
+
+770
+00:28:39,039 --> 00:28:43,320
+azt visszafejteni, vagy 20 év múlva se,
+
+771
+00:28:41,240 --> 00:28:46,240
+egy esetleg egy kvantumszámítógéppel, és
+
+772
+00:28:43,320 --> 00:28:48,919
+ezért ott már manapság is érdemes
+
+773
+00:28:46,240 --> 00:28:51,399
+átállni olyan titkosításra, amit nem tud
+
+774
+00:28:48,919 --> 00:28:53,399
+majd a kvantum számítógép megfejteni. De
+
+775
+00:28:51,399 --> 00:28:55,039
+ez konkrétan a Bitcoinnál ez egyáltalán
+
+776
+00:28:53,399 --> 00:28:56,840
+nem érdekes, mert mi nem titkosítunk,
+
+777
+00:28:55,039 --> 00:28:58,480
+csak aláírunk. És és hát ha valaki jól
+
+778
+00:28:56,840 --> 00:29:00,240
+használja a bitcoint, akkor azonnal,
+
+779
+00:28:58,480 --> 00:29:02,200
+amikor aláírja, azonnal elkölti. Az azt
+
+780
+00:29:00,240 --> 00:29:04,720
+jelenti, azt a bitcoint. Tehát ha még
+
+781
+00:29:02,200 --> 00:29:06,799
+meg is fejtik a azt a 10 év múlva a
+
+782
+00:29:04,720 --> 00:29:09,919
+privát kulcsát, akkor már 10 éve nincs
+
+783
+00:29:06,799 --> 00:29:11,240
+ott Bitcoin. Úgyhogy már hiába, ezért ne
+
+784
+00:29:09,919 --> 00:29:12,600
+használjuk újra a címeket.
+
+785
+00:29:11,240 --> 00:29:14,399
+>> És nagyon fontos, igen, tehát hogy
+
+786
+00:29:12,600 --> 00:29:16,720
+minden más rendszer úgy épül fel, hogy
+
+787
+00:29:14,399 --> 00:29:18,880
+valamilyen adatot titkosan tart, a
+
+788
+00:29:16,720 --> 00:29:21,320
+bitcoinnál pedig minden nyitott, tehát
+
+789
+00:29:18,880 --> 00:29:23,960
+teljesen más rendszerfilozófiája van, és
+
+790
+00:29:21,320 --> 00:29:26,000
+pont azért kevésbé sérülékeny is, mivel
+
+791
+00:29:23,960 --> 00:29:28,120
+nincs mit feltörni minden minden adatot.
+
+792
+00:29:26,000 --> 00:29:31,320
+>> Hát van, tehát azért a a privát kulcsod
+
+793
+00:29:28,120 --> 00:29:33,200
+az titkos. Ja, persze, de hogy a tehát
+
+794
+00:29:31,320 --> 00:29:35,799
+nincsen érzékeny adat, ami ami a
+
+795
+00:29:33,200 --> 00:29:38,000
+rendszernek a lényege, és azt és azt el
+
+796
+00:29:35,799 --> 00:29:39,519
+akarnám titkolni. Például van egy banki
+
+797
+00:29:38,000 --> 00:29:41,080
+rendszer, és akkor azt feltörik, és
+
+798
+00:29:39,519 --> 00:29:43,000
+kiszivárok, hogy neked mennyi pénzed
+
+799
+00:29:41,080 --> 00:29:44,720
+van. És ugye a banknál ugye ott
+
+800
+00:29:43,000 --> 00:29:47,880
+nevesítve van, hogy ki mennyi a mennyi a
+
+801
+00:29:44,720 --> 00:29:49,880
+te pénzed például, de ugye a bitcoinnál
+
+802
+00:29:47,880 --> 00:29:51,720
+ugye pseudo anonim, tehát senki nem
+
+803
+00:29:49,880 --> 00:29:53,880
+tudja, hogy neked mennyi pénzed van,
+
+804
+00:29:51,720 --> 00:29:56,159
+viszont nyitott is az egész. Hát de ha
+
+805
+00:29:53,880 --> 00:29:58,159
+még tudja is, nem tudja elkölteni a
+
+806
+00:29:56,159 --> 00:29:59,600
+bankban meg azért azért tök más, mert
+
+807
+00:29:58,159 --> 00:30:02,640
+ott az a pénz gyakorlatilag nem létezik,
+
+808
+00:29:59,600 --> 00:30:03,880
+tehát az csak egy egyenleg. Hát igen,
+
+809
+00:30:02,640 --> 00:30:06,399
+igen, igen, igen.
+
+810
+00:30:03,880 --> 00:30:08,399
+>> Tehát ott valami nem létező dolgot véd,
+
+811
+00:30:06,399 --> 00:30:10,440
+hát ott igazából az inflációtól védjük
+
+812
+00:30:08,399 --> 00:30:12,919
+magunkat abban, amikor a bank
+
+813
+00:30:10,440 --> 00:30:15,120
+bankszámlákat védjük valahol, és az
+
+814
+00:30:12,919 --> 00:30:17,080
+egész bankrendszer azon működik, hogy
+
+815
+00:30:15,120 --> 00:30:18,799
+annyi pénzt nyomtatnak maguknak ugye a
+
+816
+00:30:17,080 --> 00:30:20,919
+Kantilon hatással, hogy még azért ne
+
+817
+00:30:18,799 --> 00:30:22,880
+legyen hiperinfláció. Persze,
+
+818
+00:30:20,919 --> 00:30:25,080
+>> de a hatalmat fenn tudják tartani. Tehát
+
+819
+00:30:22,880 --> 00:30:27,399
+ott ott az a fiat pénznek ez a lényege.
+
+820
+00:30:25,080 --> 00:30:29,919
+>> Mi van még a további slajdokon? A
+
+821
+00:30:27,399 --> 00:30:32,440
+>> ami mindenkit érinthet
+
+822
+00:30:29,919 --> 00:30:34,679
+talán jobban, mint az előző SSH, hogy a
+
+823
+00:30:32,440 --> 00:30:37,120
+a böngészők jövő, hát assiszem
+
+824
+00:30:34,679 --> 00:30:39,919
+márciustól már nem fogják elfogadni a
+
+825
+00:30:37,120 --> 00:30:41,760
+256 bites tanúsítvány szolgáltatói
+
+826
+00:30:39,919 --> 00:30:43,720
+kulcsokkal aláírt weboldal
+
+827
+00:30:41,760 --> 00:30:45,679
+tanúsítványokat.
+
+828
+00:30:43,720 --> 00:30:47,480
+már, hogy ez a egyszerű felhasználókat
+
+829
+00:30:45,679 --> 00:30:49,279
+nem érinti, de a szerverüzemeltetőket
+
+830
+00:30:47,480 --> 00:30:51,399
+érintheti, hogy a egyszer csak kiírja a
+
+831
+00:30:49,279 --> 00:30:52,840
+böngésző márciusban a weboldalamra, hogy
+
+832
+00:30:51,399 --> 00:30:54,919
+nem biztonságos, holott egyébként
+
+833
+00:30:52,840 --> 00:30:57,200
+biztonságos, csak ki fogja írni, akkor
+
+834
+00:30:54,919 --> 00:30:59,440
+le kell cserélni rajta az aláíró
+
+835
+00:30:57,200 --> 00:31:01,440
+kulcsot, de ez megint olyan dolog, hogy
+
+836
+00:30:59,440 --> 00:31:03,159
+az a bitcoint nem érinti, de csak egy
+
+837
+00:31:01,440 --> 00:31:03,799
+kis kitérőnek be akartam rakni.
+
+838
+00:31:03,159 --> 00:31:06,639
+>> Persze.
+
+839
+00:31:03,799 --> 00:31:08,200
+>> De tehát, hogy igazából analógiát nehéz,
+
+840
+00:31:06,639 --> 00:31:10,279
+vagy vagy tehát, hogy okosan kell az
+
+841
+00:31:08,200 --> 00:31:11,840
+analógiákat kezelni, mert mert tök
+
+842
+00:31:10,279 --> 00:31:14,880
+másról van szó. Lehet, hogy ugyanazz ara
+
+843
+00:31:11,840 --> 00:31:17,480
+a 256 bitás elliptikus görbéről, de de a
+
+844
+00:31:14,880 --> 00:31:19,080
+felhasználási mód az tök más. Ez nem azt
+
+845
+00:31:17,480 --> 00:31:21,000
+jelenti, hogyha most itt a böngészők
+
+846
+00:31:19,080 --> 00:31:22,880
+márciusban át akarnak állni, akkor a
+
+847
+00:31:21,000 --> 00:31:24,880
+Bitcoinnak is át kéne állni márciusban.
+
+848
+00:31:22,880 --> 00:31:27,000
+Ez semképp nem nem jelenti ezt.
+
+849
+00:31:24,880 --> 00:31:28,720
+>> Mielőtt folytatjuk, néhány szó azokról,
+
+850
+00:31:27,000 --> 00:31:30,559
+akik nélkül ez az adás nem jöhetett
+
+851
+00:31:28,720 --> 00:31:32,159
+volna létre. Ha mélyebbre ásnál a
+
+852
+00:31:30,559 --> 00:31:33,960
+szabadságtechnológiákban,
+
+853
+00:31:32,159 --> 00:31:35,880
+ott a helyed a Budabid Cyherpunk
+
+854
+00:31:33,960 --> 00:31:38,240
+fejlesztői közösségben. Online
+
+855
+00:31:35,880 --> 00:31:40,960
+folyamatosan, személyesen pedig havonta
+
+856
+00:31:38,240 --> 00:31:43,399
+találkoznak. Részletek a budabit. klub
+
+857
+00:31:40,960 --> 00:31:45,840
+oldalon. Ha inkább kikapcsolódnál, vár
+
+858
+00:31:43,399 --> 00:31:47,880
+rád a Miskolc Tapolcai Hotelauróra és a
+
+859
+00:31:45,840 --> 00:31:50,000
+Hajdú Szoboszlói Hotel Atlantis
+
+860
+00:31:47,880 --> 00:31:51,720
+két-4csillagos wellness szálloda, ahol a
+
+861
+00:31:50,000 --> 00:31:53,760
+bitcoint nem csak elfogadják, hanem
+
+862
+00:31:51,720 --> 00:31:55,840
+tartalékolják is. Ha elakadtál a
+
+863
+00:31:53,760 --> 00:31:58,120
+bitcoinnal, és nem tudod, hogyan tárold
+
+864
+00:31:55,840 --> 00:31:59,679
+biztonságosan, vagy hogyan fogj hozzá,
+
+865
+00:31:58,120 --> 00:32:02,480
+kér személyes tanácsadás vagy
+
+866
+00:31:59,679 --> 00:32:04,039
+mentorálást a bitcoinmentor.hu oldalon,
+
+867
+00:32:02,480 --> 00:32:06,080
+ott a Bitcoin blog cikkkeit is
+
+868
+00:32:04,039 --> 00:32:08,200
+megtalálod. Ja, és a Firefish
+
+869
+00:32:06,080 --> 00:32:10,039
+változatlanul azt üzeni, hogy ne add el
+
+870
+00:32:08,200 --> 00:32:11,600
+a bitcoinodat.
+
+871
+00:32:10,039 --> 00:32:13,720
+kicsit beszéljünk a kvantum
+
+872
+00:32:11,600 --> 00:32:16,399
+számítógépekről, mert ugye a akkor
+
+873
+00:32:13,720 --> 00:32:18,279
+visszamegyek ide, az az előbb mondtam,
+
+874
+00:32:16,399 --> 00:32:21,880
+csak nem hangsúlyoztuk eléggé, hogy
+
+875
+00:32:18,279 --> 00:32:24,279
+amikor itt voltak ezek a a hashek, hogy
+
+876
+00:32:21,880 --> 00:32:26,760
+ugye a kvantum számítógépeknél az a
+
+877
+00:32:24,279 --> 00:32:28,519
+félelem, hogy a nagyon gyorsan meg
+
+878
+00:32:26,760 --> 00:32:30,440
+vissza tudja számolni majd a publikus
+
+879
+00:32:28,519 --> 00:32:31,880
+kulcsból, tehát mégis csak tud osztani,
+
+880
+00:32:30,440 --> 00:32:34,320
+vissza tudja számolni a publikus
+
+881
+00:32:31,880 --> 00:32:35,760
+kulcsból a privátot, és ezért a publikus
+
+882
+00:32:34,320 --> 00:32:38,840
+kulcsot, ha lehet, akkor ne nagyon
+
+883
+00:32:35,760 --> 00:32:40,720
+tegyük ki az ablakba. Bár erre sincs még
+
+884
+00:32:38,840 --> 00:32:42,639
+bizonyítéka, bár illetve hát láttuk ott
+
+885
+00:32:40,720 --> 00:32:44,159
+azon a kanális oldalon, hogy a kisebb
+
+886
+00:32:42,639 --> 00:32:47,159
+publikus kulcsokat ki lehet számolni
+
+887
+00:32:44,159 --> 00:32:48,919
+normál számítógépekkel is. Az a félelem,
+
+888
+00:32:47,159 --> 00:32:50,919
+hogy kvantumszámítógéppel már a nagyokat
+
+889
+00:32:48,919 --> 00:32:52,720
+is ki lehet számolni majd gyorsan, és
+
+890
+00:32:50,919 --> 00:32:55,799
+ezért ne tegyük ki az ablakba a publikus
+
+891
+00:32:52,720 --> 00:32:57,919
+kulcsot. Ezért van ez a két h a Bitcoin
+
+892
+00:32:55,799 --> 00:33:00,600
+publikus kulcsokon, és azért csak a ami
+
+893
+00:32:57,919 --> 00:33:02,360
+az a amikor már konkrét elköltő
+
+894
+00:33:00,600 --> 00:33:05,840
+tranzakciónk van, akkor tesszük ki az
+
+895
+00:33:02,360 --> 00:33:07,720
+ablakba publikus kulcsot. Ez ellen úgy
+
+896
+00:33:05,840 --> 00:33:10,880
+lehet védekezni, hogy nem elliptikus
+
+897
+00:33:07,720 --> 00:33:14,200
+görbe alapú eljárásokat fogunk használni
+
+898
+00:33:10,880 --> 00:33:15,320
+a jövőben, hanem hash alapú eljárást.
+
+899
+00:33:14,200 --> 00:33:17,720
+Lehet azt is.
+
+900
+00:33:15,320 --> 00:33:20,159
+>> Erre vannak elméleti meg gyakorlati
+
+901
+00:33:17,720 --> 00:33:22,519
+lehetőségek, szabványok, csak hát ott
+
+902
+00:33:20,159 --> 00:33:25,919
+azok tök másképp működnek, mint a
+
+903
+00:33:22,519 --> 00:33:27,399
+mostani Bitcoin címek. És ezen egyrészt
+
+904
+00:33:25,919 --> 00:33:29,320
+még lehet agyalni, meg lehet is
+
+905
+00:33:27,399 --> 00:33:31,120
+fejleszgetni rajta, hogy kicsit jobban
+
+906
+00:33:29,320 --> 00:33:32,440
+hasonlítsa hozzá. De hát vannak ilyen
+
+907
+00:33:31,120 --> 00:33:34,679
+alapproblémák, hogy például sokkal
+
+908
+00:33:32,440 --> 00:33:36,080
+nagyobbak az aláírások. A másik
+
+909
+00:33:34,679 --> 00:33:38,039
+alappréma, hogy nem lehet egy
+
+910
+00:33:36,080 --> 00:33:39,919
+mesterkulsból generálni ott az összes
+
+911
+00:33:38,039 --> 00:33:42,279
+címedet, hanem előre le kell generálni
+
+912
+00:33:39,919 --> 00:33:44,120
+sok véletlen számot és sok címet, és
+
+913
+00:33:42,279 --> 00:33:45,440
+akkor azokat kell sorba fölhasználni.
+
+914
+00:33:44,120 --> 00:33:47,559
+Tehát most jelenleg még itt tartunk
+
+915
+00:33:45,440 --> 00:33:50,399
+vele. Kicsit nehezebb használható, mint
+
+916
+00:33:47,559 --> 00:33:52,600
+a sajnos, mint az elliptikus görbe, de
+
+917
+00:33:50,399 --> 00:33:54,880
+hát nagyon sok okos ember, aki még ért
+
+918
+00:33:52,600 --> 00:33:57,720
+is hozzá, nem úgy, mint én, aki csak
+
+919
+00:33:54,880 --> 00:33:59,080
+beszél róla, az azok dolgoznak ezen,
+
+920
+00:33:57,720 --> 00:34:02,760
+hogy legyen egy
+
+921
+00:33:59,080 --> 00:34:06,159
+vagy akár többféle jól használható ilyen
+
+922
+00:34:02,760 --> 00:34:07,919
+eljárás is. Hát ez ez a mondjuk a jövő
+
+923
+00:34:06,159 --> 00:34:09,760
+évnek lesz a majd a története, hogy
+
+924
+00:34:07,919 --> 00:34:13,079
+akkor merre tovább, meg hogyan. Talán
+
+925
+00:34:09,760 --> 00:34:14,760
+itt vannak is linkek. Kiadtak a Bitcoin
+
+926
+00:34:13,079 --> 00:34:16,320
+fejlesztők egy közös nyilatkozatot, hogy
+
+927
+00:34:14,760 --> 00:34:18,079
+akkor most innentől nekik ez a top
+
+928
+00:34:16,320 --> 00:34:19,720
+prioritás, és valamikor nem tudom,
+
+929
+00:34:18,079 --> 00:34:22,000
+januárra letesznek az asztalra egy
+
+930
+00:34:19,720 --> 00:34:24,320
+javaslatot, ahol hogy hogyan legyen HES
+
+931
+00:34:22,000 --> 00:34:28,000
+alapú meg vagy akár nagyobb bitzámú
+
+932
+00:34:24,320 --> 00:34:29,560
+elliptikus görbe opció a Bitcoinban,
+
+933
+00:34:28,000 --> 00:34:31,919
+mert ugye hát ezt nyilván senkire nem
+
+934
+00:34:29,560 --> 00:34:35,800
+lehet rákényszeríteni, az opció lesz,
+
+935
+00:34:31,919 --> 00:34:39,960
+legalábbis eleinte. És
+
+936
+00:34:35,800 --> 00:34:45,760
+ja, igen. Tehát a itt tartunk most. Így
+
+937
+00:34:39,960 --> 00:34:47,560
+2026 decemberében. És hát a azért a
+
+938
+00:34:45,760 --> 00:34:51,200
+ezek a dolgok meg az ez azzel
+
+939
+00:34:47,560 --> 00:34:53,440
+kapcsolatos egyéb valós hackkelések, meg
+
+940
+00:34:51,200 --> 00:34:55,240
+az ilyen pletykák azért rányomták a
+
+941
+00:34:53,440 --> 00:34:57,960
+bélyegüket erre az évre. Úgyhogy erről
+
+942
+00:34:55,240 --> 00:34:59,400
+is csináltam egy kis visszatekintő
+
+943
+00:34:57,960 --> 00:35:01,119
+ábrát.
+
+944
+00:34:59,400 --> 00:35:03,960
+Összességében azt azt tudjuk mondani,
+
+945
+00:35:01,119 --> 00:35:06,320
+hogy a hogyha jól költöd el a Bitcoin
+
+946
+00:35:03,960 --> 00:35:10,880
+érmédet, ami ugye az alapvető funkciói
+
+947
+00:35:06,320 --> 00:35:12,920
+már minden egyes tárcának már évek óta,
+
+948
+00:35:10,880 --> 00:35:15,079
+hogy nem tud nem támogatják azt, hogy
+
+949
+00:35:12,920 --> 00:35:18,599
+ugyanarra a címre
+
+950
+00:35:15,079 --> 00:35:20,400
+fogadj és küldje el megint, akkor ha jól
+
+951
+00:35:18,599 --> 00:35:23,000
+használ, hogyha standard módon használod
+
+952
+00:35:20,400 --> 00:35:24,760
+a Bitcoin tárcekat, akkor igazából hiába
+
+953
+00:35:23,000 --> 00:35:27,680
+van kvantumszemetes technika, hiába
+
+954
+00:35:24,760 --> 00:35:29,480
+állna elő az a fajta kapacitás, amit
+
+955
+00:35:27,680 --> 00:35:32,359
+csak jósolnak akkor majd egyszer lesz,
+
+956
+00:35:29,480 --> 00:35:33,960
+akkor sem tudják elkölteni az érméidet,
+
+957
+00:35:32,359 --> 00:35:37,200
+mivel az csak hash alapú, és nincs ott a
+
+958
+00:35:33,960 --> 00:35:38,160
+privát a publikus kulcs. Jól fogalmaztam
+
+959
+00:35:37,200 --> 00:35:39,839
+ezt így meg?
+
+960
+00:35:38,160 --> 00:35:42,240
+>> Hát igen, csak azért ez nagyon sok
+
+961
+00:35:39,839 --> 00:35:44,200
+feltétel van, meg nagyon sokféle cím
+
+962
+00:35:42,240 --> 00:35:45,839
+van. Egyébként megint fel tudom hozni,
+
+963
+00:35:44,200 --> 00:35:49,520
+amit a múltkor is mondtam, hogy azért
+
+964
+00:35:45,839 --> 00:35:53,079
+még a Szatosinak, a motónak a 17 éve ott
+
+965
+00:35:49,520 --> 00:35:54,200
+virító publikus kulcsait sem törték föl.
+
+966
+00:35:53,079 --> 00:35:56,319
+>> Így van.
+
+967
+00:35:54,200 --> 00:35:59,079
+illetve az, hogy a tárca, amit mondtál,
+
+968
+00:35:56,319 --> 00:36:00,880
+hogy a tárcak nem engednék azt, hogy te
+
+969
+00:35:59,079 --> 00:36:03,839
+fölhasználd újra a címedet, ez nem igaz,
+
+970
+00:36:00,880 --> 00:36:05,839
+mert nem a tárcától függ, hogy hogy ki
+
+971
+00:36:03,839 --> 00:36:08,760
+melyik címére küldenek neked bitcoint.
+
+972
+00:36:05,839 --> 00:36:10,440
+Tehát, hogy ha te elküldtél egy címről a
+
+973
+00:36:08,760 --> 00:36:11,960
+tárcában, és a tárca többet neked nem
+
+974
+00:36:10,440 --> 00:36:15,079
+kínálja föl, de valahol meg lett
+
+975
+00:36:11,960 --> 00:36:18,599
+jegyezve az a cím, vagy akár belekeresel
+
+976
+00:36:15,079 --> 00:36:21,839
+ott a valami belső menüben, meg lehet
+
+977
+00:36:18,599 --> 00:36:23,960
+látni a régi címeidet is, és a azt arra
+
+978
+00:36:21,839 --> 00:36:26,160
+fogadsz újra bitcoint, az nem a tárcától
+
+979
+00:36:23,960 --> 00:36:28,359
+függ, az a az már tőled függ, vagy a
+
+980
+00:36:26,160 --> 00:36:31,160
+küldőtől függ, pontosabban.
+
+981
+00:36:28,359 --> 00:36:33,319
+>> Így van. Tehát erre az embernek, magának
+
+982
+00:36:31,160 --> 00:36:35,280
+érdemes figyelni,
+
+983
+00:36:33,319 --> 00:36:36,640
+de jelen de ez sem azt jelenti, hogyha
+
+984
+00:36:35,280 --> 00:36:39,359
+most
+
+985
+00:36:36,640 --> 00:36:41,839
+de mondom, hogy nem n jelenleg 2026
+
+986
+00:36:39,359 --> 00:36:44,280
+decemberében nem jelenti azt, hogy ha
+
+987
+00:36:41,839 --> 00:36:45,720
+kétszer fogadsz ugy vagy kétszer küldesz
+
+988
+00:36:44,280 --> 00:36:47,680
+ugyanarról a tárcáról, akkor tuti
+
+989
+00:36:45,720 --> 00:36:50,200
+feltörik a bitcoinat, mert erre nincsen
+
+990
+00:36:47,680 --> 00:36:51,760
+gyakorlati tapasztalat vagy bizonyíték.
+
+991
+00:36:50,200 --> 00:36:53,119
+Hát ilyenek voltak, mint a Cold Car,
+
+992
+00:36:51,760 --> 00:36:54,640
+amiről itt is sokat beszéltünk a
+
+993
+00:36:53,119 --> 00:36:56,240
+múltkor, hogy rossz entrópiából
+
+994
+00:36:54,640 --> 00:36:58,160
+indultunk, akkor fel tudják törni.
+
+995
+00:36:56,240 --> 00:37:00,319
+egyébként most volt egy pont a napokban
+
+996
+00:36:58,160 --> 00:37:02,640
+a hogy hasonló történet a Ledgernek a
+
+997
+00:37:00,319 --> 00:37:05,079
+Tepro címeivel kapcsolatban és hogy ott
+
+998
+00:37:02,640 --> 00:37:06,839
+is valami rossz véletlen számot
+
+999
+00:37:05,079 --> 00:37:08,720
+használtak és sajnos onnan is loptak el
+
+1000
+00:37:06,839 --> 00:37:11,000
+bitcoinokat de ez mindig kiderült, hogy
+
+1001
+00:37:08,720 --> 00:37:12,720
+az adott tárcának a hibája és nem a hát
+
+1002
+00:37:11,000 --> 00:37:14,440
+nem nem egy általános matematikai
+
+1003
+00:37:12,720 --> 00:37:15,200
+áttörés
+
+1004
+00:37:14,440 --> 00:37:16,800
+okozta.
+
+1005
+00:37:15,200 --> 00:37:18,920
+>> Igen. Igen.
+
+1006
+00:37:16,800 --> 00:37:21,240
+>> Úgyhogy hát ez a be market, ami idénre
+
+1007
+00:37:18,920 --> 00:37:24,319
+volt aktuális ugye a négy éves ciklusból
+
+1008
+00:37:21,240 --> 00:37:27,599
+Ja. Igen. Tehát, hogy a fél félig igazam
+
+1009
+00:37:24,319 --> 00:37:29,040
+volt egész évben félig meg nem.
+
+1010
+00:37:27,599 --> 00:37:30,800
+Mert én mindig mondtam, hogy négy éves
+
+1011
+00:37:29,040 --> 00:37:33,480
+ciklus van és b market lesz. Ugye
+
+1012
+00:37:30,800 --> 00:37:35,319
+mutogattam a vérgilisztás körábrát is,
+
+1013
+00:37:33,480 --> 00:37:39,599
+amit most nem tudok megmutatni, mert
+
+1014
+00:37:35,319 --> 00:37:42,079
+most nem fizettem előre. Bmarket van, de
+
+1015
+00:37:39,599 --> 00:37:44,200
+mondtam, hogy itt azért érdemes
+
+1016
+00:37:42,079 --> 00:37:47,720
+óvakodni. Aztán amikor októberben jól f
+
+1017
+00:37:44,200 --> 00:37:49,960
+itt látszik, hogy fölment a az árfolyam,
+
+1018
+00:37:47,720 --> 00:37:52,560
+akkor meg azt azt azt mondtam itt, hogy
+
+1019
+00:37:49,960 --> 00:37:54,640
+a hogy hát akkor vége volt hamarabb a
+
+1020
+00:37:52,560 --> 00:37:56,520
+bmketnek. Na akkor már viszont nem volt
+
+1021
+00:37:54,640 --> 00:37:58,800
+igazam, nem lett vége hamarabb a
+
+1022
+00:37:56,520 --> 00:38:01,040
+bmketnek. Ehhez jól hozzájárult
+
+1023
+00:37:58,800 --> 00:38:03,000
+valószínűleg ez a
+
+1024
+00:38:01,040 --> 00:38:05,040
+AI kvantum
+
+1025
+00:38:03,000 --> 00:38:07,000
+elliptikus görbe pánik roham is az
+
+1026
+00:38:05,040 --> 00:38:09,560
+utóbbi hetekben, meg valószínűleg más
+
+1027
+00:38:07,000 --> 00:38:12,000
+tényezők is. Úgyhogy lett egy ilyen jó
+
+1028
+00:38:09,560 --> 00:38:14,359
+kis likvidációs kaszkádunk így
+
+1029
+00:38:12,000 --> 00:38:17,040
+decemberre, mint ahogy négy évente
+
+1030
+00:38:14,359 --> 00:38:18,760
+mindig szokott lenni, most is lett.
+
+1031
+00:38:17,040 --> 00:38:20,720
+Úgyhogy a Bitcoin négy éves ciklusai
+
+1032
+00:38:18,760 --> 00:38:23,240
+azok szépen működnek. Azt
+
+1033
+00:38:20,720 --> 00:38:25,560
+>> és megint egy ilyen ilyen teljes
+
+1034
+00:38:23,240 --> 00:38:27,160
+fenyegetettség egzisztenciális
+
+1035
+00:38:25,560 --> 00:38:29,440
+fenyegetés jelent meg úgy mint a
+
+1036
+00:38:27,160 --> 00:38:32,319
+covidnál, hogy mind meghalunk. Itt az,
+
+1037
+00:38:29,440 --> 00:38:35,000
+hogy mindent feltat is megmondta.
+
+1038
+00:38:32,319 --> 00:38:36,839
+>> Hát elképesztő egyébként mit rodeóznak
+
+1039
+00:38:35,000 --> 00:38:39,680
+még ezek az emberek teljesen nyilvánosan
+
+1040
+00:38:36,839 --> 00:38:41,040
+és abszolút megvoltak már meghazuttolták
+
+1041
+00:38:39,680 --> 00:38:42,960
+ezt az egészet, és be is bizonyították,
+
+1042
+00:38:41,040 --> 00:38:45,079
+hogy egyébként nem nem praktikusan, nem
+
+1043
+00:38:42,960 --> 00:38:46,640
+feltörhető még mindig az, amit azt
+
+1044
+00:38:45,079 --> 00:38:49,160
+mondták, hogy meg fel van törve. Most
+
+1045
+00:38:46,640 --> 00:38:50,720
+már az AI labok is lenyilatkozták ezt,
+
+1046
+00:38:49,160 --> 00:38:52,280
+és még Bill Gates még mindig ezt ezzel
+
+1047
+00:38:50,720 --> 00:38:55,160
+jön elő még a héten.
+
+1048
+00:38:52,280 --> 00:38:58,160
+>> Hát jó, de hát ő ő az a tipikus példa,
+
+1049
+00:38:55,160 --> 00:39:00,280
+aki egyszer a 80-as években volt jó
+
+1050
+00:38:58,160 --> 00:39:03,280
+helyen, jókor, illetve nem ő, hanem az
+
+1051
+00:39:00,280 --> 00:39:04,920
+anyukája, aki beprotezsált a IBM-hez,
+
+1052
+00:39:03,280 --> 00:39:06,599
+mert ott dolgozott, és akkor abból
+
+1053
+00:39:04,920 --> 00:39:08,560
+megcsinálta egyszer a szerencséjét, és
+
+1054
+00:39:06,599 --> 00:39:10,000
+azóta is ő a megmondó ember. Tehát most
+
+1055
+00:39:08,560 --> 00:39:11,760
+már le kéne róla szokni.
+
+1056
+00:39:10,000 --> 00:39:13,880
+>> Igen. Na mit hoztál még nekün? Mi van
+
+1057
+00:39:11,760 --> 00:39:16,400
+még a Tarsolyban? Itt még egy kicsit ki
+
+1058
+00:39:13,880 --> 00:39:18,520
+van emelve ez a decemberi történet. Vol
+
+1059
+00:39:16,400 --> 00:39:23,480
+volt egy vicces rész is, amit nagyot
+
+1060
+00:39:18,520 --> 00:39:25,359
+nevettem, amikor a Cloud FLIR neek a CEO
+
+1061
+00:39:23,480 --> 00:39:28,040
+kitweetelte ezt a ne hagyjátok ezt
+
+1062
+00:39:25,359 --> 00:39:30,280
+figyelmen kívül, ne becsüljétek alá.
+
+1063
+00:39:28,040 --> 00:39:32,200
+Igen, tájékoztattak minket valamiről.
+
+1064
+00:39:30,280 --> 00:39:33,800
+Igen, komoly dologról van szó. Nem,
+
+1065
+00:39:32,200 --> 00:39:35,640
+egyelőre nem mondhatunk el minden
+
+1066
+00:39:33,800 --> 00:39:37,839
+részletet, de sürgős, hogy a titkosított
+
+1067
+00:39:35,640 --> 00:39:41,040
+rendszereket posztkvantum vagy posztai
+
+1068
+00:39:37,839 --> 00:39:43,079
+szabványokra állítsuk át. Ugye innen ez
+
+1069
+00:39:41,040 --> 00:39:44,920
+ez volt december ezt titelte december
+
+1070
+00:39:43,079 --> 00:39:47,040
+3-án, amikor volt valami állítólag volt
+
+1071
+00:39:44,920 --> 00:39:50,839
+valami titkos értekezdet a a nagy AI
+
+1072
+00:39:47,040 --> 00:39:52,760
+cégek és az ilyen a NS NS meg az ilyen
+
+1073
+00:39:50,839 --> 00:39:56,359
+nagyobb cégek részvételével. De a
+
+1074
+00:39:52,760 --> 00:39:59,920
+Cloudfeller az egy ilyen webszerver
+
+1075
+00:39:56,359 --> 00:40:02,440
+védőszolgáltatásokat nyújtó nagy világ
+
+1076
+00:39:59,920 --> 00:40:03,920
+márka. Egyébként nekem nem nem egy túl
+
+1077
+00:40:02,440 --> 00:40:05,359
+szimpatikus
+
+1078
+00:40:03,920 --> 00:40:08,200
+>> most már nekem se
+
+1079
+00:40:05,359 --> 00:40:10,880
+>> nem nem is használtam soha. Szógá
+
+1080
+00:40:08,200 --> 00:40:11,960
+>> mik a lávalámpásak.
+
+1081
+00:40:10,880 --> 00:40:15,280
+>> Azt azt nem azt nem tudom mi a
+
+1082
+00:40:11,960 --> 00:40:16,920
+lávalámpa, hogy az az hogy jött de szal
+
+1083
+00:40:15,280 --> 00:40:18,839
+az a lényeg az az a az a random sub
+
+1084
+00:40:16,920 --> 00:40:20,720
+generátoruk. Aztán láttad a Cloudfnél
+
+1085
+00:40:18,839 --> 00:40:21,800
+van az, hogy a képét láttam, de hogy az
+
+1086
+00:40:20,720 --> 00:40:23,400
+az komoly
+
+1087
+00:40:21,800 --> 00:40:24,680
+>> az teljesen komoly. Az az a random
+
+1088
+00:40:23,400 --> 00:40:27,440
+szemerátoruk. Igen.
+
+1089
+00:40:24,680 --> 00:40:30,200
+>> Hát de végül is vicces. Hát legalább
+
+1090
+00:40:27,440 --> 00:40:33,240
+akkor érzik, hogy a random szemgenerálás
+
+1091
+00:40:30,200 --> 00:40:35,720
+az egy kritikus dolog. Na és akkor a de
+
+1092
+00:40:33,240 --> 00:40:37,880
+hát ugye ebből a tweetből azért nem
+
+1093
+00:40:35,720 --> 00:40:39,880
+következik semmi. Meg ez ez simán lehet
+
+1094
+00:40:37,880 --> 00:40:41,560
+egy ilyen riogatás, egy ilyen fá, meg
+
+1095
+00:40:39,880 --> 00:40:45,400
+amiről már beszéltem az előbb, hogy il
+
+1096
+00:40:41,560 --> 00:40:47,880
+hogy a ő őnekik a store now decryptor
+
+1097
+00:40:45,400 --> 00:40:51,520
+támadás is számít, ami nekünk nem. És
+
+1098
+00:40:47,880 --> 00:40:53,760
+akkor a Bitcoin twitteresek elkezdtek
+
+1099
+00:40:51,520 --> 00:40:55,480
+hasonló stílusban ugyanilyeneket
+
+1100
+00:40:53,760 --> 00:40:57,359
+mondogatni napokon keresztül a cloud
+
+1101
+00:40:55,480 --> 00:40:59,359
+frről, hogy micsoda nagy baj van a cloud
+
+1102
+00:40:57,359 --> 00:41:01,640
+flirnél. Nem mondhatjuk meg pontosan, de
+
+1103
+00:40:59,359 --> 00:41:03,200
+jobb ha ütemesen, gyorsan cselekszik
+
+1104
+00:41:01,640 --> 00:41:05,319
+mindenki.
+
+1105
+00:41:03,200 --> 00:41:07,640
+Ilyeneket írogattak és nagyon nagyon
+
+1106
+00:41:05,319 --> 00:41:09,480
+vicces volt. És egyébként a Cloudfare
+
+1107
+00:41:07,640 --> 00:41:11,920
+részvények akkor a pár nap alatt
+
+1108
+00:41:09,480 --> 00:41:14,160
+zuhantak is 10%-ot, úgyhogy visszakapta
+
+1109
+00:41:11,920 --> 00:41:16,079
+az ember. Volt is valami támadás velünk
+
+1110
+00:41:14,160 --> 00:41:18,400
+egyébként, hogy valamilyen valamilyen
+
+1111
+00:41:16,079 --> 00:41:20,560
+security bridge talán, de arról se lehet
+
+1112
+00:41:18,400 --> 00:41:23,400
+semmit tudni. Igazából nem volt baj a
+
+1113
+00:41:20,560 --> 00:41:26,760
+szolgáltatásunkkal, de de ez a
+
+1114
+00:41:23,400 --> 00:41:28,800
+pletykaztés ment direkt így poénból.
+
+1115
+00:41:26,760 --> 00:41:29,480
+Tant az tényleg nagyon vicces volt.
+
+1116
+00:41:28,800 --> 00:41:31,720
+>> Hát igen,
+
+1117
+00:41:29,480 --> 00:41:34,240
+>> olvasgattam.
+
+1118
+00:41:31,720 --> 00:41:36,280
+Én szeretem az ilyen trollkodást. Mi van
+
+1119
+00:41:34,240 --> 00:41:38,319
+még? Na igen, a amit az előbb mondtam, a
+
+1120
+00:41:36,280 --> 00:41:43,960
+négy éves ciklusok összehasonlítása az
+
+1121
+00:41:38,319 --> 00:41:47,280
+előző hárommal ugye 2013 15-től 17 t
+
+1122
+00:41:43,960 --> 00:41:50,839
+inkább 18-ban volt még egy, meg 22-ben
+
+1123
+00:41:47,280 --> 00:41:53,640
+meg a idei év a 26. Ezeket így egymásra
+
+1124
+00:41:50,839 --> 00:41:56,119
+rajzoltuk a AI asszisztensemben már
+
+1125
+00:41:53,640 --> 00:41:59,640
+olyanom is van. Ez az egész év egyébként
+
+1126
+00:41:56,119 --> 00:42:02,880
+az Aak az iszonyú felgyorsulásáról szól,
+
+1127
+00:41:59,640 --> 00:42:05,000
+tehát hogy néha csak kapkodom a fejem
+
+1128
+00:42:02,880 --> 00:42:06,480
+már ugye a saját munkámon belül is. Ezt
+
+1129
+00:42:05,000 --> 00:42:08,720
+az egész prezentációt az AI
+
+1130
+00:42:06,480 --> 00:42:10,680
+assistensemel raktuk össze. Egyébként
+
+1131
+00:42:08,720 --> 00:42:13,079
+azt akartam mondani, hogy én életemben
+
+1132
+00:42:10,680 --> 00:42:15,040
+nem csináltam prezentációt.
+
+1133
+00:42:13,079 --> 00:42:18,000
+Azt mindig ráhagytam azokra, akiknek van
+
+1134
+00:42:15,040 --> 00:42:19,960
+jobb szép érzéke. Most már tudok így
+
+1135
+00:42:18,000 --> 00:42:21,359
+pikp néhány néhány óra alatt
+
+1136
+00:42:19,960 --> 00:42:22,920
+összeraktuk.
+
+1137
+00:42:21,359 --> 00:42:25,880
+>> Ez a lényege. Tehát ügyes vagy. Azt így
+
+1138
+00:42:22,920 --> 00:42:27,960
+kell csinálni. Ezt e ez a ez a lényeg,
+
+1139
+00:42:25,880 --> 00:42:30,480
+tudod az AI-nál csak egy kis kitekintés,
+
+1140
+00:42:27,960 --> 00:42:32,400
+hogy hogy egyébként benne van a fejedben
+
+1141
+00:42:30,480 --> 00:42:34,160
+a tudás meg a tapasztalat. És hát Eddig
+
+1142
+00:42:32,400 --> 00:42:36,520
+nem mindenkinek volt eddig erőforrása
+
+1143
+00:42:34,160 --> 00:42:38,240
+se, ideje egyébként vagy tudása
+
+1144
+00:42:36,520 --> 00:42:40,079
+előállítani olyan minőségben a
+
+1145
+00:42:38,240 --> 00:42:41,599
+gondolatait, ahogy egyébként ő a fejében
+
+1146
+00:42:40,079 --> 00:42:44,200
+benne van és az eben nekünk tud
+
+1147
+00:42:41,599 --> 00:42:47,319
+segíteni. Sok mindenről beszéltük, és
+
+1148
+00:42:44,200 --> 00:42:48,800
+úgy gondolom én, hogy a a lényeg részébe
+
+1149
+00:42:47,319 --> 00:42:50,319
+beleláttunk, és nagyon szépen köszönöm,
+
+1150
+00:42:48,800 --> 00:42:52,440
+hogy ezt elmondtad nekünk, mert ezt én
+
+1151
+00:42:50,319 --> 00:42:54,680
+így én sem tudtam ugye a kérdéseimből.
+
+1152
+00:42:52,440 --> 00:42:56,440
+Szerintem neked is nyilvánvalóval vált,
+
+1153
+00:42:54,680 --> 00:42:57,839
+hogy hogy azért én sem ismertem ezt a
+
+1154
+00:42:56,440 --> 00:43:01,000
+mélységét, viszont nagyon jó volt
+
+1155
+00:42:57,839 --> 00:43:03,359
+megismerni belelátni a a motorháztető
+
+1156
+00:43:01,000 --> 00:43:04,760
+alá. Még hogyha nem is mindig pontosan
+
+1157
+00:43:03,359 --> 00:43:06,160
+tudod, hogy mi történik a motorháztető
+
+1158
+00:43:04,760 --> 00:43:09,200
+alatt, de azt tudod, hogy egyébként ezek
+
+1159
+00:43:06,160 --> 00:43:11,599
+a dinamizmusok vannak, ezek a ezek a
+
+1160
+00:43:09,200 --> 00:43:13,040
+görbék vannak, ezek a fajta elvek. Ez
+
+1161
+00:43:11,599 --> 00:43:15,200
+szerintem nem árt, hogyha az ember
+
+1162
+00:43:13,040 --> 00:43:16,920
+kicsit képbe van vele, és utat nyit
+
+1163
+00:43:15,200 --> 00:43:18,559
+esetleg azoknak, akik ebbe mélyebben el
+
+1164
+00:43:16,920 --> 00:43:20,720
+akarnak majd mélyedni.
+
+1165
+00:43:18,559 --> 00:43:22,440
+>> Igen, mindenképp ez volt a cél. Én is
+
+1166
+00:43:20,720 --> 00:43:24,480
+fogok még mélyebben elmélyedni. pláne,
+
+1167
+00:43:22,440 --> 00:43:26,880
+hogy mondjuk megértsem a hashes dolgokat
+
+1168
+00:43:24,480 --> 00:43:30,920
+is, legalább ennyire. És egyébként még
+
+1169
+00:43:26,880 --> 00:43:33,400
+utoljára beraktam egy óvatlan jóslá
+
+1170
+00:43:30,920 --> 00:43:34,359
+jósló oldalt is.
+
+1171
+00:43:33,400 --> 00:43:36,839
+Múlva vissza lehet rá.
+
+1172
+00:43:34,359 --> 00:43:38,280
+>> Mond mit látsz kérni. De hát alapvetően
+
+1173
+00:43:36,839 --> 00:43:40,440
+annyi, hogy én azt gondolom, hogy akkor
+
+1174
+00:43:38,280 --> 00:43:43,200
+a négy éves ciklust folytatjuk és akkor
+
+1175
+00:43:40,440 --> 00:43:46,280
+27 az már a lassú emelkedés kezdete lesz
+
+1176
+00:43:43,200 --> 00:43:48,640
+mondjuk 23-hoz hasonlóan, vagy 2019-hez
+
+1177
+00:43:46,280 --> 00:43:51,359
+hasonlóan, de nyilván nem lesz all time
+
+1178
+00:43:48,640 --> 00:43:54,480
+high. És hát valószínűleg ezeknek a
+
+1179
+00:43:51,359 --> 00:43:56,720
+postquvantum hash alapú aláírási
+
+1180
+00:43:54,480 --> 00:43:59,559
+módszereknek a kikristályosodása meg
+
+1181
+00:43:56,720 --> 00:44:02,040
+tesztelése lesz még a jövőre, ami már
+
+1182
+00:43:59,559 --> 00:44:04,040
+valószínűleg egy pozitív hangulatot tud
+
+1183
+00:44:02,040 --> 00:44:06,960
+majd kelteni, hogy akkor na a Bitcoin is
+
+1184
+00:44:04,040 --> 00:44:09,000
+fejlődik tényleg, és fölveszi a kesztyűt
+
+1185
+00:44:06,960 --> 00:44:10,160
+a ezek ellen a pletykák ellen, amik
+
+1186
+00:44:09,000 --> 00:44:11,559
+vannak. Bár még nagyon sokan
+
+1187
+00:44:10,160 --> 00:44:14,040
+szkeptikusak, hogy az egésznek sem
+
+1188
+00:44:11,559 --> 00:44:16,480
+értelme, mert mert tök tök jól ellzünk
+
+1189
+00:44:14,040 --> 00:44:18,400
+az elliptikus görbékkel és bizonyíték
+
+1190
+00:44:16,480 --> 00:44:20,400
+nincs egyikre sem, másikra sem. Úgyhogy
+
+1191
+00:44:18,400 --> 00:44:23,319
+én nem akarom megmondani, hogy mi az
+
+1192
+00:44:20,400 --> 00:44:26,359
+igazság. De de az biztos, hogy a mit
+
+1193
+00:44:23,319 --> 00:44:28,760
+tudom én, a Eden Backkék meg az ilyen
+
+1194
+00:44:26,359 --> 00:44:32,280
+ismertebb Bitcoin fejlesztők, azok most
+
+1195
+00:44:28,760 --> 00:44:35,680
+ezen a Shrink Shrinks, hogy hívják?
+
+1196
+00:44:32,280 --> 00:44:38,400
+Valami ilyesmi nevű hash alapú
+
+1197
+00:44:35,680 --> 00:44:41,800
+>> aláírásokon dolgoznak. Hát mondjuk ilyen
+
+1198
+00:44:38,400 --> 00:44:43,800
+címgenerálós eljárásokon dolgoznak,
+
+1199
+00:44:41,800 --> 00:44:46,000
+amivel ki tudjuk váltani az elliptikus
+
+1200
+00:44:43,800 --> 00:44:48,280
+görbéket ennek a hátrányaivel és
+
+1201
+00:44:46,000 --> 00:44:50,119
+előnyeivel együtt. És ez valószínűleg
+
+1202
+00:44:48,280 --> 00:44:51,640
+utána majd lesz egy nagy politikai vita,
+
+1203
+00:44:50,119 --> 00:44:53,920
+hogy akkor ez mennyire legyen kötelező,
+
+1204
+00:44:51,640 --> 00:44:56,440
+mennyire legy mi mit csináljunk azokkal
+
+1205
+00:44:53,920 --> 00:44:58,319
+a mondjuk a szatosi címeivel, amik
+
+1206
+00:44:56,440 --> 00:45:01,000
+esetleg tényleg meggyengülnek és
+
+1207
+00:44:58,319 --> 00:45:03,520
+feltörhetővé válnak, akkor az jó-e az,
+
+1208
+00:45:01,000 --> 00:45:05,559
+hogyha feltörik és akkor akkor egyszer
+
+1209
+00:45:03,520 --> 00:45:07,720
+és mindenkor megszabadulunk tőlük, vagy
+
+1210
+00:45:05,559 --> 00:45:10,400
+lockkoljuk esetleg őket. Mind a kettő
+
+1211
+00:45:07,720 --> 00:45:12,960
+mellett vannak érvek, ellenérvek. Ez nem
+
+1212
+00:45:10,400 --> 00:45:16,960
+annyira technikai, inkább ilyen
+
+1213
+00:45:12,960 --> 00:45:18,720
+elméleti, filozófiai, politikai kérdés.
+
+1214
+00:45:16,960 --> 00:45:19,720
+Erről fogunk sokat beszélni szerintem
+
+1215
+00:45:18,720 --> 00:45:21,160
+jövőre.
+
+1216
+00:45:19,720 --> 00:45:23,040
+>> Akkor jövőre se fogunk egyébként
+
+1217
+00:45:21,160 --> 00:45:25,000
+unatkozni Bitcoin táján. Nem csak a nem
+
+1218
+00:45:23,040 --> 00:45:27,160
+csak az árfolyam kérdés, hanem most már
+
+1219
+00:45:25,000 --> 00:45:29,359
+a matekot is megismertük az éven azért
+
+1220
+00:45:27,160 --> 00:45:31,599
+volt szó az entrópiáról. Valakinek ez új
+
+1221
+00:45:29,359 --> 00:45:33,440
+szó volt részben nekem is azért
+
+1222
+00:45:31,599 --> 00:45:35,520
+megtanultuk, hogy miért, hogy nem csak a
+
+1223
+00:45:33,440 --> 00:45:36,920
+kulcs a számít, hanem az, hogy hogyan
+
+1224
+00:45:35,520 --> 00:45:39,200
+generálod le a kulcsot, az milyen
+
+1225
+00:45:36,920 --> 00:45:41,040
+véletlenszerűséggel számol. És most
+
+1226
+00:45:39,200 --> 00:45:43,119
+bejöttek az elliptikus görbék és a
+
+1227
+00:45:41,040 --> 00:45:44,400
+különböző matek kifejezések is a
+
+1228
+00:45:43,119 --> 00:45:45,960
+fogalomtárunkban. Szerintem egyáltalán
+
+1229
+00:45:44,400 --> 00:45:47,480
+nem baj. Én úgy gondolom, hogy ez mind
+
+1230
+00:45:45,960 --> 00:45:50,880
+erősíti a bitcoint. Tehát minden egyes
+
+1231
+00:45:47,480 --> 00:45:53,200
+ilyen kérdés vagy challenge, ez a ezek a
+
+1232
+00:45:50,880 --> 00:45:56,000
+kihívások, ezek mind erősítik a
+
+1233
+00:45:53,200 --> 00:45:58,119
+bitcoint. És szerintem sokkal több
+
+1234
+00:45:56,000 --> 00:45:59,240
+bizodalmam van nekem legalábbis ebben a
+
+1235
+00:45:58,119 --> 00:46:00,800
+rendszerben, ahol bitcoinak
+
+1236
+00:45:59,240 --> 00:46:03,079
+összisztémában, mint bármilyen banki
+
+1237
+00:46:00,800 --> 00:46:04,960
+rendszerben. Hiszen itt nem bordok, nem
+
+1238
+00:46:03,079 --> 00:46:06,680
+igazgatótanácsok, nem a piac dönti, a
+
+1239
+00:46:04,960 --> 00:46:07,800
+piaci nyomás, nem a politikai nyomás
+
+1240
+00:46:06,680 --> 00:46:09,680
+fogja eldönteni, hogy a Bitcoin
+
+1241
+00:46:07,800 --> 00:46:11,599
+változzon-e vagy nem, hanem mi emberek
+
+1242
+00:46:09,680 --> 00:46:13,359
+és a fejlesztők javaslatait tudjuk
+
+1243
+00:46:11,599 --> 00:46:15,599
+elfogadni, vagy nem, egyetérteni, vagy
+
+1244
+00:46:13,359 --> 00:46:17,559
+nem, nem kell róla az ENS-nek döntenie,
+
+1245
+00:46:15,599 --> 00:46:19,359
+az EU-nak döntenie, vagy az amerikai
+
+1246
+00:46:17,559 --> 00:46:21,400
+kormányzatnak. Ezt mi mind meg tudjuk
+
+1247
+00:46:19,359 --> 00:46:23,440
+csinálni. Ez sokkal agilisebb, sokkal
+
+1248
+00:46:21,400 --> 00:46:25,839
+jobban ellenállóbb szervezet, mint mint
+
+1249
+00:46:23,440 --> 00:46:27,240
+bármilyen másik szervezet a világon.
+
+1250
+00:46:25,839 --> 00:46:29,079
+Úgyhogy ezekkel a szavakkal is zárnám le
+
+1251
+00:46:27,240 --> 00:46:30,240
+ezt a ezt a beszélgetést. Tamás, én
+
+1252
+00:46:29,079 --> 00:46:32,160
+nagyon szépen köszönöm, hogy hoztad
+
+1253
+00:46:30,240 --> 00:46:34,960
+nekünk ezeket a diákat, és
+
+1254
+00:46:32,160 --> 00:46:37,079
+elmagyaráztad, hogy miről is van szó
+
+1255
+00:46:34,960 --> 00:46:38,760
+itt. Én nem mondom azt, hogy teljesen
+
+1256
+00:46:37,079 --> 00:46:40,800
+értettem mindegyik részét, de azért
+
+1257
+00:46:38,760 --> 00:46:42,480
+sokkal több mindent értek már most, mint
+
+1258
+00:46:40,800 --> 00:46:43,839
+amikor belekezdtünk a beszélgetésbe.
+
+1259
+00:46:42,480 --> 00:46:45,680
+Úgyhogy nagyon szépen köszönöm, hogy itt
+
+1260
+00:46:43,839 --> 00:46:48,160
+voltál velünk. Hát én se mondom, hogy
+
+1261
+00:46:45,680 --> 00:46:50,720
+100%-ig értem, csak olyan 99-ig, amit
+
+1262
+00:46:48,160 --> 00:46:52,960
+elmondtam, de én köszönöm, hogy
+
+1263
+00:46:50,720 --> 00:46:54,760
+produkálhattam magam egy kicsit. Szuper
+
+1264
+00:46:52,960 --> 00:46:55,680
+volt. Nagyon jó volt. Köszönjük szépen.
+
+1265
+00:46:54,760 --> 00:46:57,280
+>> Sziasztok.
+
+1266
+00:46:55,680 --> 00:46:58,800
+>> Sziasztok srácok. Legközelebb is
+
+1267
+00:46:57,280 --> 00:47:00,760
+találkozunk és kommenteljetek,
+
+1268
+00:46:58,800 --> 00:47:02,559
+kérdezzetek nyugodtan. Tamástól bármit
+
+1269
+00:47:00,760 --> 00:47:04,200
+kérdezhettek meg az éotoktól is, hátha
+
+1270
+00:47:02,559 --> 00:47:07,200
+az is jól tud válaszolni. Még egyszer
+
+1271
+00:47:04,200 --> 00:47:07,200
+sziasztok.
+

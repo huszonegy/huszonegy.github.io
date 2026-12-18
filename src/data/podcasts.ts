@@ -2,6 +2,76 @@
 
 export const podcasts = [
     {
+        name: "Így védi a kriptográfia a Bitcoint",
+        id: "E128",
+        intro: "A Bitcoin kriptográfiája egy egyszerű ötletre épül: van olyan számítás, amely az egyik irányba könnyű, visszafelé viszont szinte lehetetlen. A 3 × 5-től indulva, ábrákkal nézzük meg, mik azok az elliptikus görbék, és hogyan lesz a privát kulcsból nyilvános kulcs, abból pedig Bitcoin cím. Sorra vesszük, mit bizonyít egy aláírás, miben más ez, mint a titkosítás, és mekkora kulcsokat sikerült eddig feltörni. Szó lesz arról is, mivel készülnek a fejlesztők arra az esetre, ha a kvantumszámítógépek egyszer mégis megtalálnák a visszafelé vezető utat.",
+        chapters: [
+        {
+                time: "00:00",
+                label: "Nem jelszó, hanem bizonyítás (Intro)"
+        },
+        {
+                time: "00:38",
+                label: "Szorozni tud, osztani nem"
+        },
+        {
+                time: "06:39",
+                label: "A Bitcoin görbéje és az NSA-é"
+        },
+        {
+                time: "08:44",
+                label: "Összeadás egy görbén"
+        },
+        {
+                time: "14:13",
+                label: "Privát kulcsból nyilvános kulcs"
+        },
+        {
+                time: "19:13",
+                label: "Mekkora kulcsokat törtek már fel?"
+        },
+        {
+                time: "22:15",
+                label: "Nyilvános kulcsból Bitcoin cím"
+        },
+        {
+                time: "26:03",
+                label: "Mit bizonyít az aláírás?"
+        },
+        {
+                time: "27:55",
+                label: "Nem titkosítunk, csak aláírunk"
+        },
+        {
+                time: "32:10",
+                label: "Ha a kvantumgép mégis tudna osztani"
+        },
+        {
+                time: "34:59",
+                label: "Miért ne használd újra a címeidet?"
+        },
+        {
+                time: "37:16",
+                label: "Négyéves ciklus: megint medvepiac"
+        },
+        {
+                time: "39:11",
+                label: "Trollkodás a Cloudflare körül"
+        },
+        {
+                time: "43:26",
+                label: "2027: lassú emelkedés, új aláírások"
+        }
+        ],
+        img: "/pics/e128.jpg",
+        date: "2026.12.18.",
+        members: ["Tamás", "Feri"],
+        topic: "Nem jelszó, hanem bizonyítás (Intro) - Szorozni tud, osztani nem - A Bitcoin görbéje és az NSA-é - Összeadás egy görbén - Privát kulcsból nyilvános kulcs - Mekkora kulcsokat törtek már fel? - Nyilvános kulcsból Bitcoin cím - Mit bizonyít az aláírás? - Nem titkosítunk, csak aláírunk - Ha a kvantumgép mégis tudna osztani - Miért ne használd újra a címeidet? - Négyéves ciklus: megint medvepiac - Trollkodás a Cloudflare körül - 2027: lassú emelkedés, új aláírások",
+        yt: "https://youtu.be/LAKK_7296pc",
+        related: ["E126", "E115", "E95"],
+        fountain: "https://fountain.fm/show/gCVs8tyNdgXfJqaRbL3N"
+    },
+    {
         name: "16 éve temetik a bitcoint. Most is tévednek?",
         id: "E127",
         intro: "Zuhant a bitcoin árfolyama, Robert Kiyosaki eladta a bitcoinját, és megint sokan temetik a bitcoint, ahogy az elmúlt 16 évben már annyiszor. Sorra vesszük, ki pánikol és ki nem, miért tűnhetett mesterségesnek a mostani pánikhullám, és miért rossz ötlet befagyasztani Satoshi érméit.",
@@ -73,7 +143,7 @@ export const podcasts = [
         topic: "16 éve temetik a bitcoint (Intro) - Ki pánikol, és ki nem? - Pénzként tartod, vagy tőzsdézel? - Seed-lapka otthoni CNC-gépen - Nem a te entrópiád, nem a te bitcoinod - Minden ütésből erősebben áll fel - Befagyasszák Satoshi érméit? - Aki kvantummal feltöri, megérdemli? - Biztos bástya a gyerekeknek - Bitcoin itthon: rajtunk múlik - Helyi meetup, elfogadó közösség - Miért nehéz a családnak elmagyarázni? - New Deal és digitális euró: hol a csapda? - Viharos idők, csodálatos korszak - A nagy piros gomb meséje",
         yt: "https://youtu.be/J_mfRLj9drU",
         related: ["E126", "E93", "E58"],
-        fountain: "https://fountain.fm/show/gCVs8tyNdgXfJqaRbL3N"
+        fountain: "https://fountain.fm/episode/JffFqLCl7vbGSo4x7ISe"
     },
     {
         name: "Feltörte a mesterséges intelligencia a bitcoint?",
