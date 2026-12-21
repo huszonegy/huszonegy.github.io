@@ -38,6 +38,17 @@ export const videos: { type: string, details: string, parts: Video[] }[] = [
                 yt: "https://youtu.be/vpzznfppKLc",
                 article: "https://inflacio.eu/miert-ingadozik-ennyire-a-bitcoin-arfolyama/",
                 fountain: ""
+            },
+            {
+                name: "3. lecke: Mi okozza az inflációt?",
+                img: "/pics/3-lecke-mi-okozza-az-inflaciot.jpg",
+                date: "2026.12.25.",
+                length: "27 perc",
+                members: ["Jack Mallers"],
+                topic: "Száz dollárért régen telepakolhattál egy bevásárlókocsit, ma már csak félig. De mi okozza valójában az inflációt, és kinek jó? Jack Mallers „Bitcoin kezdőknek” c. leckesorozatának harmadik része magyarul.",
+                yt: "https://youtu.be/CZN1EbS8ngE",
+                article: "https://inflacio.eu/mi-okozza-az-inflaciot/",
+                fountain: ""
             }
         ]
     },
