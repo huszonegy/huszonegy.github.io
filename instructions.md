@@ -308,14 +308,13 @@ A teljes sorozat ➡ https://inflacio.eu/bitcoin-kezdoknek
 <fejezetek, fejléc nélkül>
 
 Eredeti ➡ https://youtu.be/<eredeti angol videó>
-Fordítás ➡ https://bitcoinmentor.hu
 
 SZPONZOROK:
 <a legutóbbi podcast-epizód élő SZPONZOROK blokkja, szó szerint>
 ```
 
 - A cikklink felirata minden leckénél „A lecke írásban ➡”, sorszám nélkül, mert a cím már tartalmazza a sorszámot.
-- A SZPONZOROK blokk fejléccel áll, hogy ne olvadjon össze az „Eredeti/Fordítás” sorokkal (Árpi döntése, 2026.12.04.).
+- A SZPONZOROK blokk fejléccel áll, hogy ne olvadjon össze az „Eredeti” sorral (Árpi döntése, 2026.12.04.).
 - **Nem kerül bele:** csatornatag-sor, HUSZONEGY KÖZÖSSÉG, MENTORÁLÁS & BLOG, AJÁNLJUK és ÁTIRAT blokk. A leckeleírás szándékosan rövid.
 
 **YouTube-beállítások:**
