@@ -129,7 +129,7 @@ export const links = [
             },
             {
                 name: "Hotel Aurora",
-                text: "Bitcoint elfogadó és tartalékoló wellness szálloda Miskolctapolcán. A következő, 2026. november 20-22. közötti <a href='https://bitcoinmiskolc.hu' target='_blank'>Bitcoin Miskolc konferencia</a> helyszíne.",
+                text: "Bitcoint elfogadó és tartalékoló wellness szálloda Miskolctapolcán. Az őszi <a href='https://bitcoinmiskolc.hu' target='_blank'>Bitcoin Miskolc konferenciák</a> helyszíne.",
                 image: "/pics/hotel-aurora-huszonegy-banner.jpg",
                 logo: "/pics/sponsors/hotel-aurora.png",
                 logoHeight: 52,

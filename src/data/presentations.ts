@@ -2,6 +2,65 @@
 
 export const presentations = [
     {
+        event: "Bitcoin Miskolc 5.",
+        params: "Hotel Aurora, Miskolc - 2026. november 20-22.",
+        details: "Az 5. Bitcoin Miskolc konferencia felvételei szép sorban válnak elérhetővé.",
+        parts: [
+            {
+                name: "Mi is valójában a pénz? Az aranytól a Bitcoinig",
+                img: "/pics/bitcoin-miskolc-5-mi-is-valojaban-a-penz.jpg",
+                date: "2026.11.20.",
+                members: ["Feri"],
+                topic: "Az V. Bitcoin Miskolc Konferencia megnyitója - Konferenciafilm: A pénz és a szabadság története - Mi is valójában a pénz? A pénz eredete és fejlődése - A bankrendszer kialakulása és a pénz feletti hatalom - Magyarország pénzügyi történelme és az infláció - A háborúk finanszírozása és az aranyfedezet megszűnése - A Bitcoin mint alternatív pénzügyi megoldás - A Bitcoin születése, technológiája és működése - A Bitcoin elterjedése és a pénzügyi rendszer jövője - Kérdések, válaszok és zárógondolatok",
+                yt: "https://youtu.be/vOkS0uhiBys",
+                fountain: ""
+            },
+            {
+                name: "A pénz, amelynek eljövetelét megjósolták",
+                img: "/pics/bitcoin-miskolc-5-a-penz-amelynek-eljovetelet-megjosoltak.jpg",
+                date: "2026.11.20.",
+                members: ["Robi"],
+                topic: "Tótik Róbert bemutatása és az előadás bevezetője - Ki rendelkezzen a pénz felett? Egy több mint 100 éves vita - Carl Menger, a pénz eredete és az osztrák közgazdaságtan - A pénznyomtatás következményei és a Cantillon-hatás - Argentarius, a vásárlóerő csökkenése és a hiperinfláció - Keynes és Hayek vitája: Az állam szerepe a gazdaságban - A 2008-as pénzügyi válság és a Bitcoin születése - A 21 milliós korlát és a Bitcoin közgazdasági háttere - Bitcoinapró: A Bitcoin használata a mindennapokban - Tótik Róbert könyve, biztonságos bitcoinvásárlás és -tárolás",
+                yt: "https://youtu.be/TJONO4XA4lw",
+                fountain: ""
+            },
+            {
+                name: "A Bitcoin és a vagyonépítés kapcsolata",
+                img: "/pics/bitcoin-miskolc-5-a-bitcoin-es-a-vagyonepites-kapcsolata.jpg",
+                date: "2026.11.20.",
+                members: ["Passzív Milliomos"],
+                topic: "Bemutatkozás: A Passzív Milliomos története - A vagyonépítés két alappillére - Hogyan maxold ki a vagyonépítést a Bitcoinnal? - Az alkalmazotti lét korlátai és az életmód-infláció - Hogyan termelnek pénzt a gazdagok? - Egyéni vállalkozóból cégtulajdonos: Az idő és a pénz kapcsolata - Passzív jövedelem, digitális termékek és üzleti modellek - A sikeres vagyonépítéshez szükséges szokások és erőforrások - Kérdések és válaszok: Személyes kudarcok és a Bitcoin megértése - A Bitcoin elterjedése, jövője és a digitális vagyon védelme",
+                yt: "https://youtu.be/G_rXF_gqmsE",
+                fountain: ""
+            }
+        ]
+    },
+    {
+        event: "Bitcoin Miskolc 4.",
+        params: "Hotel Atlantis, Hajdúszoboszló - 2026. április 17-19.",
+        details: "A 4. Bitcoin Miskolc konferencia elérhető felvételei.",
+        parts: [
+            {
+                name: "Nyitóbeszéd – A kezdetektől napjainkig",
+                img: "/pics/bitcoin-miskolc-4-nyitobeszed.jpg",
+                date: "2026.04.17.",
+                members: ["Feri"],
+                topic: "A madeirai élmény, ami mindent megváltoztatott - Az első Bitcoin-előadástól a nyilvános szereplésig - A magyar Bitcoin-közösség születése és fejlődése - A háromnapos Bitcoin-konferencia programja - Bitcoin a gyakorlatban: fizetés, tartalékolás, ingatlan - Közösség, tudásmegosztás és Bitcoin-edukáció - Köszönetnyilvánítás és a kezdés fontossága - Köböl Anita bemutatkozása és a következő előadás",
+                yt: "https://youtu.be/2RXx6wo_nEU",
+                fountain: ""
+            },
+            {
+                name: "Mi a Bitcoin? Pénz államok, bankok és központi irányítás nélkül",
+                img: "/pics/bitcoin-miskolc-4-mi-a-bitcoin.jpg",
+                date: "2026.04.17.",
+                members: ["Feri"],
+                topic: "Mi a pénz, és miért romlik el? - Mi a Bitcoin? A legfontosabb definíció - Nem evolúció, hanem pénzügyi forradalom - Mit ígér a Bitcoin hálózata? - A Bitcoin mögötti 40 évnyi innováció - A könyveléstől a valódi digitális tulajdonig - A Bitcoin három pillére és a jó pénz tulajdonságai - Kérdések: hogyan működnek a csomópontok?",
+                yt: "https://youtu.be/ajgGVXFcufo",
+                fountain: ""
+            }
+        ]
+    },
+    {
         event: "Februári Bitcoin meetup",
         params: "Perspective Bar, Budapest - 2026. február 26.",
         details: "Újabb bitcoin meetup bp belvárosában. Egy előadás volt műsoron: Molnár Dávid, a Ginger Wallet vezető fejlesztője bemutatta a Bitcoin pénzügyi privacy kérdéseit és a Coinjoin működését.",
