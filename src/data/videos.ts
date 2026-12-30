@@ -97,7 +97,7 @@ export const videos: { type: string, details: string, parts: Video[] }[] = [
                 img: "/pics/hogyan-tesz-szabadda-a-bitcoin.jpg",
                 date: "2025.08.29.",
                 length: "21 perc",
-                members: ["Zsolt", "Árpi"],
+                members: ["Zentropy", "Árpi"],
                 topic: "Ez a 21 perces kivonat az 'Isten, áldd meg a Bitcoint' című dokumentumfilmből bemutatja, hogyan kínál a Bitcoin pénzügyi szabadságot, egyenlőséget és védelmet az elnyomó és megfigyelő rendszerekkel szemben. Nézd meg, hogyan változtatja meg a világot a decentralizált kriptovaluta erkölcsi és társadalmi ereje!",
                 yt: "https://youtu.be/E3_pIxq_Rb0",
                 fountain: ""
@@ -107,7 +107,7 @@ export const videos: { type: string, details: string, parts: Video[] }[] = [
                 img: "/pics/michael-saylor-21-ut-a-gazdagsaghoz.jpg",
                 date: "2025.06.17.",
                 length: "37 perc",
-                members: ["Zsolt"],
+                members: ["Zentropy"],
                 topic: "Michael Saylor tartotta a nyitóbeszédet 2025. május 29-én a Las Vegasban megtartott Bitcoin Konferencián. Ismerd meg gondolatait az általunk készített magyar feliratozással! Saylor a beszédében szereplő 21 alapelvet magánszemélyeknek, családoknak és kisvállalkozásoknak szánta. Hangsúlyozta, hogy a Bitcoin egy tökéletesített, programozható tőke, amelyre hatalmas globális kereslet mutatkozik.",
                 yt: "https://youtu.be/RqFakk6PS4o",
                 fountain: ""
@@ -127,7 +127,7 @@ export const videos: { type: string, details: string, parts: Video[] }[] = [
                 img: "/pics/Mi-a-FUD.jpg",
                 date: "2025.02.06.",
                 length: "17 perc",
-                members: ["Zsolt", "Árpi"],
+                members: ["Zentropy", "Árpi"],
                 topic: "Ez a rövidfilm bemutatja és oszlatja a Bitcoinnal kapcsolatos félelmet, bizonytalanságot és kételyt (FUD: Fear - Uncertainty - Doubt).",
                 yt: "https://youtu.be/B_2R0XiCRc8",
                 fountain: ""
@@ -137,7 +137,7 @@ export const videos: { type: string, details: string, parts: Video[] }[] = [
                 img: "/pics/mi-a-problema.jpg",
                 date: "2025.01.19.",
                 length: "40 perc",
-                members: ["Lóri", "Zsolt", "Árpi"],
+                members: ["Lóri", "Zentropy", "Árpi"],
                 topic: "40 perces prezentáció, amely egy hajótöréses, lakatlan szigetes történeten keresztül mutat be egy óriási társadalmi problémát. A filmből kiderül, hogy ez a hatalmas probléma számos más gondot is okoz a világon, majd azt is megtudhatjuk, hogy mi jelenthet megoldást és miért.",
                 yt: "https://youtu.be/YtFOxNbmD38",
                 fountain: ""
@@ -147,7 +147,7 @@ export const videos: { type: string, details: string, parts: Video[] }[] = [
                 img: "/pics/Isten-aldd-meg-a-Bitcoint.jpg",
                 date: "2025.01.16.",
                 length: "89 perc",
-                members: ["Zsolt", "Árpi"],
+                members: ["Zentropy", "Árpi"],
                 topic: "90 perces dokumentumfilm, mely mélyen belemerül a Bitcoin erkölcsi és etikai aspektusaiba, valamint abba, hogy milyen hatással lehet a világra ez a pénz.",
                 yt: "https://youtu.be/IamoZ0f1dlU",
                 fountain: ""
