@@ -93,6 +93,17 @@ export const videos: { type: string, details: string, parts: Video[] }[] = [
         details: "A HUSZONEGY tagjai által feliratozott videók",
         parts: [
             {
+                name: "Így működik a pénz – Lyn Alden: Broken Money (feliratos film)",
+                img: "/pics/igy-mukodik-a-penz-lyn-alden-broken-money.jpg",
+                date: "2027.01.01.",
+                length: "33 perc",
+                members: ["Zentropy"],
+                topic: "Mi a pénz valójában, és miért nem működik jól a mai pénzrendszer? Lyn Alden „Broken Money” című filmje magyar felirattal. A neves makrogazdasági elemző végigvezet a pénz történetén: a cserekereskedelemtől az aranyérméken és a bankrendszer kialakulásán át egészen a mai globális pénzügyi rendszerig és a Bitcoinig.",
+                yt: "https://youtu.be/zzs1WnVjn7o",
+                fountain: "",
+                article: "https://inflacio.eu/broken-money-lyn-alden/"
+            },
+            {
                 name: "Hogyan tesz szabaddá a Bitcoin? - 21 perc alatt a világ körül",
                 img: "/pics/hogyan-tesz-szabadda-a-bitcoin.jpg",
                 date: "2025.08.29.",
