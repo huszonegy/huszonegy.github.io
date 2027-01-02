@@ -3,6 +3,26 @@
 
 export const articles = [
     {
+        name: "Milyen világot hagyunk a gyerekeinkre, és milyen pénzrendszerrel?",
+        origin: "szerző: árpi",
+        lang: "hu",
+        text: "A legtöbben szebb, jobb és igazabb világot szeretnénk átadni a gyerekeinknek, mégis ritkán kerül szóba egy kérdés, amely mindannyiunk életére alapvetően hat: milyen pénzt használunk? A cikk arról szól, hogyan hat a pénz működése a társadalomra, és miért rajtunk is múlik a változás. A végén te is megírhatod a kérdésed, ötleted vagy javaslatod, és formálhatod velünk a jövőbeli tartalmainkat.",
+        link: "https://bitcoinmentor.hu/milyen-vilagot-hagyunk-a-gyerekeinkre-es-milyen-penzrendszerrel/",
+        img: "/article/milyen-vilagot-hagyunk-a-gyerekeinkre-es-milyen-penzrendszerrel.png",
+        cat: "bevezető",
+        id: 64
+    },
+    {
+        name: "Bitcoin kezdőknek: Jack Mallers leckéi magyarul",
+        origin: "szerző: árpi",
+        lang: "hu",
+        text: "Mitől ér a bitcoin bármennyit is? Miért ingadozik ennyire az árfolyama? És mi okozza valójában az inflációt? Jack Mallers, a Strike alapítója azoknak készítette a Bitcoin kezdőknek sorozatot, akik most ismerkednek a témával. A cikkben egy helyen találod a magyarított leckéket videón és írásban, és az újabb részekkel is folyamatosan bővül.",
+        link: "https://bitcoinmentor.hu/bitcoin-kezdoknek-jack-mallers-leckei-magyarul/",
+        img: "/article/bitcoin-kezdoknek-jack-mallers-leckei-magyarul.png",
+        cat: "bevezető",
+        id: 63
+    },
+    {
         name: "Bitcoin multisig és öröklés: így védd a megtakarításodat",
         origin: "szerző: árpi",
         lang: "hu",
