@@ -5,6 +5,20 @@
 
 export const news = [
     {
+        summary: "Milyen világot hagyunk a gyerekeinkre? Írd meg a kérdésed!",
+        date: "2027.01.02.",
+        html: "A legtöbben szebb, jobb és igazabb világot szeretnénk átadni a gyerekeinknek. Mégis ritkán kerül szóba, hogy milyen pénzt használunk, és hogyan hat ez a társadalomra. Erről szól <a href='https://bitcoinmentor.hu/milyen-vilagot-hagyunk-a-gyerekeinkre-es-milyen-penzrendszerrel/' target='_blank'>újévi cikkünk</a>.<br /><br />2027-ben a te kérdéseidre és ötleteidre is építünk. Írd meg a cikk végén található űrlapon, hogy mi foglalkoztat a pénzzel kapcsolatban, miről olvasnál vagy néznél videót, és kivel hallgatnál szívesen beszélgetést a <a href='/podcast/'>HUSZONEGY podcastban</a>!<br /><br />Nem kell értened a pénzügyekhez, és egyetértened sem kell velünk. A leggyakoribb és legizgalmasabb kérdésekre cikkekben, videókban vagy a podcastban válaszolunk.",
+        img: "/article/milyen-vilagot-hagyunk-a-gyerekeinkre-es-milyen-penzrendszerrel.png",
+        link: "https://bitcoinmentor.hu/milyen-vilagot-hagyunk-a-gyerekeinkre-es-milyen-penzrendszerrel/"
+    },
+    {
+        summary: "Új magyar oktatóvideók: Bitcoin kezdőknek és Broken Money",
+        date: "2027.01.02.",
+        html: "Két újdonság is vár az <a href='/oktatovideo/'>oktatóvideók</a> között. Jack Mallers, a Strike alapítója <strong>Bitcoin kezdőknek</strong> című sorozatának már három leckéje elérhető magyarul:<br />1. <a href='https://inflacio.eu/mitol-er-a-bitcoin-barmennyit-is/' target='_blank'>Mitől ér a Bitcoin bármennyit is?</a><br />2. <a href='https://inflacio.eu/miert-ingadozik-ennyire-a-bitcoin-arfolyama/' target='_blank'>Miért ingadozik ennyire a bitcoin árfolyama?</a><br />3. <a href='https://inflacio.eu/mi-okozza-az-inflaciot/' target='_blank'>Mi okozza az inflációt?</a><br /><br /><a href='https://youtu.be/zzs1WnVjn7o' target='_blank'><img src='/pics/igy-mukodik-a-penz-lyn-alden-broken-money.jpg' alt='Lyn Alden: Broken Money (feliratos film)' style='display: block; clear: left;' /></a>Lyn Alden <a href='https://youtu.be/zzs1WnVjn7o' target='_blank'><em>Broken Money</em> című filmje pedig magyar felirattal nézhető meg</a>. 33 percben mutatja be a pénz történetét a cserekereskedelemtől a mai pénzrendszerig, és azt, hogy miért nem működik jól. A filmről <a href='https://inflacio.eu/broken-money-lyn-alden/' target='_blank'>cikk is készült</a>.",
+        img: "/article/bitcoin-kezdoknek-jack-mallers-leckei-magyarul.png",
+        link: "/oktatovideo/"
+    },
+    {
         summary: "Új támogatónk: a BudaBit",
         date: "2026.06.18.",
         html: "Mostantól a <a href='https://budabit.club' target='_blank'>BudaBit</a> is támogatja a HUSZONEGY működését. Köszönjük szépen! Ezáltal a magyar nyelvű Bitcoin-tartalom is erősödik.<br /><br />A BudaBit nem szokványos szponzor: egy szoftverfejlesztőknek szánt Nostr-alapú, Git-native közösségi platform — afféle decentralizált, cenzúraálló GitHub-és-Discord-ötvözet, Five fejlesztésében. Róla és erről a projektről szólt a <a href='/podcast/recseg-a-github-epul-a-magyar-nostr-alternativa/'>108. adásunk</a>. A repókat egy helyen böngészheted, és beszélgethetsz is róluk, a projekteket pedig zappelni lehet, vagyis egy Nostr-os Bitcoin-borravalóval a közösség közvetlenül finanszírozhatja az open source munkát.<br /><br />A BudaBit a kódon túl közösség is: rendszeres meetupok fizikai és online térben, valamint Demo Day-ek, ahol szabadságtechnológiai (Freedom Tech) és open source projektek mutatkoznak be. Ismerkedj meg a <a href='https://budabit.club' target='_blank'>budabit.club</a> honlapjával!",
